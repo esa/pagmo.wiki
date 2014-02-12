@@ -3,7 +3,7 @@
 ### doxygen
 
 ### Sphinx 
-I would go for [Read-The-Docs](https://readthedocs.org/)
+DH: _I would go for [Read-The-Docs](https://readthedocs.org/)._
 
 
 ## Wiki
@@ -11,7 +11,7 @@ DH: _Should we go with the github wiki or a media wiki setup?_
 
 
 ## Code
-Simple merge.
+DH: _Simple merge._
 
 
 ## Automated tests
