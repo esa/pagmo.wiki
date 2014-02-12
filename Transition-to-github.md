@@ -14,5 +14,7 @@ DH: _Should we go with the github wiki or a media wiki setup?_
 DH: _Simple merge._
 
 
+## Tickets
+
 ## Automated tests
 DH: _Any suggestions?_
