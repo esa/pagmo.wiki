@@ -1,7 +1,7 @@
 ## Documentation
 
 ### doxygen
-
+DH: _We could integrate with Sphinx: [breathe](http://michaeljones.github.io/breathe/)._
 ### Sphinx 
 DH: _I would go for [Read-The-Docs](https://readthedocs.org/)._
 
@@ -15,6 +15,8 @@ DH: _Simple merge._
 
 
 ## Tickets
+DH: _We could try: https://github.com/ttencate/sf2github_
+
 
 ## Automated tests
 DH: _Any suggestions?_
