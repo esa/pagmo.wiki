@@ -11,6 +11,8 @@ DH: _Should we go with the github wiki or a media wiki setup?_
 
 JG: _I like the integrated wiki, not sure porting would be a hassle. I found some scipts [here](https://github.com/brandonheller/mediawiki_to_gollum) and [here](https://gist.github.com/henare/863476)._
 
+JG: _I just noticed there is ~~some~~a lot of overlap between the wiki and the Sphinx (e.g. anything related to installing). Perhaps we should do a clean-up._
+
 ## Code
 DH: _Simple merge._
 
