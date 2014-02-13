@@ -8,6 +8,7 @@ DH: _I would go for [Read-The-Docs](https://readthedocs.org/)._
 
 ## Wiki
 DH: _Should we go with the github wiki or a media wiki setup?_
+
 JG: _I like the integrated wiki, not sure porting would be a hassle. I found some scipts [here](https://github.com/brandonheller/mediawiki_to_gollum) and [here](https://gist.github.com/henare/863476)._
 
 ## Code
@@ -16,6 +17,7 @@ DH: _Simple merge._
 
 ## Tickets
 DH: _We could try: https://github.com/ttencate/sf2github_
+
 JG: _There are only 11 open tickets. Manual transition would allow us to re-evaluate them. Or is there a preference for migrating also closed tickets?_
 
 
