@@ -22,6 +22,8 @@ DH: _We could try: https://github.com/ttencate/sf2github_
 
 JG: _There are only 11 open tickets. Manual transition would allow us to re-evaluate them. Or is there a preference for migrating also closed tickets?_
 
+JG: (1402201448)_Opened [test repo for tickets](https://github.com/magnific0/testpagmo/issues). Initial result: 1) Comments all by one the repo owner (known limitation, but it should say which SF user originally commented). 2) Only two tickets were successfully closed. 3) 44 out of 45 were imported._
+
 
 ## Automated tests
 DH: _Any suggestions?_
