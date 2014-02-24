@@ -26,11 +26,9 @@ But the filename should not contain "i686", "linux", "cygwin", "darwin", these a
 But there are still some variables I'm not sure about: shall the threading be "win32" or "posix"?  Shall we use "sjlj", "dwarf", or "seh" exception handling model?  Shall we use latest gcc or a version close to the one used to build the Python distribution?
 
 I tried mingw builds from
-<http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/rubenvb/gcc-4.8-release/>
-(file x86_64-w64-mingw32-gcc-4.8.0-win64_rubenvb.7z)
+[file x86_64-w64-mingw32-gcc-4.8.0-win64_rubenvb.7z](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/rubenvb/gcc-4.8-release/)
 or from
-<https://sourceforge.net/projects/mingwbuilds/files/host-windows/releases/4.8.0/64-bit/>
-(file x64-4.8.0-release-win32-sjlj-rev2.7z -- the tag "win32" is threading model, not platform).
+[file x64-4.8.0-release-win32-sjlj-rev2.7z -- the tag "win32" is threading model, not platform](https://sourceforge.net/projects/mingwbuilds/files/host-windows/releases/4.8.0/64-bit/).
 In any case, the package contains the gcc compiler, plus linker, binutils, std libraries, so that you can compile.  But they do not contain Unix-style shell and such things.
 Unpack minGW to c:/, probably c:/mingw64
 
@@ -42,7 +40,7 @@ But feel very uneasy without a unixy shell, so I proceeded and installed MSYS, w
 
 Again, there are various places where you can get different variants of MSYS.
 
-I grabbed the latest from from <https://sourceforge.net/projects/mingwbuilds/files/external-binary-packages/>
+I grabbed the latest from from [here](https://sourceforge.net/projects/mingwbuilds/files/external-binary-packages/)
 (This is really a huge collection, but it works and that's what matters.  And it contains git; that'll help later.)
 
 The downloaded package shall be unpacked to c:/msys
@@ -52,7 +50,7 @@ Then you can start MSYS shell window by running msys.bat in c:/msys
 
 ## Download and build boost  ##
 
-Get boost from <https://sourceforge.net/projects/boost/files/boost/>
+[Get boost](https://sourceforge.net/projects/boost/files/boost/)
 I have tried both the latest (1.53.0 at my time) and the one that was proven to build Win32 PyGMO (1.48.0).
 It unpacks to boost_1_53_0, but rename it to c:/boost, it will help CMake in future.
 
@@ -104,7 +102,7 @@ and the source tree should be in subdirectory <tt>pagmo-code</tt>.  You shall ha
 
 ## Get CMake  ##
 
-Download the binary package from <http://www.cmake.org/cmake/resources/software.html> -- I have used the Windows installer, it also added .../cmake/bin to PATH.
+[Download the binary package](http://www.cmake.org/cmake/resources/software.html) -- I have used the Windows installer, it also added .../cmake/bin to PATH.
 
 I haven't managed to get any gui (cmake-gui or ccmake).
 
