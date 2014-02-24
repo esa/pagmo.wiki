@@ -1,17 +1,23 @@
-
 The **ALife on Asteroids** project will try to use the recently released [PyBrain](http://pybrain.org/) python modules to allow for an easy interface between optimization techniques, machine learning algorithms and ALife simulations. This allows also to define ALife type of optimization tasks (see [Evolutionary Robotics](http://en.wikipedia.org/wiki/Evolutionary_robotics)) that have been one of the targets of PaGMO <http://www.esa.int/gsp/ACT/ai/op/roboticislands.html> With the release of PaGMO V1.0 it will be possible for users to define problems directly from Python and thus it becomes natural to think to exploit the synergies among the two projects.
+
 The evolution of artificial life on an asteroid-like environment will be the target simulation of this project. Variable creatures should evolve a "walking" behaviour in various gravitational environments. 
+
 **Student**: John Glover
+
 **Mentors**: Eduardo Martin Moraud, Dario Izzo
+
 __
 
 ## Context & Previous Work ##
 
 **Technical Details**:
+
 The idea is to implement a pagmo::problem (in Python) interfacing a physics/ALife simulator and a machine learning toolbox. The problem would define an artificial life type of task aimed at evolving a walking behaviour of a multi-legged creature on a weak-gravity micro-planet. For the physical simulation [ODE](http://www.ode.org/) (or similar) can be used. For the neural network architecture definition PyBrain is a suggested possibility.
+
 **Related Reading **:
 
 * PaGMO applied to Evolutionary Robotics: <http://www.esa.int/gsp/ACT/doc/AI/pub/ACT-RPR-AI-2009-galapagos.pdf>
+
 * Evolving Adaptive Behaviors: A Review: <http://www.plosbiology.org/article/info:doi%2F10.1371%2Fjournal.pbio.1000292>
 
 ## Timeline  ##
