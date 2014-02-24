@@ -6,7 +6,7 @@
 
 First: consider creating a new git branch for developing the problem. It makes it easier to keep track on your changes and no one will interfere with your coding.
 
-Next, search the already implemented problems in **src/problem** to find one that might be similar to the one you want to program. Clone the **.cpp** and the **.h** of that problem. Lets assume that is rastrigin for the remainder as this problem has the minimum interface you need. Do now some basic refactoring (changing occurences of 'rastrigin' to your problem name).
+Next, search the already implemented problems in ```src/problem``` to find one that might be similar to the one you want to program. Clone the ```.cpp``` and the ```.h``` of that problem. Lets assume that is rastrigin for the remainder as this problem has the minimum interface you need. Do now some basic refactoring (changing occurences of 'rastrigin' to your problem name).
 
 Lets discuss the header-file. The following headers should _always_ be included, so leave them.
 
@@ -35,7 +35,7 @@ Here we declare all the functions and stuff. Think about, what needs to be publi
         ar & boost::serialization::base_object<base>(*this);
     }
 
-IMPORTANT: You definitely want this to stay there and you definitely want to add all member variables that you might use in your problem to **ar**. If you don't, you introduce the most weirdest bugs you can imagine. Everything will still compile, but as soon as PaGMO needs to serialize things, it will die or behave weirdly and you will be super confused. Most of the time we produce bugs, its because we forget about the serialization, so you should really check this out. So, lets assume you need some membervariables to save problem-dependent stuff. By naming convention, member variables should precede with **m_** and remain private. So, lets add them:
+IMPORTANT: You definitely want this to stay there and you definitely want to add all member variables that you might use in your problem to ```;r```. If you don't, you introduce the most weirdest bugs you can imagine. Everything will still compile, but as soon as PaGMO needs to serialize things, it will die or behave weirdly and you will be super confused. Most of the time we produce bugs, its because we forget about the serialization, so you should really check this out. So, lets assume you need some membervariables to save problem-dependent stuff. By naming convention, member variables should precede with ```m_``` and remain private. So, lets add them:
 
     void serialize(Archive &ar, const unsigned int)
     {
@@ -46,13 +46,13 @@ IMPORTANT: You definitely want this to stay there and you definitely want to add
     const int m_spam;
     mutable std::vector<double> m_eggs;
 
-Please note that we need to cast the const member variable and have to declare **m_eggs** as mutable if we intend on changing it during evolution. Your problem will usually not change during evolution, but if you code an algorithm, it may maintain some information in **m_eggs** that are updated on each evolutionary step. Its just like this...
+Please note that we need to cast the const member variable and have to declare ```m_eggs``` as mutable if we intend on changing it during evolution. Your problem will usually not change during evolution, but if you code an algorithm, it may maintain some information in ```m_eggs``` that are updated on each evolutionary step. Its just like this...
 
-Next for some refactoring in the **.cpp**: implement all the functions and methods you like, but what really counts are two methods that you necessarily need to implement: **clone** and **objfun_impl**. **clone** is the polymorphic copy-constructor and is usually easy to adapt. **objfun_impl** is the heart of your problem: it computes the fitness vector of the corresponding decision vector. It is usually called all over from the optimizers, so you definitely want to make this method as efficient, clean and correct as possible.
+Next for some refactoring in the ```.cpp```: implement all the functions and methods you like, but what really counts are two methods that you necessarily need to implement: ```clone``` and ```objfun_impl```. ```clone``` is the polymorphic copy-constructor and is usually easy to adapt. ```objfun_impl``` is the heart of your problem: it computes the fitness vector of the corresponding decision vector. It is usually called all over from the optimizers, so you definitely want to make this method as efficient, clean and correct as possible.
 
-After you finished implementing the objective function, you can add more nice things like **get_name** or **human_readable_extra** to enhance the user experience. Depending on your problem, you also might want to override the base-implementations of several other methods, i.e. like **compute_constraints_impl**, which you need for constrained optimization problems. For deeper enlightment you should check out the documentation of the **base** problem class, from which every problem is derived in PaGMO.
+After you finished implementing the objective function, you can add more nice things like **get_name** or ```human_readable_extra``` to enhance the user experience. Depending on your problem, you also might want to override the base-implementations of several other methods, i.e. like ```compute_constraints_impl```, which you need for constrained optimization problems. For deeper enlightment you should check out the documentation of the ```base``` problem class, from which every problem is derived in PaGMO.
 
-Finished? Then Lets add your new problem to **problems.h** under **/src**! Next we need to add your code to the cmake-file so that it will be compiled. Open **/src/CMakeLists.txt** and add you problemfile to the list. Should like like
+Finished? Then Lets add your new problem to ```problems.h``` under ```/src```! Next we need to add your code to the cmake-file so that it will be compiled. Open ```/src/CMakeLists.txt``` and add you problemfile to the list. Should like like
 
     ${CMAKE_CURRENT_SOURCE_DIR}/problem/verydifficultproblem.cpp
 
@@ -70,7 +70,7 @@ Done! If everything worked fine, you will be able to use your problem within C++
 
 should do. Note that you will not see your problem within PyGMO! If you want your problem to be accessible via the Python interface, you have to expose your problem to PyGMO! There is another entry in this guide for doing the Python-bindings, so keep on reading.
 
-Oh, but one last thing: we are not big in automated testing, but we do have some, so please add your problem to **tests/serialization_problems.cpp**. It basically tests if the cumbersome serialization part I was talking about works as supposed. Add your problem to the long list - should look like:
+Oh, but one last thing: we are not big in automated testing, but we do have some, so please add your problem to ```tests/serialization_problems.cpp```. It basically tests if the cumbersome serialization part I was talking about works as supposed. Add your problem to the long list - should look like:
 
     probs_new.push_back(problem::verydifficultproblem(1,2,3).clone());
     probs.push_back(problem::verydifficultproblem(4,5,6).clone());
@@ -85,7 +85,7 @@ Check and celebrate, if you have not forgotten something. If you have, don't wor
 
 ## HOWTO: Program new algorithms into PaGMO (C++)  ##
 
-You can almost blindly apply everything written under the previous HOWTO to the programming of algorithms as well. You will find them in **src/algorithm** and you can also clone one as a starting point. Recommended headers in the **.h**-file are
+You can almost blindly apply everything written under the previous HOWTO to the programming of algorithms as well. You will find them in ```src/algorithm``` and you can also clone one as a starting point. Recommended headers in the ```.h```-file are
 
     #include "../config.h"
     #include "base.h"
