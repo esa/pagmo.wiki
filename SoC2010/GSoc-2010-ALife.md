@@ -59,6 +59,7 @@ This second stage should concentrate on increasing the flexibility, usability & 
 ![](images/Picture_1.png)![](images/Picture_2.png) 
 
 * GUI for increased flexibility provided to the user. ![](images/ok.png =17x17)
+
 ![](images/AlifeGUI.png)
 
 ### Reports  ###
