@@ -1,17 +1,21 @@
-
 The **ALife on Asteroids** project will try to use the recently released [PyBrain](http://pybrain.org/) python modules to allow for an easy interface between optimization techniques, machine learning algorithms and ALife simulations. This allows also to define ALife type of optimization tasks (see [Evolutionary Robotics](http://en.wikipedia.org/wiki/Evolutionary_robotics)) that have been one of the targets of PaGMO <http://www.esa.int/gsp/ACT/ai/op/roboticislands.html> With the release of PaGMO V1.0 it will be possible for users to define problems directly from Python and thus it becomes natural to think to exploit the synergies among the two projects.
+
 The evolution of artificial life on an asteroid-like environment will be the target simulation of this project. Variable creatures should evolve a "walking" behaviour in various gravitational environments. 
+
 **Student**: John Glover
+
 **Mentors**: Eduardo Martin Moraud, Dario Izzo
-__
 
 ## Context & Previous Work ##
 
 **Technical Details**:
+
 The idea is to implement a pagmo::problem (in Python) interfacing a physics/ALife simulator and a machine learning toolbox. The problem would define an artificial life type of task aimed at evolving a walking behaviour of a multi-legged creature on a weak-gravity micro-planet. For the physical simulation [ODE](http://www.ode.org/) (or similar) can be used. For the neural network architecture definition PyBrain is a suggested possibility.
+
 **Related Reading **:
 
 * PaGMO applied to Evolutionary Robotics: <http://www.esa.int/gsp/ACT/doc/AI/pub/ACT-RPR-AI-2009-galapagos.pdf>
+
 * Evolving Adaptive Behaviors: A Review: <http://www.plosbiology.org/article/info:doi%2F10.1371%2Fjournal.pbio.1000292>
 
 ## Timeline  ##
@@ -25,7 +29,7 @@ Preliminary concepts & tasks
 * More in-depth details on Evolutionary Robotics (ER) problems, and how these are tackled in PaGMO: Stochastic programming, re-evaluation of individuals after migrations etc (ex. of the Inventory problem)
 
 * First examples of the use & modification of graphical environments in PyBrain (definition of environments & tasks, use of PyODE etc)
-__
+
 **Interim Period**
 (Phase 1: May 24 - July 12 = 1.5 moths)
 The first phase will be focused on creating the skeleton of the working environment:
@@ -42,18 +46,20 @@ This second stage should concentrate on increasing the flexibility, usability & 
 ### Ongoing activities  ###
 
 
-* Creation of the Physical world ( Asteroid 3D Mesh-grid & Simple creature)  ![](ok.png)
-![](alife1.png)![](alife6.png)    ![](alife8.png)
+* Creation of the Physical world ( Asteroid 3D Mesh-grid & Simple creature)![](images/ok.png =17x17)
 
-* Setting up the neuro-controller, e.g.  Recurrent Neural Network that controls the robot's movements. Random initialisation of the weights for now. ![](ok.png)
+![](images/alife1.png)![](images/alife6.png) ![](images/alife8.png)
 
-* Linking with PaGMO. ![](ok.png)
+* Setting up the neuro-controller, e.g.  Recurrent Neural Network that controls the robot's movements. Random initialisation of the weights for now. ![](images/ok.png =17x17)
 
-* Adding texture to the asteroid. ![](ok.png)
-![](Picture_1.png)![](Picture_2.png) 
+* Linking with PaGMO. ![](images/ok.png =17x17)
 
-* GUI for increased flexibility provided to the user. ![](ok.png)
-![](AlifeGUI.png)
+* Adding texture to the asteroid. ![](images/ok.png =17x17)
+
+![](images/Picture_1.png)![](images/Picture_2.png) 
+
+* GUI for increased flexibility provided to the user. ![](images/ok.png =17x17)
+![](images/AlifeGUI.png)
 
 ### Reports  ###
 
