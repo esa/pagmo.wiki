@@ -1,7 +1,9 @@
-
 The **CUDA Massively Parallel Trajectory Evolution** project tries to use GPGPU computing, which has recently become a strong focus of scientific computing (often allowing for substantial speed-ups in CPU intensive tasks). Since the computation involved in evolving neurocontrollers for spacecraft trajectories can be extremely time consuming and require a large number of numerical integrations, the appeal of high performance GPGPU computing is obvious. 
+
 The goal of this project is to parallelise a neurocontroller evolution for a spacecraft docking sequence.
+
 **Students**: Kashif Kaleem, Tee
+
 **Mentors**: [Juxi Leitner](User:Juxi), Francesco Biscani
 
 ## Previous Work / Context  ##
