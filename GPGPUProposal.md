@@ -1,24 +1,32 @@
-
 ## OpenCL massively parallel docking trajectory evolution  ##
 
 proposals from the GSoC applications ...
 
 ## Comments  ##
 
-    I would also design a flexible interface to integrate these CUDA implementations into PaGMO. This interface would facilitate future CUDA implementations of other parallelizeable functions in PaGMO and provide a common framework.
+I would also design a flexible interface to integrate these CUDA implementations into PaGMO. This interface would facilitate future CUDA implementations of other parallelizeable functions in PaGMO and provide a common framework.
+
 openCL is very promising (it handles NVIDIA, ATI cards), but it is just the beginning and so it is still to new.
+
 mainly 2 ways : The CUDA implementation could be absolutely transparent to the user. If a compatible device is detected, it is the CUDA version of functions, which is used. The second choice is two provided CUDA functions (with a suffix _cu for example) to the user, which decides to use them or not.
 Another significant choice is the floating point precision, which is used in CUDA. Indeed for most of the CUDA devices (except the new generation) using the double precision is much slower (around 8 times) than the single precision. So we have to decide if we give priority to precision or speed.
 We have also to decide if we support multi-card (SLI) or not. Indeed, the computation on multi-cards is not transparent in CUDA.
+
 Some parameters, which are used in the execution of CUDA kernels (functions) depend much on the hardware (the model of the card). We have to decide if these parameters will be computed at the build-time (in the installation procedure), or at the running-time (in a initialization function).
 I think that these design choices must be well analyzed at the beginning of the project in order to start the implementation phase in good condition.
+
 Project Architecture and My Approach towards it
+
 As mentioned on the website my aim is to perform three tasks:
+
 a)     Develop a parallel numerical integrator to run on GPU: This will require solving ODE using Runge Kutta method (having a fixed step size).
 b)    The equations governing the spacecraft's dynamics: This will also have certain equations which have to be parallelized ( the Hill-Clohessy-Wiltshire equations ).
 c)      Neural network representation of the spacecraft control: Will have equations which cannot be paralleized but for the training of the neural network and the optimization these calculations need to be done many times, this can be done in parallel on GPU using CUDA.
+
 Then combine the results at the end.
+
 The method would be to allocate memory space in GPU (cudaMalloc) then  transfer the contents from the main memory to the GPU memory (cudaMemcpy) using the inbuilt CUDA functions . Then identify the parallelism in the method and implement it accordingly (inside the kernel function). It could be task parallel or data parallel. Gather the output to the GPU global memory and then copy it back to the CPU main memory.
+
 1)    We know that each thread has its own local storage . If the thread needs a particular data repeatedly, I will copy the data to the threads own local storage. This will reduce the latency.
 2)    Each block of threads have a shared  memory. Suppose a block of threads uses a particular data repeatedly, I would copy the contents to the shared memory of the block. This will again reduce latency.
 Further I will use the other methods of optimization after reading CUDA manuals so that the code runs faster.
@@ -43,36 +51,36 @@ August 9                 - Submit final source code and documentation.
 ### 1  ###
 
 1)    PHASE 0: From now till May 23rd  2010
-        Identify how to make the ODE Runge-Kutta solver parallel and confirm the same with mentor.
-        Look at the part of the code which calls the ODE solver function (using boost libraries).
-        Then write an algorithm for the parallel ODE solver, which would be later implemented in CUDA (identify the allocation blocks and threads).
-        Read upon necessary material on Orbital Mechanics (HCW equations, (<https://netfiles.uiuc.edu/prussing/www/OM.html> chapter 8)). Understand what algorithm is used. Design the parallel algorithm which would parallelize the equations in order to make the program run faster.
-        Now the 3rd part, look at the neural network representation part of code. Read necessary material on internet. Go through the code, identify the part which has to be repeatedly performed.
+*        Identify how to make the ODE Runge-Kutta solver parallel and confirm the same with mentor.
+*        Look at the part of the code which calls the ODE solver function (using boost libraries).
+*        Then write an algorithm for the parallel ODE solver, which would be later implemented in CUDA (identify the allocation blocks and threads).
+*        Read upon necessary material on Orbital Mechanics (HCW equations, (<https://netfiles.uiuc.edu/prussing/www/OM.html> chapter 8)). Understand what algorithm is used. Design the parallel algorithm which would parallelize the equations in order to make the program run faster.
+*        Now the 3rd part, look at the neural network representation part of code. Read necessary material on internet. Go through the code, identify the part which has to be repeatedly performed.
 2)    PHASE 1: From 24th May – 10th June (2.5 weeks)
 AIM:
 {Write and Run the CUDA code for ODE Solving}
 {Optimize the CUDA code for Runge-Kutta(I have mentioned techniques for the same on page 6 )}
 Methodology in chronological order:
-        Go through the Runge-Kutta parallel method. Develop the proper algorithm.
-        Complete  writing code (CUDA). ). Make sure there is proper thread synchronization. No race condition is created.(confirm with mentor)
-        Try to run the code on a machine with CUDA enabled card.
-        Fix compilation/run time errors if any. (check syntax, include libraries, proper allocation and free-ing of space.)
-        Feed dummy input and check the output, check whether it gives correct answers. Check the same with different test cases and compare results. (in case of errors, check synchronization of threads, check race condition if any. )
-        Also check whether emulation of the code on the CPU gives same and correct results or not. (using the flag for emulation with NVCC command).
-        Once results are perfect, check the speed up. Now optimize the code using one method at a time and keep checking speedups.
-        After optimization , again use all test cases to check whether the code gives correct results or not. Test CPU emulation results also.
+*        Go through the Runge-Kutta parallel method. Develop the proper algorithm.
+*        Complete  writing code (CUDA). ). Make sure there is proper thread synchronization. No race condition is created.(confirm with mentor)
+*        Try to run the code on a machine with CUDA enabled card.
+*        Fix compilation/run time errors if any. (check syntax, include libraries, proper allocation and free-ing of space.)
+*        Feed dummy input and check the output, check whether it gives correct answers. Check the same with different test cases and compare results. (in case of errors, check synchronization of threads, check race condition if any. )
+*        Also check whether emulation of the code on the CPU gives same and correct results or not. (using the flag for emulation with NVCC command).
+*        Once results are perfect, check the speed up. Now optimize the code using one method at a time and keep checking speedups.
+*        After optimization , again use all test cases to check whether the code gives correct results or not. Test CPU emulation results also.
 3)    PHASE 2: From 11th June – 6th July(3.5 weeks)
 {Write and Run the CUDA code for equations governing the space-craft dynamics (hill clohessey Wiltshire equations)}
 {Optimize the CUDA code for the same(I have mentioned techniques for the same on page 6 )}
 Methodology in chronological order:
-        identify the allocation of blocks and threads. (how many blocks, how many threads in each block?)
-        Complete  writing code (CUDA). ). Make sure there is proper thread synchronization. No race condition is created.(confirm with mentor)
-        Try to run the code on a machine with CUDA enabled card.
-        Fix compilation/run time errors if any. (check syntax, include libraries, proper allocation and free-ing of space.)
-       how to perform test on it. Then perform the tests.
-        Also check whether emulation of the code on the CPU gives same and correct results or not. (using the flag for emulation with NVCC command).
-        Once results are perfect, check the speed up. Now optimize the code using one method at a time and keep checking speedups.
-        After optimization , again use all test cases to check whether the code gives correct results or not. Test CPU emulation results also.
+*        identify the allocation of blocks and threads. (how many blocks, how many threads in each block?)
+*        Complete  writing code (CUDA). ). Make sure there is proper thread synchronization. No race condition is created.(confirm with mentor)
+*        Try to run the code on a machine with CUDA enabled card.
+*        Fix compilation/run time errors if any. (check syntax, include libraries, proper allocation and free-ing of space.)
+*       how to perform test on it. Then perform the tests.
+*        Also check whether emulation of the code on the CPU gives same and correct results or not. (using the flag for emulation with NVCC command).
+*        Once results are perfect, check the speed up. Now optimize the code using one method at a time and keep checking speedups.
+*        After optimization , again use all test cases to check whether the code gives correct results or not. Test CPU emulation results also.
 Mid-term submission. Check all the work done again.
 And prepare for submission (2 days).
 4)   PHASE 3: From 9th July –  9th August (1 month)
@@ -80,13 +88,13 @@ AIM:
 {Write and Run the CUDA code for  neural network representation of the spacecraft control}
 {Optimize the CUDA code for the same(I have mentioned techniques for the same on page 6 )}
 Methodology in chronological order:
-        Make sure there is proper thread synchronization. No race condition is created.(confirm with mentor)
-        Try to run the code on a machine with CUDA enabled card.
-        Fix compilation/run time errors if any. (check syntax, include libraries, proper allocation and free-ing of space.)
-        Consult with mentor to check whether the program is correct, ask how to perform test on it. The perform the tests.
-        Also check whether emulation of the code on the CPU gives same and correct results or not. (using the flag for emulation with NVCC command).
-        Once results are perfect, check the speed up. Now optimize the code using one method at a time and keep checking speedups.
-        After optimization , again use all test cases to check whether the code gives correct results or not. Test CPU emulation results also.
+*        Make sure there is proper thread synchronization. No race condition is created.(confirm with mentor)
+*        Try to run the code on a machine with CUDA enabled card.
+*        Fix compilation/run time errors if any. (check syntax, include libraries, proper allocation and free-ing of space.)
+*        Consult with mentor to check whether the program is correct, ask how to perform test on it. The perform the tests.
+*        Also check whether emulation of the code on the CPU gives same and correct results or not. (using the flag for emulation with NVCC command).
+*        Once results are perfect, check the speed up. Now optimize the code using one method at a time and keep checking speedups.
+*        After optimization , again use all test cases to check whether the code gives correct results or not. Test CPU emulation results also.
 After 9th August till 16th August
 Test all the codes, and start documenting.
 
