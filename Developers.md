@@ -19,4 +19,5 @@ Past Main Contributors:
 * [Marek Rucinski](http://www.tech.plym.ac.uk/SoCCE/robotdoc/fellows.html)
 
 * [Nicolas Weiss](http://www.dcsc.tudelft.nl/~nweiss/)
-A complete list of current developers can be found in the sourceforge pages <https://sourceforge.net/projects/pagmo/>
+
+A complete list of current developers can be found in the [PaGMO contributors page](https://github.com/esa/pagmo/graphs/contributors).
