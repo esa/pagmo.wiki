@@ -1,0 +1,28 @@
+*<span style="font-weight:bold">24.11.2011</span> 
+&nbsp; &nbsp; &nbsp; [[Image:ok.png|17px]] PyGMO 1.0.0 official release!!!!!!
+*<span style="font-weight:bold">11.11.2011</span> 
+&nbsp; &nbsp; &nbsp; [[Image:ok.png|17px]] Waiting for PyGMO 1.0.0 official release (Windows Binaries too!!!)
+*<span style="font-weight:bold">21.03.2011</span> 
+&nbsp; &nbsp; &nbsp; [[Image:ok.png|17px]] ESA/ACT was not selected to be a mentoring org in GSoC. As a consequence PaGMO will not participate to GSoC 2011. The projects proposed are still good and PaGMOers are ivited to focus their coding efforts on to them.....
+*<span style="font-weight:bold">01.03.2011</span> 
+&nbsp; &nbsp; &nbsp; [[Image:ok.png|17px]] PaGMO tries again to get into Google [http://socghop.appspot.com/ Summer of Code project 2011].
+*<span style="font-weight:bold">19.03.2010</span> 
+&nbsp; &nbsp; &nbsp; [[Image:ok.png|17px]] PaGMO has been accepted in the Google [http://socghop.appspot.com/ Summer of Code project 2010].
+*<span style="font-weight:bold">01.03.2010</span> 
+&nbsp; &nbsp; &nbsp; [[Image:ok.png|17px]] PaGMO tries to get into Google [http://socghop.appspot.com/ Summer of Code project 2010].
+*<span style="font-weight:bold">01.02.2010</span> 
+&nbsp; &nbsp; &nbsp; [[Image:ok.png|17px]] Some progress on the next release is described in [http://www.bluescarni.info/index.php?q=node/270 Francesco's blog post]
+*<span style="font-weight:bold">01.12.2009</span> 
+&nbsp; &nbsp; &nbsp; [[Image:ok.png|17px]] PaGMO V1.0 is being prepared, release is scheduled for June 2010. Constrained multiobjective and integer optimization will be supported. [http://www.sbsi-sol-optimize.com/asp/sol_product_snopt.htm SNOPT], [https://projects.coin-or.org/Ipopt IPOPT], [http://docs.scipy.org/doc/scipy/reference/tutorial/optimize.html SciPy], [http://www.gnu.org/software/gsl/manual/html_node/Multidimensional-Minimization.html GSL] and [http://ab-initio.mit.edu/wiki/index.php/NLopt NLopt] wrappers will be included.
+*<span style="font-weight:bold">01.10.2009</span> 
+&nbsp; &nbsp; &nbsp; [[Image:ok.png|17px]] PaGMO is being used in the European Space Agency [http://www.esa.int/gsp/ACT/ai/op/roboticislands.html study on Evolutionary Robotics]. ([http://www.youtube.com/user/AdvancedConcepts#p/a/u/0/hQ6U28EDXzw watch the movie!!])
+*<span style="font-weight:bold">15.06.2009</span> 
+&nbsp; &nbsp; &nbsp; [[Image:ok.png|17px]] The first public version of PaGMO is available for download.
+*<span style="font-weight:bold">28.05.2009</span> 
+&nbsp; &nbsp; &nbsp; [[Image:ok.png|17px]] A first verison of the quick tutorial for Python is online
+*<span style="font-weight:bold">25.05.2009</span> 
+&nbsp; &nbsp; &nbsp; [[Image:ok.png|17px]] The documentation is online and has been updated
+* <span style="font-weight:bold">22.05.2009</span> 
+&nbsp; &nbsp; &nbsp; [[Image:Bulb.png|17px]] The quick tutorial for Python is being written
+* <span style="font-weight:bold">19.05.2009</span> 
+&nbsp; &nbsp; &nbsp; [[Image:ok.png|17px]] PaGMo's Wiki was born!
