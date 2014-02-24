@@ -1,0 +1,201 @@
+== Mentors for GSoC2014 ==
+
+===<div id="Dario"; style="font-size: 90%; padding:0.4em; background-color:#eeeeee; border-bottom:1px solid #aaaaaa; text-align: left;">'''Dario Izzo (MadSax)'''</div>===
+<div style="background:#ffffff; padding:0.2em 0.4em 0.2em 0.4em;">
+{| style="border: 0; margin: 0;" cellpadding="3"
+| valign="top" width="10%"| 
+[[Image:MadSax.jpg|thumb|none|100px|]]
+| valign="top" width="35%"|
+'''Contact me:'''
+* '''Mobile Number:''' I have no mobile :)
+* '''Office Number:''' +31 71-565 3511	
+* '''email:''' [mailto:dario.izzo@esa.int dario.izzo@gmail.com]
+* '''Skype Name:''' darioizzo
+| valign="top" width="65%"|
+'''Ask me about:''' 
+* Racing and stochastic optimization
+* Metaheuristics
+* The code base in general
+* Where are we going
+* Where do we come from
+|}
+</div>
+
+===<div id="Marcus"; style="font-size: 90%; padding:0.4em; background-color:#eeeeee; border-bottom:1px solid #aaaaaa; text-align: left;">'''Marcus Märtens (MMs)'''</div>===
+<div style="background:#ffffff; padding:0.2em 0.4em 0.2em 0.4em;">
+{| style="border: 0; margin: 0;" cellpadding="3"
+| valign="top" width="10%"| 
+[[Image:Marcusm.jpg|thumb|none|100px|]]
+| valign="top" width="35%"|
+'''Contact me:'''
+* '''Mobile Number:''' N/A
+* '''Office Number:''' N/A 	
+* '''email:''' [mailto:mmarcusx@gmail.com mmarcusx@gmail.com]
+* '''Skype Name:''' marcus.maertens
+| valign="top" width="65%"|
+'''Ask me about:''' 
+* Hypervolumes and why they are awesome
+* Anything you want to know about multi-objective optimization with PyGMO
+* How to expose functionality to Python
+* Where to find XYZ in the source code
+* How to brew a perfect green tea
+|}
+</div>
+
+===<div id="Lisa"; style="font-size: 90%; padding:0.4em; background-color:#eeeeee; border-bottom:1px solid #aaaaaa; text-align: left;">'''Annalisa Riccardi (Lisa)'''</div>===
+<div style="background:#ffffff; padding:0.2em 0.4em 0.2em 0.4em;">
+{| style="border: 0; margin: 0;" cellpadding="3"
+| valign="top" width="10%"| 
+[[File:lisa.jpg|thumb|none|100px|]]
+| valign="top" width="35%"|
+'''Contact me:'''
+* '''Mobile Number:''' +31 633249493
+* '''Office Number:''' +31 71-565 3605	
+* '''email:''' [mailto:nina1983@gmail.com nina1983@gmail.com]
+* '''Skype Name:''' annalisa.riccardi
+| valign="top" width="65%"|
+'''Ask me about:''' 
+* Multi-objective Optimization
+* Constrained Optimization
+* Non linear Programming
+* Integer Programming
+|}
+</div>
+
+
+===<div id="Daniel"; style="font-size: 90%; padding:0.4em; background-color:#eeeeee; border-bottom:1px solid #aaaaaa; text-align: left;">'''Daniel Hennes (didi)'''</div>===
+<div style="background:#ffffff; padding:0.2em 0.4em 0.2em 0.4em;">
+{| style="border: 0; margin: 0;" cellpadding="3"
+| valign="top" width="10%"| 
+[[File:daniel.jpg|thumb|none|100px|]]
+| valign="top" width="35%"|
+'''Contact me:'''
+* '''Office Number:''' +31 71-565 4611	
+* '''email:''' [mailto:daniel.hennes@gmail.com daniel.hennes@gmail.com]
+* '''Skype Name:''' danielhennes
+| valign="top" width="65%"|
+'''Ask me about:''' 
+* Parallel computing
+* Message passing
+* Python
+* Data visualization
+* Web stuff
+|}
+</div>
+
+
+===<div id="Jacco"; style="font-size: 90%; padding:0.4em; background-color:#eeeeee; border-bottom:1px solid #aaaaaa; text-align: left;">'''Jacco Geul (Karellen)'''</div>===
+<div style="background:#ffffff; padding:0.2em 0.4em 0.2em 0.4em;">
+{| style="border: 0; margin: 0;" cellpadding="3"
+| valign="top" width="10%"| 
+[[File:jacco.jpg|thumb|none|100px|]]
+| valign="top" width="35%"|
+'''Contact me:'''
+* '''Office Number:''' +1 (424) 999-8122
+* '''email:''' [mailto:jacco.geul@gmail.com jacco.geul@gmail.com]
+* '''Skype Name:''' j.geul
+| valign="top" width="65%"|
+'''Ask me about:''' 
+* C/C++
+* Python
+* Parsing
+|}
+</div>
+
+===<div id="Paul"; style="font-size: 90%; padding:0.4em; background-color:#eeeeee; border-bottom:1px solid #aaaaaa; text-align: left;">'''Paul Neculoiu (СССР)'''</div>===
+<div style="background:#ffffff; padding:0.2em 0.4em 0.2em 0.4em;">
+{| style="border: 0; margin: 0;" cellpadding="3"
+| valign="top" width="10%"| 
+[[File:paul.jpg|thumb|none|100px|]]
+| valign="top" width="35%"|
+'''Contact me:'''
+* '''Office Number:'''  +31 71-565 8786
+* '''email:'''  [mailto:P.Neculoiu@gmail.com P.Neculoiu@gmail.com]
+* '''Skype Name:'''  lemuriandezapada
+| valign="top" width="65%"|
+'''Ask me about:''' 
+* C/Cpp
+* Python
+* Optimization algorithms and machine learning
+* How to bring about the robot apocalypse without anyone noticing before it's too late
+* Cats
+|}
+</div>
+
+
+<!-- OLD MENTORS -->
+<!-- 
+===<div id="Wiktor"; style="font-size: 90%; padding:0.4em; background-color:#eeeeee; border-bottom:1px solid #aaaaaa; text-align: left;">'''Wiktor Piotrowski (WMP)'''</div>===
+<div style="background:#ffffff; padding:0.2em 0.4em 0.2em 0.4em;">
+{| style="border: 0; margin: 0;" cellpadding="3"
+| valign="top" width="10%"| 
+[[Image:Wiktor_heat.jpg|thumb|none|100px|]]
+| valign="top" width="35%"|
+'''Contact me:'''
+* '''Mobile Number:''' N/A
+* '''Office Number:''' +31 71-565 8200	
+* '''email:''' [mailto:wiktor.piotrowski@esa.int wiktor.piotrowski@esa.int]
+* '''Skype Name:''' wiktor.m.piotrowski
+| valign="top" width="65%"|
+'''Ask me about:''' 
+* Web Development
+* Constraint Programming
+* Classic constraint Problems
+* Mobile development
+|}
+</div>
+-->
+
+<!--
+===<div id="Luis"; style="font-size: 90%; padding:0.4em; background-color:#eeeeee; border-bottom:1px solid #aaaaaa; text-align: left;">'''Luís F. Simões (LFS)'''</div>===
+<div style="background:#ffffff; padding:0.2em 0.4em 0.2em 0.4em;">
+{| style="border: 0; margin: 0;" cellpadding="3"
+| valign="top" width="10%"| 
+[[Image:lfs.jpg|thumb|none|100px|]]
+| valign="top" width="35%"|
+'''Contact me:'''
+* '''gmail:''' [mailto:luis.f.m.simoes luis.f.m.simoes]
+| valign="top" width="65%"|
+'''Ask me about:''' 
+* Evolutionary Computation
+* Swarm Intelligence
+* Neuroevolution
+* Python
+|}
+</div>
+-->
+
+<!--
+===<div id="Francisco"; style="font-size: 90%; padding:0.4em; background-color:#eeeeee; border-bottom:1px solid #aaaaaa; text-align: left;">'''Francisco Fernandez-Navarro (FFN)'''</div>===
+<div style="background:#ffffff; padding:0.2em 0.4em 0.2em 0.4em;">
+{| style="border: 0; margin: 0;" cellpadding="3"
+| valign="top" width="10%"| 
+[[Image:WHO_FFN.gif|thumb|none|100px|]]
+| valign="top" width="35%"|
+'''Contact me:'''
+* '''gmail:''' [mailto:i22fenaf@gmail.com Francisco]
+| valign="top" width="65%"|
+'''Ask me about:''' 
+* Statistical Comparison of Algorithms
+* Machine Learning
+* Python
+|}
+</div>
+-->
+
+<!--
+===<div id="JJ Merelo"; style="font-size: 90%; padding:0.4em; background-color:#eeeeee; border-bottom:1px solid #aaaaaa; text-align: left;">'''Juan J. Merelo Guervós (JJ)'''</div>===
+<div style="background:#ffffff; padding:0.2em 0.4em 0.2em 0.4em;">
+{| style="border: 0; margin: 0;" cellpadding="3"
+| valign="top" width="10%"| 
+[[Image:WHO_JJ.gif|thumb|none|100px|]]
+| valign="top" width="35%"|
+'''Contact me:'''
+* '''gmail:''' [mailto:jmerelo@geneura.ugr.es JJ Merelo] 
+| valign="top" width="65%"|
+'''Ask me about:''' 
+* Evolutionary algorithms and complex networks are two of my mains fields of research: http://scholar.google.com/citations?user=gFxqc64AAAAJ 
+* My main programming languages are Perl and JavaScript, but I understand Python.
+|}
+</div>
+-->
