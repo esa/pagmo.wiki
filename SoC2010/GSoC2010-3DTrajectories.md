@@ -14,8 +14,8 @@ to be added
 
 ### Timeline  ###
 
-![Screenshot of Trajectory3D example1.py, a simple trajectory from Earth to Mars.](File:traj3d_screenshot.png)
-![Screenshot of Trajectory3D example2.py, a more complex multiple gravity assist trajectory of the Cassini to Saturn.](File:traj3d_screenshot2.png)
+![Screenshot of Trajectory3D example1.py, a simple trajectory from Earth to Mars.](images/traj3d_screenshot.png)
+![Screenshot of Trajectory3D example2.py, a more complex multiple gravity assist trajectory of the Cassini to Saturn.](images/traj3d_screenshot2.png)
 The timeline is not set in stone and is subject to change.
 
 #### April 26 - 0. Research ####
