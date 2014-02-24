@@ -48,15 +48,16 @@ July 25 to Aug 2           -  Integrate all the individual components and interf
 August 3 to Aug 8     -  Work with mentor to test and make final changes.
 August 9                 - Submit final source code and documentation.
 
-### 1  ###
+## 1  ##
 
-1)    PHASE 0: From now till May 23rd  2010
+###PHASE 0: From now till May 23rd  2010 ###
 *        Identify how to make the ODE Runge-Kutta solver parallel and confirm the same with mentor.
 *        Look at the part of the code which calls the ODE solver function (using boost libraries).
 *        Then write an algorithm for the parallel ODE solver, which would be later implemented in CUDA (identify the allocation blocks and threads).
 *        Read upon necessary material on Orbital Mechanics (HCW equations, (<https://netfiles.uiuc.edu/prussing/www/OM.html> chapter 8)). Understand what algorithm is used. Design the parallel algorithm which would parallelize the equations in order to make the program run faster.
 *        Now the 3rd part, look at the neural network representation part of code. Read necessary material on internet. Go through the code, identify the part which has to be repeatedly performed.
-2)    PHASE 1: From 24th May – 10th June (2.5 weeks)
+
+###PHASE 1: From 24th May – 10th June (2.5 weeks) ###
 AIM:
 {Write and Run the CUDA code for ODE Solving}
 {Optimize the CUDA code for Runge-Kutta(I have mentioned techniques for the same on page 6 )}
@@ -69,7 +70,7 @@ Methodology in chronological order:
 *        Also check whether emulation of the code on the CPU gives same and correct results or not. (using the flag for emulation with NVCC command).
 *        Once results are perfect, check the speed up. Now optimize the code using one method at a time and keep checking speedups.
 *        After optimization , again use all test cases to check whether the code gives correct results or not. Test CPU emulation results also.
-3)    PHASE 2: From 11th June – 6th July(3.5 weeks)
+###PHASE 2: From 11th June – 6th July(3.5 weeks)###
 {Write and Run the CUDA code for equations governing the space-craft dynamics (hill clohessey Wiltshire equations)}
 {Optimize the CUDA code for the same(I have mentioned techniques for the same on page 6 )}
 Methodology in chronological order:
@@ -83,7 +84,8 @@ Methodology in chronological order:
 *        After optimization , again use all test cases to check whether the code gives correct results or not. Test CPU emulation results also.
 Mid-term submission. Check all the work done again.
 And prepare for submission (2 days).
-4)   PHASE 3: From 9th July –  9th August (1 month)
+
+###PHASE 3: From 9th July –  9th August (1 month)###
 AIM:
 {Write and Run the CUDA code for  neural network representation of the spacecraft control}
 {Optimize the CUDA code for the same(I have mentioned techniques for the same on page 6 )}
