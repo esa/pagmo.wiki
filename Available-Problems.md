@@ -3,6 +3,7 @@ In this section you will get an overview of the already implemented problems in 
 ## **Standard Functions**: ##
 
 PaGMO offers a number of famous standard functions commonly used to benchmark the performance of different solvers. These include Ackley, Rosenbrock, Rastrigin, Schwefel, Griewank function for continuous box-constrained single objective optimization, Golomb-ruler, Knapsack for integer programming and others....
+
 ![](images/rastrigin.gif)
 ![](images/rosenbrock.png)
 
