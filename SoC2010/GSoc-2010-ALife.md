@@ -46,19 +46,19 @@ This second stage should concentrate on increasing the flexibility, usability & 
 ### Ongoing activities  ###
 
 
-* Creation of the Physical world ( Asteroid 3D Mesh-grid & Simple creature)![](images/ok.png =17x17)
+* Creation of the Physical world ( Asteroid 3D Mesh-grid & Simple creature)![](images/ok.png)
 
 ![](images/alife1.png)![](images/alife6.png) ![](images/alife8.png)
 
-* Setting up the neuro-controller, e.g.  Recurrent Neural Network that controls the robot's movements. Random initialisation of the weights for now. ![](images/ok.png =17x17)
+* Setting up the neuro-controller, e.g.  Recurrent Neural Network that controls the robot's movements. Random initialisation of the weights for now. ![](images/ok.png)
 
-* Linking with PaGMO. ![](images/ok.png =17x17)
+* Linking with PaGMO. ![](images/ok.png)
 
-* Adding texture to the asteroid. ![](images/ok.png =17x17)
+* Adding texture to the asteroid. ![](images/ok.png)
 
 ![](images/Picture_1.png)![](images/Picture_2.png) 
 
-* GUI for increased flexibility provided to the user. ![](images/ok.png =17x17)
+* GUI for increased flexibility provided to the user. ![](images/ok.png)
 
 ![](images/AlifeGUI.png)
 
