@@ -1,0 +1,106 @@
+{| cellspacing="5" width="100%"  border="1" cellpadding="5" align="center"|
+|- valign="top"
+|width="50%" class="MainPageBG" style="border: 1px solid #cef2e0; color: #000; background-color: #FFFFFF"|
+<span style="color:blue;font-size:150%;">Welcome to PaGMO/PyGMO</span> 
+<hr>
+'''Pa'''rallel '''G'''lobal '''M'''ultiobjective '''O'''ptimizer (and its Python alter ego [http://pagmo.sourceforge.net/pygmo/index.html PyGMO]) offers a user-friendly access to a wide array of global and local optimization [http://pagmo.sourceforge.net/pygmo/documentation/algorithms.html algorithms] and  [http://pagmo.sourceforge.net/pygmo/documentation/problems.html problems]. The main purpose of the software is to provide a  parallelization engine common to all algorithms through the 'generalized island model'. Initially developed within the [http://www.esa.int/esaCP/index.html European Space Agency], the code was intended to help the automated design of interplanetary trajectories and spacecraft transfers in general. The user can implement his own problem and algorithm both in C++ and in Python.
+
+<table width="75%" border="0" align="center" bgcolor="#00FF00">
+ <tr>
+  <td width="33%" align="center">[[Developers | Developers]]
+  </td>
+  <td width="33%" align="center">[[Publications | Publications]]
+  </td>
+<td width="33%" align="center">[[Credits | Credits]]
+  </td>
+ </tr>
+
+</table>
+
+
+
+|}
+
+{| cellspacing="5" width="100%"  border="0" cellpadding="5" align="center"|
+|- valign="top"
+|width="100%" class="MainPageBG" style="border: 1px solid  #FFFFFF; color: #000; background-color: #FFFFFF"|
+|}
+
+{| cellspacing="5" width="100%"  border="0" cellpadding="5" align="center"|
+|- valign="top"
+|width="30%" class="MainPageBG" style="border: 1px solid grey; color:grey; background-color: #FFFFFF"|
+{|width="100%" cellpadding="5" cellspacing="5" style="vertical-align:top"
+<span style="font-size:110%;font-weight:bold;text-align:center;color:blue">Users</span>
+<hr> 
+[[Image:indi.png|25px|right]]
+*[http://pagmo.sourceforge.net/pygmo/index.html PyGMO  docs (sphinx) Python]
+*[http://pagmo.sourceforge.net/pagmo/index.html Pagmo docs (doxygen) C++ ]
+*[[Quick Tutorial (C++) | Quick Tutorial of PaGMO (C++)]]
+*[http://pagmo.sourceforge.net/pygmo/tutorials/index.html Tutorials for PyGMO (Python)]
+*[http://sourceforge.net/p/pagmo/tickets/?source=navbar Tickets]
+*[[IRC_channel | IRC channel]]
+*[[Release History]]
+*[[V1.1.5 Release Notes | V1.1.5 Release Notes]]
+|}
+
+|width="30%" class="MainPageBG" style="border: 1px solid grey; color: #000000; background-color: #FFFFFF"|
+{|width="100%" cellpadding="5" cellspacing="5" style="vertical-align:top
+<span style="font-size:110%;font-weight:bold;text-align:center;color:blue">Administrators</span>
+<hr> 
+[[Image:islands.png|55px|right]]
+*[[Installing/Upgrading | Installing]]
+*[[Guide to Compilation | Guide to Compilation]]
+**[[Compilation on 32bit Windows MSVC]]
+**[[Compilation on 64bit Windows]]
+*** PaGMO (C++) works
+*** PyGMO (Python) doesn't; let us know if you succeed
+|}
+
+|width="30%" class="MainPageBG" style="border: 1px solid grey; color: #000000; background-color: #FFFFFF"|
+{|width="100%" cellpadding="5" cellspacing="5" style="vertical-align:top
+<span style="font-size:110%;font-weight:bold;text-align:center;color:blue">Developers</span>
+<hr> 
+[[Image:Archi.png|75px|right]]
+*[https://sourceforge.net/p/pagmo/code/ci/fc0ee112935ed5333a8f9cf7eb76f4878dfebc8b/tree/ Source Code (browse git repo)]
+*[[Summer of Code 2014]]
+*[https://sourceforge.net/p/pagmo/tickets/?source=navbar Development roadmap]
+*[[Developing guide | Developing guide]]
+*[[Coding Style | Coding Style]]
+*[[Tests | PyGMO.run_test()]]
+*[[GIT commit access | GIT commit access]]
+*[https://lists.sourceforge.net/lists/listinfo/pagmo-devel Mailing list]
+|}
+|} 
+
+{| cellspacing="5" width="100%"  border="0" cellpadding="5" align="center"|
+|- valign="top"
+|width="100%" class="MainPageBG" style="border: 1px solid  #FFFFFF; color: #000; background-color: #FFFFFF"|
+|}
+
+{| cellspacing="5" width="100%"  border="0" cellpadding="5" align="center"|
+|- valign="top"
+|width="25%" class="MainPageBG" style="border: 1px solid grey; color:grey; background-color: #FFFFFF"|
+{|width="100%" cellpadding="5" cellspacing="5" style="vertical-align:top"
+<span style="font-size:110%;font-weight:bold;text-align:center;color:blue">Current Version</span>
+<hr> 
+* Current version is V1.1.5. The Windows autoinstaller for PyGMO (python 2.7) can be downloaded [https://sourceforge.net/projects/pagmo/files/latest/download here]. For linux/OSx it is  easy to  [https://sourceforge.net/apps/mediawiki/pagmo/index.php?title=Guide_to_Compilation compile and install] for your architecure.
+|}
+
+
+|width="75%" class="MainPageBG" style="border: 1px solid grey; color: #000000; background-color: #FFFFFF"|
+{|width="100%" cellpadding="5" cellspacing="5" style="vertical-align:top
+<span style="font-size:110%;font-weight:bold;text-align:center;color:blue">News</span>
+<hr> 
+*<span style="font-weight:bold">11.02.2014</span> 
+&nbsp; &nbsp; &nbsp; [[Image:ok.png|17px]] Putting down idea for the next GSoC! 
+*<span style="font-weight:bold">14.10.2013</span> 
+&nbsp; &nbsp; &nbsp; [[Image:ok.png|17px]] [http://pagmo.sourceforge.net/pygmo/index.html PyGMO 1.1.5] Released. 
+*<span style="font-weight:bold">18.03.2013</span> 
+&nbsp; &nbsp; &nbsp; [[Image:ok.png|17px]] Coding starts on our 5 projects of GSoC
+*<span style="font-weight:bold">18.03.2013</span> 
+&nbsp; &nbsp; &nbsp; [[Image:ok.png|17px]] PaGMO/PyGMO is accepted as a mentoring organization for Google Summer of Code 2013. 
+|}
+|}
+
+
+[[Image:Gpl_logo0.png || right ]]
