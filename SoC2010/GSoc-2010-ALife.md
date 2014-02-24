@@ -6,8 +6,6 @@ The evolution of artificial life on an asteroid-like environment will be the tar
 
 **Mentors**: Eduardo Martin Moraud, Dario Izzo
 
-__
-
 ## Context & Previous Work ##
 
 **Technical Details**:
@@ -31,7 +29,7 @@ Preliminary concepts & tasks
 * More in-depth details on Evolutionary Robotics (ER) problems, and how these are tackled in PaGMO: Stochastic programming, re-evaluation of individuals after migrations etc (ex. of the Inventory problem)
 
 * First examples of the use & modification of graphical environments in PyBrain (definition of environments & tasks, use of PyODE etc)
-__
+
 **Interim Period**
 (Phase 1: May 24 - July 12 = 1.5 moths)
 The first phase will be focused on creating the skeleton of the working environment:
@@ -48,18 +46,20 @@ This second stage should concentrate on increasing the flexibility, usability & 
 ### Ongoing activities  ###
 
 
-* Creation of the Physical world ( Asteroid 3D Mesh-grid & Simple creature)  ![](ok.png)
-![](alife1.png)![](alife6.png)    ![](alife8.png)
+* Creation of the Physical world ( Asteroid 3D Mesh-grid & Simple creature)![](images/ok.png =17x17)
 
-* Setting up the neuro-controller, e.g.  Recurrent Neural Network that controls the robot's movements. Random initialisation of the weights for now. ![](ok.png)
+![](images/alife1.png)![](images/alife6.png) ![](images/alife8.png)
 
-* Linking with PaGMO. ![](ok.png)
+* Setting up the neuro-controller, e.g.  Recurrent Neural Network that controls the robot's movements. Random initialisation of the weights for now. ![](images/ok.png =17x17)
 
-* Adding texture to the asteroid. ![](ok.png)
-![](Picture_1.png)![](Picture_2.png) 
+* Linking with PaGMO. ![](images/ok.png =17x17)
 
-* GUI for increased flexibility provided to the user. ![](ok.png)
-![](AlifeGUI.png)
+* Adding texture to the asteroid. ![](images/ok.png =17x17)
+
+![](images/Picture_1.png)![](images/Picture_2.png) 
+
+* GUI for increased flexibility provided to the user. ![](images/ok.png =17x17)
+![](images/AlifeGUI.png)
 
 ### Reports  ###
 
