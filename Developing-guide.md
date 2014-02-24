@@ -1,6 +1,6 @@
 ## Intro  ##
 
-![](images/Don_t_panic.jpg =300x225) 
+![](images/Don_t_panic.jpg) 
 
 Developing PaGMO can freak you out sometimes, but remember: don't panic! There is an answer to life, the universe and everything - even to PaGMO! This developing guide is a tiny contribution to help you solve all the "how do I do xyz?" and "where is alpha-beta-gamma?" questions. It also gives you checklists for implementing common features. So have a look here if you are stuck or want to know more. If you feel something is really missing in this guide and would help your co-developers avoid severe frustration, please remember that this is a wiki! the main idea of a wiki is that people put their stuff in it, right? So don't be shy and have some fun.
 
