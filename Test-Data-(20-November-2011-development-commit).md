@@ -1,3 +1,4 @@
+```
 Trials: 200 - Population size: 20 - Generations: 500
 Testing problem: Schwefel, Dimension: 10
 With Population Size: 20
@@ -455,3 +456,4 @@ With Population Size: 20
     Best:	-4.07884926587
     Mean:	nan
  Std:	nan
+```
