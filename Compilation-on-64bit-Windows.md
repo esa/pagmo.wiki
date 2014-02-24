@@ -1,4 +1,3 @@
-
 ## Disclaimer  ##
 
 It is not known that someone would succeed building 64bit windows version of PyGMO.
@@ -22,8 +21,10 @@ This seems to be tricky.  You can get these either from project mingw-build or m
 It is clear that you need the tool that runs on 64bit windows and creates 64bit windows.
 So the filename should contain strings line "x86_64", "x64", "win64", and so on.
 But the filename should not contain "i686", "linux", "cygwin", "darwin", these are all cross-compile tools of one kind or another.
+
 (It is OK if the name contains the substring "mingw32" though, that's the name of the whole project.)
 But there are still some variables I'm not sure about: shall the threading be "win32" or "posix"?  Shall we use "sjlj", "dwarf", or "seh" exception handling model?  Shall we use latest gcc or a version close to the one used to build the Python distribution?
+
 I tried mingw builds from
 <http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/rubenvb/gcc-4.8-release/>
 (file x86_64-w64-mingw32-gcc-4.8.0-win64_rubenvb.7z)
@@ -36,10 +37,14 @@ Unpack minGW to c:/, probably c:/mingw64
 ## Get MSYS  ##
 
 MinGW compiler can be used directly from windows, eg. cmd.exe.
+
 But feel very uneasy without a unixy shell, so I proceeded and installed MSYS, which is Unix-style shell (sh.exe) and a collection of useful command line utilities.
+
 Again, there are various places where you can get different variants of MSYS.
+
 I grabbed the latest from from <https://sourceforge.net/projects/mingwbuilds/files/external-binary-packages/>
 (This is really a huge collection, but it works and that's what matters.  And it contains git; that'll help later.)
+
 The downloaded package shall be unpacked to c:/msys
 Then the mingw should be connected to msys environment: add line "c:/mingw64  /mingw" to c:/msys/etc/fstab. (Create a new one if it doesn't exist.)
 Then you can start MSYS shell window by running msys.bat in c:/msys
@@ -50,69 +55,84 @@ Then you can start MSYS shell window by running msys.bat in c:/msys
 Get boost from <https://sourceforge.net/projects/boost/files/boost/>
 I have tried both the latest (1.53.0 at my time) and the one that was proven to build Win32 PyGMO (1.48.0).
 It unpacks to boost_1_53_0, but rename it to c:/boost, it will help CMake in future.
+
 Run the command:
-<pre>
+
+```
 ./bootstrap.sh --with-toolset=mingw --with-libraries=date_time,serialization,system,thread,python
-</pre>
+```
 
 The option --with-libraries limits building to the libraries that will be needed for PyGMO, and thus speeds up the build of boost significantly.
+
 Moreover, the explicit requirement of "boost_python" helps if there are problems finding the Python installation.
+
 This step generated some binaries for build, bjam.exe and b2.exe, and thus also tests whether gcc is working.
+
 Then we need to edit the generated file project-config.jam.  First, replace <tt>mingw</tt> by <tt>gcc</tt>:
-<pre>
+
+```
 sed -i s/mingw/gcc/g project-config.jam
-</pre>
+````
 
 Then edit the line about Python to describe your Python installation.  (The autodetection did not work well in my case.)
+
 This seems to be valid for my Enthought Python Distribution 7.3:
-<pre>
+
+```
         # Python configuration
         using python : 2.7 : c:/Python27 : c:/Python27/include : c:/Python27/Libs ;
-</pre>
+```
 
 Then run the build by:
-<pre>
+
+```
 ./b2 variant=release link=shared stage
-</pre>
+```
 
 
 ## Get PaGMO/PyGMO source  ##
 
 It should be as easy as
-<pre>
-git clone git://git.code.sf.net/p/pagmo/code pagmo-code
-</pre>
+
+```
+git clone git@github.com:esa/pagmo.git pagmo-code
+```
 
 and the source tree should be in subdirectory <tt>pagmo-code</tt>.  You shall have git available at the msys command prompt.
+
 (Alternatively, you can use Tortoise Git for Windows, or perhaps run the above command on a computer and copy the source tree to your Windows.)
 
 ## Get CMake  ##
 
 Download the binary package from <http://www.cmake.org/cmake/resources/software.html> -- I have used the Windows installer, it also added .../cmake/bin to PATH.
+
 I haven't managed to get any gui (cmake-gui or ccmake).
 
 ## Build PaGMO/PyGMO  ##
 
 Like this:
-<pre>
+
+```
 cd pagmo-source
 mkdir build && cd build
 cmake -G "MSYS Makefiles" -D BUILD_PYGMO:BOOL=ON ..
 make
 PATH=/c/boost/stage/lib:$PATH
 make test
-</pre>
+```
 
 The use of directory <tt>build</tt> means that the original source tree should stay intact.  If, for any reasson, you need more attempts, you can <tt>rm -r build</tt> or create another build in <tt>build2</tt>: these two won't interfere.
+
 The command <tt>make test</tt> shall verify that PaGMO (the original C++ part of the project) is built correctly.
 
 ## Install PyGMO  ##
 
 Start with
-<pre>
+
+```
 cd build
 make install
-</pre>
+```
 
 That installs PyGMO to a wrong place, usually <tt>c:/Program Files (x86)/PaGMO/</tt>
 The directory contains:
@@ -130,10 +150,12 @@ The code seems to be fragile:
 * you have to use super() in __init__, there is probably some multiple inheritance in PyGMO.problem.base
 * you shall use fixed number for dim, or the __init__ won't cooperate with deepcopy correctly
 This code seems to work on a certain installation of Windows 64.  (But "hangs" on another.)
-But for <tt>with_island=True</tt> it gets into an infinite loop: it prints "un", "dvi", "tre", "kva" repeatedly,
-as if the whole script somehow kept restarting.
+But for <tt>with_island=True</tt> it gets into an infinite loop: it prints "un", "dvi", "tre", "kva" repeatedly, as if the whole script somehow kept restarting.
+
+
 Attachment - example script <tt>pygmo-test.py</tt>:
-<pre>
+
+```
 from PyGMO import *
 from PyGMO.problem import base
 
@@ -179,5 +201,4 @@ else:
 
 print pop.champion.f
 print 'noba'
-</pre>
-
+```
