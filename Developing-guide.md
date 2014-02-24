@@ -50,13 +50,13 @@ Please note that we need to cast the const member variable and have to declare `
 
 Next for some refactoring in the ```.cpp```: implement all the functions and methods you like, but what really counts are two methods that you necessarily need to implement: ```clone``` and ```objfun_impl```. ```clone``` is the polymorphic copy-constructor and is usually easy to adapt. ```objfun_impl``` is the heart of your problem: it computes the fitness vector of the corresponding decision vector. It is usually called all over from the optimizers, so you definitely want to make this method as efficient, clean and correct as possible.
 
-After you finished implementing the objective function, you can add more nice things like **get_name** or ```human_readable_extra``` to enhance the user experience. Depending on your problem, you also might want to override the base-implementations of several other methods, i.e. like ```compute_constraints_impl```, which you need for constrained optimization problems. For deeper enlightment you should check out the documentation of the ```base``` problem class, from which every problem is derived in PaGMO.
+After you finished implementing the objective function, you can add more nice things like ```get_name``` or ```human_readable_extra``` to enhance the user experience. Depending on your problem, you also might want to override the base-implementations of several other methods, i.e. like ```compute_constraints_impl```, which you need for constrained optimization problems. For deeper enlightment you should check out the documentation of the ```base``` problem class, from which every problem is derived in PaGMO.
 
 Finished? Then Lets add your new problem to ```problems.h``` under ```/src```! Next we need to add your code to the cmake-file so that it will be compiled. Open ```/src/CMakeLists.txt``` and add you problemfile to the list. Should like like
 
     ${CMAKE_CURRENT_SOURCE_DIR}/problem/verydifficultproblem.cpp
 
-now move to **/build** and
+now move to ```/build``` and
 
     ccmake ../.
 
@@ -77,7 +77,7 @@ Oh, but one last thing: we are not big in automated testing, but we do have some
 
 Note that we should use different parameters here! In general you should avoid the default parameters while dealing with serialization and serialization tests since some processes in PaGMO assume default parameter if serialization fails, which might hide the problems and bugs from you.
 
-You can run these tests from the **/build** directory with
+You can run these tests from the ```/build``` directory with
 
     make test
 
@@ -93,7 +93,7 @@ You can almost blindly apply everything written under the previous HOWTO to the 
     #include "../types.h"
     #include "../serialization.h"
 
-Usually, your algorithm will have some parameters to tune or you might read out some internal state variables. For this you should provide getter and setter methods like ```void set_xyz(const int foo);``` and ```int get_xyz() const;```. Internally, the membervariable saving xyz should be named something like **m_foo** and should be declared as private!
+Usually, your algorithm will have some parameters to tune or you might read out some internal state variables. For this you should provide getter and setter methods like ```void set_xyz(const int foo);``` and ```int get_xyz() const;```. Internally, the membervariable saving xyz should be named something like ```m_foo``` and should be declared as private!
 
 Also keep in mind that we do have to do the serialization here in the same fashion as with the problems. Do not forget to add your membervariables to the archive, or the superheroic parallelization mechanisms of PaGMO will fail.
 
