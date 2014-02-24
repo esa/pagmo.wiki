@@ -1,5 +1,4 @@
 
-
 ## Introduction  ##
 
 The page reproduce step by step the successful compilation of PaGMO and PyGMO on Win32 with Intel compiler. The set up used is:
@@ -28,7 +27,7 @@ The libraries are now built and copied automatically to C:\boost\stage\lib. Add 
 To do this you need git available here <http://code.google.com/p/msysgit/downloads/list> or alternatively you can use Tortoise Git for Windows <http://code.google.com/p/tortoisegit/>
 You can now clone your local copy of PaGMO with the command
 <pre>
-git clone git://git.code.sf.net/p/pagmo/code pagmo-code
+git clone git@github.com:esa/pagmo.git pagmo-code
 </pre>
 
 this creates the subdirectory <tt>pagmo-code</tt> containing all the code.
