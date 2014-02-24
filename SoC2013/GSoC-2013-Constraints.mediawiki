@@ -1,7 +1,7 @@
 ='''Constraints Handling Techniques in Evolutionary Algorithms'''=
 ==Project Description==
 
-[[images/Cstrhandling.jpg | 200px | left]]
+[[images/Cstrhandling.jpg]]
 
 Evolutionary Optimization techniques have been successfully applied in a wide range of real-life optimization problems and a variety of them have been already integrated into the PaGMO/PyGMO collection of heuristic optimization methods. They are though still limited to solve unconstrained optimization problems. Several constraint handling approaches for evolutionary algorithms have been developed in the recent years and divided in five main classes (survey of techniques in [1]): Penalty Methods, Special Representations and Operators, Repair Algorithms, Separation of Objective and Constraints and Hybrid Methods.
 Among them few approaches have been identified as promising techniques to be integrated into the existing PaGMO/PyGMO infrastructure. In particular:
