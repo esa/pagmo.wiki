@@ -7,8 +7,8 @@ This wiki is the main source of documentation for **developers** working with (o
 | About Snowplow             | Project & Community              | Setup Guide          | Developers                  |
 |----------------------------|---------------------------------|-------------------------------|---------------------------|
 | [[images/help.png]] | [[images/users.png]] | [[images/help.png]] | [[images/tools.png]] |
-| [[About]] | [[Project & Community]]       | [[Installing & Upgrading]]<br>[[Guide to Compilation]] | [[Technical Documentation|]]|
-| Introducing PaGMO - tagline | Information the project, our community and how to contribute | Step-by-step guides for administrators | Detailed technical documentation |
+| [[About]] | [[Project & Community]]       | [[Installing & Upgrading]]<br>[[Guide to Compilation]] | [Source Code](http://esa.github.com/pagmo)<br>[[Projects]]<br>[[Development roadmap]]<br>[[Developing guide]]<br>[[Coding Style]]<br>[[Tests]]|
+| Introducing PaGMO - tagline | Information the project, our community and how to contribute | Step-by-step guides for administrators | Detailed technical documentation for developers |
 
 ## Questions or need help?
 
