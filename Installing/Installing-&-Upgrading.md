@@ -31,8 +31,8 @@ For more information on this:
 
 About the boost options:
 
---build-boost: builds boost from source using the python path set in the first entry of PYTHONPATH
+    --build-boost: builds boost from source using the python path set in the first entry of PYTHONPATH
 
 As an example mine is: /Users/rmlopes/.pythonbrew/pythons/Python-2.7.3/lib
 
---with-boost: installs a bottled version of boost compiled for the Apple python framework.
+    --with-boost: installs a bottled version of boost compiled for the Apple python framework.
