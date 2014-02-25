@@ -1,10 +1,3 @@
-<table>
-  <tbody>
-    <tr>
-      <th align="center">
-      </th>
-      <th align="left" valign="top">
-
 ### **Dario Izzo (MadSax)**
 <table>
   <tbody>
