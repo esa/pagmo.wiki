@@ -18,7 +18,7 @@ See the following guides for compilation under Windows:
 
 [[Guide to Compilation on Windows x86]] 
 
-[[Guide to Compilation on Windows x86]] 
+[[Guide to Compilation on Windows x64]] 
 
 ## Compiling under Unix ##
 
