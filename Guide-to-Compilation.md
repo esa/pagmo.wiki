@@ -3,12 +3,12 @@
 PaGMO/PyGMO 1.1.5 has been compiled and tested on 
 
     Windows 7 (using MinGW32 and MSVC11)
-    Linux (Gentoo and Ubuntu 12.04 distribution).
+    Linux (Gentoo, Ubuntu 12.04 and Fedora 20).
     OSx (Mountain Lion with MacPort boost and python or homebrew). 
 
 At the present time PaGMO's source code can be cloned from our git-repository 
 
-    git clone git://git.code.sf.net/p/pagmo/code pagmo-code
+    git clone https://github.com/esa/pagmo.git
 
 For Windows systems there are also binaries available for download: [autoinstaller](https://github.com/esa/pagmo/tree/binaries)
 
@@ -22,9 +22,7 @@ See the following guides for compilation under Windows:
 
 ## Compiling under Unix ##
 
-A mini-tutorial for installation from live GIT sources is also available [here](http://esa.github.com/pagmo).
-
-If you have a unix based operating system (also mac osx), you will need to compile PaGMO from the source code. This is straight forward as far as everything works :). We will assume that you have  downloaded the git repository and that the working directory is pagmo/
+If you have a unix based operating system (also mac osx), you will need to compile PaGMO from the source code. This is straight forward as far as everything works :). We will assume that you have downloaded the git repository and that the working directory is pagmo/
 
 
 1. Install the boost libraries system wide. You will need to compile boost thread and boost serialization. For PyGMO you will need a working python installation and the boost python library. For the GTOP database you will need boost date time
