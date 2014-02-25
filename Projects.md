@@ -4,12 +4,12 @@ Ideas on how to contribute to PaGMO as a student or as a developer are often put
 
 ### Google Summer of Code
 
-[[GSoC 2014]] (rejected)
+[[GSoC 2014]] idea page (rejected)
 
-[[GSoC 2013]] (accepted)
+[[GSoC 2013]] idea page (accepted)
 
-[[GSoC 2011]] (rejected)
+[[GSoC 2011]] idea page (rejected)
 
-[[GSoC 2010]] (accepted)
+[[GSoC 2010]] idea page (accepted)
 
 ### ESA Summer of Code
