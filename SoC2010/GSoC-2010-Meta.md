@@ -1,11 +1,15 @@
 The **Implementation of Bio-Inspired State-of-the-Art Meta-Heuristic Algorithms** project aims for adding recent developments in the flourishing field of bio-inspired algorithms which clearly indicate the potential of the approach. Monkeys, school of fishes, bees, ants, glow-worms, fireflies, moths are endless source of inspirations to university groups spread all over the world. While of possibly limited effectiveness in some global optimisation problems, these algorithms are undoubtedly very very cool and fascinating, and PaGMO needs them all (especially taking into account the often relatively low entry barrier of their functioning).
-![](File:ant.jpg)![](File:Fish.jpg)![](File:bee.jpg)![](File:monkey.jpg)
+
+[[images/ant.jpg]][[images/Fish.jpg]][[images/bee.jpg]][[images/monkey.jpg]]
+
 **Student**: [Andrea Mambrini](User:Amambrini)
+
 **Mentors**: [Dario Izzo](http://www.dmmm.uniroma1.it/~izzo/), Francesco Biscani
 
 ### Previous Work / Context  ###
 
 to be added
+
 **Technical Details:**The implementation of the most recent meta-heuristics as classes derived from pagmo::algorithm is the main aim of this project. These would include bee colony, glowworm, firefly, ant colony, monkey search, Cuckoo search and their extensions (when possible) to integer, multiobjective, constrained optimization. Also the extension of the currently available meta-heuristics in PaGMO (genetic strategies, particle swarm, harmony search, etc.) will be considered. The different algorithms performance should be tuned on selected test sets. All algorithms will be coded in c++ and exposed in python.
 
 ## Status of the work ##
@@ -76,6 +80,7 @@ There is also a [screencast](http://www.youtube.com/watch?v=hrooAZ67B4o) availab
 
 An example of how to use pagmo with C++ can be found in examples/migrate_or_not.cpp
 To run this example you just need to [Guide_to_Compilation](/Guide_to_Compilation) pagmo and run
+
     ./build/examples/migrate_or_not
 
 ## Documentation  ##
