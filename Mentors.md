@@ -6,10 +6,6 @@
       	  [[Image:MadSax.jpg|thumb|none|100px|]]
       </th>
       <th align="left" valign="top">
-      </th>
-    </tr>
-  </tbody>
-</table>
 **Contact me:**
 * **Mobile Number:** I have no mobile :)
 * **Office Number:** +31 71-565 3511	
