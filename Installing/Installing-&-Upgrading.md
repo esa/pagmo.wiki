@@ -3,7 +3,7 @@ The latest release of PaGMO can always be downloaded from the [SourceForge relea
 # Windows #
 
 For Windows systems binaries are available for download: [autoinstaller](http://sourceforge.net/projects/pagmo/files/latest/download)
-The binaries contain most of pygmo, except the algorithms ipopt and snopt. If you do want these you need to compile pagmo yourself and link it properly to these solvers
+The binaries contain most of pygmo, except the algorithms ipopt and snopt. If you do want these you need to compile pagmo yourself and link it properly to these third-party solvers
 
 # OSX: Mountain Lion - homebrew #
 
