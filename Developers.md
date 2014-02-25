@@ -10,6 +10,7 @@ The principal active developers of PaGMO/PyGMO are:
 * [Marcus Martens](http://my.opera.com/CoolRunning/about/)
 
 * Annalisa Riccardi
+
 Past Main Contributors:
 
 * [Francesco Biscani](http://www.bluescarni.info)
