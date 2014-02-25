@@ -40,6 +40,8 @@
 
 ### News
 
-![star bullet](http://images1.wikia.nocookie.net/isleoftune/images/1/1b/Bullet_Point.png) 20.02.2014 - Welcome to GitHub!!
+![star bullet](http://images1.wikia.nocookie.net/isleoftune/images/1/1b/Bullet_Point.png) 25.02.2014 - Welcome to GitHub!!
+
+![star bullet](http://images1.wikia.nocookie.net/isleoftune/images/1/1b/Bullet_Point.png) 24.02.2014 - Oops ... we were not selected for GSoC. We will try harder next time.
 
 ![star bullet](http://images1.wikia.nocookie.net/isleoftune/images/1/1b/Bullet_Point.png) 14.10.2013 - PyGMO 1.1.5 Released.
