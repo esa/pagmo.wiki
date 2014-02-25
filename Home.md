@@ -1,5 +1,3 @@
-## Quick navigation
-
 | Project & Community | Setup Guide | Developers |
 |:----:|:----:|:----:|
 | [[images/users.png]] | [[images/help.png]] | [[images/tools.png]] |
