@@ -18,7 +18,6 @@
         <li>[[Mailing list]]</li>
         <li>[[IRC channel]]</li>
         <li>[[Publications]]</li>
-        <li>[[Developers]]</li>
         <li>[[Credits]]</li></ul></td>
       <td align="left" valign="top"><ul>
         <li>[[PyGMO docs | http://esa.github.io/pygmo]]</li>
