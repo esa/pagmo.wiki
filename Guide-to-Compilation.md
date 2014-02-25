@@ -20,31 +20,31 @@ If you have a unix based operating system (also mac osx), you will need to compi
 
 
 1. Install the boost libraries system wide. You will need to compile boost thread and boost serialization. For PyGMO you will need a working python installation and the boost python library. For the GTOP database you will need boost date time
-2. Install blas and gsl libraries (optional):
+1. Install blas and gsl libraries (optional):
 On debian based system it's possible to install blas and gsl library in this way
 
-```sudo apt-get install libgsl0-dev libblas-dev```
+        sudo apt-get install libgsl0-dev libblas-dev```
 
-3. Compile and install nlopt library (optional):. Download them from here <http://ab-initio.mit.edu/wiki/index.php/NLopt>
-4. Create a directory named build within the working directory and move there:
+1. Compile and install nlopt library (optional):. Download them from here <http://ab-initio.mit.edu/wiki/index.php/NLopt>
+1. Create a directory named build within the working directory and move there:
  
-```mkdir build
-cd build```
+        mkdir build
+        cd build
 
-5. Run ccmake to configure PaGMO (under osx this needs to be installed). Assuming a system wide installation of the application we type
+1. Run ccmake to configure PaGMO (under osx this needs to be installed). Assuming a system wide installation of the application we type
 
-```ccmake ../```
+        ccmake ../
 
-6. Select the options you want. Choose to build main.cpp and/or PyGMO (the python module). Configure two times and generate. Then quit. To build the python module on debian bases system you need to install  ```python-dev``` and ```python-networkx``` packages
-7. Now build the code
+1. Select the options you want. Choose to build main.cpp and/or PyGMO (the python module). Configure two times and generate. Then quit. To build the python module on debian bases system you need to install  ```python-dev``` and ```python-networkx``` packages
+1. Now build the code
 
-```make```
+        make
 
-If you get linking errors try to run ```ldconfig```
+  If you get linking errors try to run ```ldconfig```
 
-8. Install the libraries and python module by typing
+1. Install the libraries and python module by typing
 
-```make instal```
+        make install
 
 ## What can go wrong? ##
 
