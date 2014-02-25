@@ -38,5 +38,6 @@
   </tbody>
 </table>
 
-### Headlines
+### News
 
+![star bullet](http://www.cambridge.org/other_files/images/CL/elt/minisites/other/kidsbox/star-bullet-white.jpg) mah
