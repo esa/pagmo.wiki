@@ -23,32 +23,33 @@ If you have a unix based operating system (also mac osx), you will need to compi
 2. Install blas and gsl libraries (optional):
 On debian based system it's possible to install blas and gsl library in this way
 
-    sudo apt-get install libgsl0-dev libblas-dev
+```sudo apt-get install libgsl0-dev libblas-dev```
 
 3. Compile and install nlopt library (optional):. Download them from here <http://ab-initio.mit.edu/wiki/index.php/NLopt>
 4. Create a directory named build within the working directory and move there:
  
-    mkdir build
-    cd build
+```mkdir build
+cd build```
 
 5. Run ccmake to configure PaGMO (under osx this needs to be installed). Assuming a system wide installation of the application we type
 
-    ccmake ../
+```ccmake ../```
 
 6. Select the options you want. Choose to build main.cpp and/or PyGMO (the python module). Configure two times and generate. Then quit. To build the python module on debian bases system you need to install  ```python-dev``` and ```python-networkx``` packages
 7. Now build the code
 
-    make 
+```make```
 
 If you get linking errors try to run ```ldconfig```
 
 8. Install the libraries and python module by typing
 
-    make install
+```make instal```
 
 ## What can go wrong? ##
 
 Typical problems are:
-1 - Under windows the code has been compiled several times using minGW. Other compilers may also work, but we have not the time to check or support hem.
-2 - In osx, the python installation is somehow different from linux machines and the correct detection of the site-packages directory can fail and may need to be manually set through ccmake.
-3 - In osx, the use of homebrew is suggested. Be careful to link to the correct python binaries/headers in case you are using the homebrew python (CMake does not detect them)
+
+1. Under windows the code has been compiled several times using minGW. Other compilers may also work, but we have not the time to check or support hem.
+2. In osx, the python installation is somehow different from linux machines and the correct detection of the site-packages directory can fail and may need to be manually set through ccmake.
+3. In osx, the use of homebrew is suggested. Be careful to link to the correct python binaries/headers in case you are using the homebrew python (CMake does not detect them)
