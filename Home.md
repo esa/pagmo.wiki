@@ -20,8 +20,9 @@
         <li>[[Publications]]</li>
         <li>[[Credits]]</li></ul></td>
       <td align="left" valign="top"><ul>
-        <li>[[PyGMO docs | http://esa.github.io/pygmo]]</li>
-        <li>[[Tutorials | http://esa.github.io/pygmo/tutorials/index.html]]</li>
+        <li>[[PyGMO docs (python)| http://esa.github.io/pygmo]]</li>
+        <li>[[PaGMO docs (C++)| http://esa.github.io/pagmo]]</li>
+        <li>[[Tutorials (only PyGMO) | http://esa.github.io/pygmo/tutorials/index.html]]</li>
         <li>[[Issues | https://github.com/esa/pagmo/issues]]</li>
         <li>[[Release History]]</li></ul></td>
       <td align="left" valign="top"><ul>
