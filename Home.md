@@ -1,7 +1,3 @@
-Welcome to **PaGMO** - tagline.
-
-This wiki is the main source of documentation for **developers** working with (or contributing to) the PaGMO project. 
-
 ## Quick navigation
 
 | Project & Community | Setup Guide | Developers |
