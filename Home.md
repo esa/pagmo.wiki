@@ -39,7 +39,5 @@
   </tbody>
 </table>
 
-| Information the project, our community and how to contribute | Information for users of PyGMO | Step-by-step guides for administrators | Detailed technical documentation for developers |
-
 ### Headlines
 
