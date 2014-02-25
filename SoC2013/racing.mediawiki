@@ -1,61 +1,62 @@
-='''Racing population individuals and algorithms'''=
+## Racing population individuals and algorithms
 
-==Project Description==
-[[File:race.jpeg | 200px | left ]]
-The technique commonly referred to as "racing" selection [1-3], is applicable in general to rank stochastic variables. It can be broadly described as a procedure that ranks by locating the 'bad ones' as soon as statistically sufficient evidence is gathered. Connected with sound statistical results, the Hoeffding races [1,2] or the Bernstein races [3], for example, are able to significantly reduce the number of evaluations needed to obtain a given confidence level in the ranking.
+### Project Description
 
+<img align="left" src="images/race.jpeg">The technique commonly referred to as "racing" selection [1-3], is applicable in general to rank stochastic variables. It can be broadly described as a procedure that ranks by locating the 'bad ones' as soon as statistically sufficient evidence is gathered. Connected with sound statistical results, the Hoeffding races [1,2] or the Bernstein races [3], for example, are able to significantly reduce the number of evaluations needed to obtain a given confidence level in the ranking.
 
 Two application targets are envisioned for racing methods in PaGMO/PyGMO:
-* ''Racing the algorithms running in different islands'' [4,5,6]
+
+* *Racing the algorithms running in different islands* [4,5,6]
 ** An optimizer's performance varies across problems. Having no prior knowledge of which optimizer will be better suited to a given problem, the user is forced to manually try out different optimizers, and different parameter settings within an optimizer. PaGMO greatly facilitates this task, by enabling the user to easily deploy a wide variety of optimizers over the same problem, but the task of further selection and tuning is still left to the user. By implementing racing methods, we aim to automate this process. The user should be able to deploy PaGMO's assorted optimizers on a given problem, and PaGMO should monitor their progress, dynamically allocating effort to the most successful ones, and stopping as soon as possible the execution of those that have statistically been found to be inferior on the present problem. Taking this work one step further, racing can be used not only to select the best optimizer for a given problem, but also for tuning it (racing between different parametrizations of an optimizer, leading to the identification of the highest performing configuration);
-* ''Racing individuals in a population''
-** individuals in a stochastic optimization problem could be ranked by a racing method. The common practice of evaluating all individuals in a population over a whole training set of instances (such as over a set of possible input values for the Neural Network under optimization), to average out their performance, is needlessly expensive. The optimizer ''usually'' demands solely the capacity to distinguish good from bad solutions, and cares nothing for having the best possible estimates of their absolute performance. A racing method is able to allocate per individual the minimal number of evaluations that suffices to distinguish its performance level from that of other individuals it is racing with. A thorough implementation of population racing will accommodate itself to the optimizer's population dynamics: a tournament selection in a genetic algorithm should invoke a race only between the individuals in the tournament (and should those individuals later enter new tournaments/races, their previous evaluations should be remembered, and provide a basis for the new race), in Particle Swarm Optimization, using a ring topology, a particle should invoke a race among those particles that surround it in the ring, so as to determine which one is the best, and should therefore influence its own trajectory. In both these examples, racing is made to deliver greater performance still, by breaking down a population's evaluation in sets of smaller, overlapping, races.
+* *Racing individuals in a population*
+** individuals in a stochastic optimization problem could be ranked by a racing method. The common practice of evaluating all individuals in a population over a whole training set of instances (such as over a set of possible input values for the Neural Network under optimization), to average out their performance, is needlessly expensive. The optimizer *usually* demands solely the capacity to distinguish good from bad solutions, and cares nothing for having the best possible estimates of their absolute performance. A racing method is able to allocate per individual the minimal number of evaluations that suffices to distinguish its performance level from that of other individuals it is racing with. A thorough implementation of population racing will accommodate itself to the optimizer's population dynamics: a tournament selection in a genetic algorithm should invoke a race only between the individuals in the tournament (and should those individuals later enter new tournaments/races, their previous evaluations should be remembered, and provide a basis for the new race), in Particle Swarm Optimization, using a ring topology, a particle should invoke a race among those particles that surround it in the ring, so as to determine which one is the best, and should therefore influence its own trajectory. In both these examples, racing is made to deliver greater performance still, by breaking down a population's evaluation in sets of smaller, overlapping, races.
 
 
 The goal of this project is therefore to provide PaGMO users with the possibility to easily race individuals and algorithms, and with it deliver gains in computation time, and in abstraction of the specific internal details of the used optimizers.
 
 
-'''Implementation Details''':
-# The student will implement a C++ class called pagmo::algorithm::race able to rank different algorithms.
-# The student will implement, in the class pagmo::population, a method called race() which will work only if the pagmo::problem is stochastic (i.e. it inherits from pagmo::problem::base_stochastic). The method evaluates individuals of the population over different scenarios (input data instances, random number generator seeds that initialize a simulator on which the evaluation will take place, ...). As statistical evidence is collected, different individuals are gradually dropped from the race, until a satisfactory ranking can be delivered back to the optimizer. At the end, the raced individuals are left with a fitness value which is the average over the multiple runs made.
-# The student will imlement an algorithm that makes use of the method pop.race to effectively solve a stochastic optimization problem
+**Implementation Details**:
+
+* The student will implement a C++ class called pagmo::algorithm::race able to rank different algorithms.
+* The student will implement, in the class pagmo::population, a method called race() which will work only if the pagmo::problem is stochastic (i.e. it inherits from pagmo::problem::base_stochastic). The method evaluates individuals of the population over different scenarios (input data instances, random number generator seeds that initialize a simulator on which the evaluation will take place, ...). As statistical evidence is collected, different individuals are gradually dropped from the race, until a satisfactory ranking can be delivered back to the optimizer. At the end, the raced individuals are left with a fitness value which is the average over the multiple runs made.
+* The student will implement an algorithm that makes use of the method pop.race to effectively solve a stochastic optimization problem.
+
 All the work will then need to be exposed to Python accordingly.
 
 Below is an example of how a basic API for population racing might look like:
 
- pagmo::problem::rosenbrock prob(10);
- pagmo::population pop(prob,20);
- pop.race();
- size_t idx0 = pop.get_best_idx();
+   pagmo::problem::rosenbrock prob(10);
+   pagmo::population pop(prob,20);
+   pop.race();
+   size_t idx0 = pop.get_best_idx();
 
+*References*
 
-''References''
+[1] Maron, O., & Moore, A. W. (1994). [http://scholar.google.com/scholar?q=Hoeffding+races%3A+Accelerating+model+selection+search+for+classification+and+function+approximation Hoeffding Races: Accelerating Model Selection Search for Classification and Function Approximation]. In G. T. & J. A. Jack D. Cowan (Ed.), *Advances in Neural Information Processing Systems* (Vol. 6, pp. 59–66). San Francisco, CA: Morgan Kaufmann.
 
-[1] Maron, O., & Moore, A. W. (1994). [http://scholar.google.com/scholar?q=Hoeffding+races%3A+Accelerating+model+selection+search+for+classification+and+function+approximation Hoeffding Races: Accelerating Model Selection Search for Classification and Function Approximation]. In G. T. & J. A. Jack D. Cowan (Ed.), ''Advances in Neural Information Processing Systems'' (Vol. 6, pp. 59–66). San Francisco, CA: Morgan Kaufmann.
+[2] Maron, O., & Moore, A. W. (1997). [http://scholar.google.com/scholar?q=The+racing+algorithm%3A+model+selection+for+lazy+learners The Racing Algorithm: Model Selection for Lazy Learners]. *Artificial Intelligence Review*, 11(1-5), 193–225. doi:[http://dx.doi.org/10.1023/A:1006556606079 10.1023/A:1006556606079]
 
-[2] Maron, O., & Moore, A. W. (1997). [http://scholar.google.com/scholar?q=The+racing+algorithm%3A+model+selection+for+lazy+learners The Racing Algorithm: Model Selection for Lazy Learners]. ''Artificial Intelligence Review'', 11(1-5), 193–225. doi:[http://dx.doi.org/10.1023/A:1006556606079 10.1023/A:1006556606079]
+[3] Mnih, V., Szepesvári, C., & Audibert, J.-Y. (2008). [http://scholar.google.com/scholar?q=Empirical+Bernstein+Stopping Empirical Bernstein stopping]. *Proceedings of the 25th international conference on Machine learning - ICML  ’08* (pp. 672–679). New York, New York, USA: ACM Press. doi:[http://dx.doi.org/10.1145/1390156.1390241 10.1145/1390156.1390241]
 
-[3] Mnih, V., Szepesvári, C., & Audibert, J.-Y. (2008). [http://scholar.google.com/scholar?q=Empirical+Bernstein+Stopping Empirical Bernstein stopping]. ''Proceedings of the 25th international conference on Machine learning - ICML  ’08'' (pp. 672–679). New York, New York, USA: ACM Press. doi:[http://dx.doi.org/10.1145/1390156.1390241 10.1145/1390156.1390241]
+[4] Birattari, M., Stützle, T., Paquete, L., & Varrentrapp, K. (2002). [http://scholar.google.com/scholar?q=A+Racing+Algorithm+for+Configuring+Metaheuristics A Racing Algorithm for Configuring Metaheuristics]. *GECCO  ’02 Proceedings of the Genetic and Evolutionary Computation Conference* (pp. 11–18). Morgan Kaufmann Publishers Inc.
 
-[4] Birattari, M., Stützle, T., Paquete, L., & Varrentrapp, K. (2002). [http://scholar.google.com/scholar?q=A+Racing+Algorithm+for+Configuring+Metaheuristics A Racing Algorithm for Configuring Metaheuristics]. ''GECCO  ’02 Proceedings of the Genetic and Evolutionary Computation Conference'' (pp. 11–18). Morgan Kaufmann Publishers Inc.
+[5] Yuan, B., & Gallagher, M. (2004). [http://scholar.google.com/scholar?q=Statistical+Racing+Techniques+for+Improved+Empirical+Evaluation+of+Evolutionary+Algorithms Statistical Racing Techniques for Improved Empirical Evaluation of Evolutionary Algorithms]. In X. Yao, E. K. Burke, J. A. Lozano, J. Smith, J. J. Merelo-Guervós, J. A. Bullinaria, J. E. Rowe, et al. (Eds.), *Parallel Problem Solving from Nature - PPSN VIII* (pp. 172–181). Springer. doi:[http://dx.doi.org/10.1007/978-3-540-30217-9_18 10.1007/978-3-540-30217-9_18]
 
-[5] Yuan, B., & Gallagher, M. (2004). [http://scholar.google.com/scholar?q=Statistical+Racing+Techniques+for+Improved+Empirical+Evaluation+of+Evolutionary+Algorithms Statistical Racing Techniques for Improved Empirical Evaluation of Evolutionary Algorithms]. In X. Yao, E. K. Burke, J. A. Lozano, J. Smith, J. J. Merelo-Guervós, J. A. Bullinaria, J. E. Rowe, et al. (Eds.), ''Parallel Problem Solving from Nature - PPSN VIII'' (pp. 172–181). Springer. doi:[http://dx.doi.org/10.1007/978-3-540-30217-9_18 10.1007/978-3-540-30217-9_18]
+[6] Yuan, B., & Gallagher, M. (2007). [http://scholar.google.com/scholar?q=Combining+Meta-EAs+and+racing+for+difficult+EA+parameter+tuning+tasks Combining Meta-EAs and Racing for Difficult EA Parameter Tuning Tasks]. In F. G. Lobo, C. F. Lima, & Z. Michalewicz (Eds.), *Parameter Setting in Evolutionary Algorithms* (pp. 121–142). Springer. doi:[http://dx.doi.org/10.1007/978-3-540-69432-8_6 10.1007/978-3-540-69432-8_6]
 
-[6] Yuan, B., & Gallagher, M. (2007). [http://scholar.google.com/scholar?q=Combining+Meta-EAs+and+racing+for+difficult+EA+parameter+tuning+tasks Combining Meta-EAs and Racing for Difficult EA Parameter Tuning Tasks]. In F. G. Lobo, C. F. Lima, & Z. Michalewicz (Eds.), ''Parameter Setting in Evolutionary Algorithms'' (pp. 121–142). Springer. doi:[http://dx.doi.org/10.1007/978-3-540-69432-8_6 10.1007/978-3-540-69432-8_6]
+[7] Heidrich-Meisner, Verena, & Christian Igel (2009). [http://scholar.google.com.sg/scholar?q=Hoeffding+and+Bernstein+races+for+selecting+policies+in+evolutionary+direct+policy+search Hoeffding and Bernstein Races for Selecting Policies in Evolutionary Direct Policy Search]. *Proceedings of the 26th Annual International Conference on Machine Learning*, pp. 401-408. ACM Press. doi:[http://dx.doi.org/10.1145/1553374.1553426 10.1145/1553374.1553426]
 
-[7] Heidrich-Meisner, Verena, & Christian Igel (2009). [http://scholar.google.com.sg/scholar?q=Hoeffding+and+Bernstein+races+for+selecting+policies+in+evolutionary+direct+policy+search Hoeffding and Bernstein Races for Selecting Policies in Evolutionary Direct Policy Search]. ''Proceedings of the 26th Annual International Conference on Machine Learning'', pp. 401-408. ACM Press. doi:[http://dx.doi.org/10.1145/1553374.1553426 10.1145/1553374.1553426]
+**Skills Required**: Knowledge of boost::math and boost::python libraries.
 
-'''Skills Required''': Knowledge of boost::math and boost::python libraries.
+**Skills that help**: a competitive spirit
 
-'''Skills that help''': a competitive spirit
+**Mentors**: [[Mentors#Luis | Luís F. Simões]], [[Mentors#Dario | Dario Izzo]]
 
-'''Mentors''': [[Mentors#Luis | Luís F. Simões]], [[Mentors#Dario | Dario Izzo]]
+**Student**: Yung Siang Liau
 
-'''Student''': Yung Siang Liau
+### Code Plan
 
-==Code Plan==
-
-'''Preparation work'''
+**Preparation work**
 
 *[before - 16/6]
 ** Noisy meta-problem
@@ -63,7 +64,7 @@ Below is an example of how a basic API for population racing might look like:
 ** Discussion on implementation of pop::race() and algorithm::race
 ** Start with preliminary implementation of pop::race()
 
-''' Racing individuals '''
+** Racing individuals **
 
 *[17/6 - 23/6]
 ** Implement pop::race() based on F-Race
@@ -76,7 +77,7 @@ Below is an example of how a basic API for population racing might look like:
 ** Identify cases where pop::race() turns out to be significantly useful
 ** Write a tutorial for pop::race()
 
-''' Racing algorithms '''
+** Racing algorithms **
 
 *[8/7 - 14/7]
 ** Implement algorithm::race class based on Hoeffding and Bernstein Race
@@ -91,9 +92,9 @@ Below is an example of how a basic API for population racing might look like:
 ** Reproduce similar results in the literature using algorithm::race for validation
 ** Write a tutorial for algorithm::race
 
-'''Additional functionalities'''
+**Additional functionalities**
 
-''(This part may be further modified depending on the outcomes of the implementation results up to this point, and discussion with mentors about what is possible and more valuable.)''
+*(This part may be further modified depending on the outcomes of the implementation results up to this point, and discussion with mentors about what is possible and more valuable.)*
 
 *[5/8 - 11/8]
 ** Build upon algorithm::race to implement an automatic parameter configuration system
@@ -107,7 +108,7 @@ Below is an example of how a basic API for population racing might look like:
 *[26/8 - 1/9]
 ** Produce a working example of the parameter tuning system
 
-'''Testing and finalization'''
+**Testing and finalization**
 
 *[2/9 - 8/9]
 ** Write a tutorial for the parameter tuning system
@@ -121,9 +122,9 @@ Below is an example of how a basic API for population racing might look like:
 ** Same as last week
 ** Clean things up
 
-==WebLog==
+### WebLog
 
-===F-Race===
+#### F-Race
 
 F-Race [1] is based on the Friedman Test which a method based on ranks. Hence, the involved statistics will be computed from some ranking information instead of the raw data. In [1], F-Race is used to race different algorithm configurations so that the best configuration can be identified efficiently by allocating computation resources cleverly -- a candidate can be eliminated from the race once it is found to be worse than others with some statistical significance.
 
@@ -149,17 +150,16 @@ which holds if <math>i</math> and <math>j</math> are indeed different. Here, <ma
 
 The F-Race algorithm incorporates the above statistical testing procedures in an iterative manner. At each racing iteration, all the active candidates will be re-evaluated with different conditions (e.g. different RNG seeds) and the ranking information will be updated so that a Friedman test can be performed. A candidate will be dropped from the race once it is found to be  statistically significantly worse than the best candidate.
 
-Reference
+*References*
 
 [1] Birattari, M., Stützle, T., Paquete, L., & Varrentrapp, K. (2002). A Racing Algorithm for Configuring Metaheuristics. GECCO ’02 Proceedings of the Genetic and Evolutionary Computation Conference (pp. 11–18). Morgan Kaufmann Publishers Inc.
 
 [2] Conover, W. J. (1998). Practical nonparametric statistics.
 
-===Racing of individuals: population::race===
+#### Racing of individuals: population::race
 
 We will first attempt to implement population::race() method based on F-Race. The flexibility of this ranking based method makes racing of individual possible even in the case of multi-objective problems, as long as some ranks between the individuals can be established. Here, we will use the existing get_best_idx() routine from which the ranking information can be extracted. A pseudo-algorithm is shown as follows:
 
-<code>
     Check that the problem is indeed stochastic, otherwise call and return problem::get_best_idx(N)
     LIST = all individuals in the pop
     DROPPED_LIST = []
@@ -182,5 +182,3 @@ We will first attempt to implement population::race() method based on F-Race. Th
                 LIST = LIST - Ind
                 DROPPED_LIST.append(Ind)
     return construct_race_output(LIST, DROPPED_LIST, N)
-
-</code>
