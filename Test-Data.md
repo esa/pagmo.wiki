@@ -1,3 +1,5 @@
+Here we list the output produced by PyGMO.run_test() at various stage of the development. This page is intended for users and developer to test whether their installation of PyGMO is correct and to see whether some modification made to the code affected performances (in either ways).
+
 | Date                                  | Pop | Gens | Trials | Iters | Remarks             |
 |---------------------------------------|----:|-----:|-------:|------:|:--------------------|
 |**Suite April 2013**                   |     |      |        |       |PyGMO v1.1.4         |
