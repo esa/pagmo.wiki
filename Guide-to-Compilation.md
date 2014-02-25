@@ -31,7 +31,7 @@ If you have a unix based operating system (also mac osx), you will need to compi
 1. Install blas and gsl libraries (optional):
 On debian based system it's possible to install blas and gsl library in this way
 
-        sudo apt-get install libgsl0-dev libblas-dev```
+        sudo apt-get install libgsl0-dev libblas-dev
 
 1. Compile and install nlopt library (optional):. Download them from here <http://ab-initio.mit.edu/wiki/index.php/NLopt>
 1. Create a directory named build within the working directory and move there:
