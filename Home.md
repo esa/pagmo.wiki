@@ -31,7 +31,7 @@
         <li>[[Development roadmap]]</li>
         <li>[[Developing guide]]</li>
         <li>[[Coding Style]]</li>
-        <li>[[Tests]]</li></ul></td>
+        <li>[[Test Data]]</li></ul></td>
     </tr>
   </tbody>
 </table>
