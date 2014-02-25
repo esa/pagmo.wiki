@@ -41,3 +41,5 @@
 ### News
 
 ![star bullet](http://www.cambridge.org/other_files/images/CL/elt/minisites/other/kidsbox/star-bullet-white.jpg) 20.02.2014 - Welcome to GitHub!!
+
+![star bullet](http://www.cambridge.org/other_files/images/CL/elt/minisites/other/kidsbox/star-bullet-white.jpg) 14.10.2013 - PyGMO 1.1.5 Released.
