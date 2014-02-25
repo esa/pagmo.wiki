@@ -1,4 +1,3 @@
-
 The **Implementation of Bio-Inspired State-of-the-Art Meta-Heuristic Algorithms** project aims for adding recent developments in the flourishing field of bio-inspired algorithms which clearly indicate the potential of the approach. Monkeys, school of fishes, bees, ants, glow-worms, fireflies, moths are endless source of inspirations to university groups spread all over the world. While of possibly limited effectiveness in some global optimisation problems, these algorithms are undoubtedly very very cool and fascinating, and PaGMO needs them all (especially taking into account the often relatively low entry barrier of their functioning).
 ![](File:ant.jpg)![](File:Fish.jpg)![](File:bee.jpg)![](File:monkey.jpg)
 **Student**: [Andrea Mambrini](User:Amambrini)
