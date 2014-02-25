@@ -30,7 +30,6 @@
         <li>[[Guide to Compilation]]</li></ul></td>
       <td align="left" valign="top"><ul>
         <li>[[Source Code | http://esa.github.com/pagmo)]]</li>
-        <li>[[PaGMO docs | http://esa.github.io/pygmo]]</li>
         <li>[[Development roadmap]]</li>
         <li>[[Developing guide]]</li>
         <li>[[Coding Style]]</li>
