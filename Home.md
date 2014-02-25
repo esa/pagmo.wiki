@@ -40,4 +40,4 @@
 
 ### News
 
-![star bullet](http://www.cambridge.org/other_files/images/CL/elt/minisites/other/kidsbox/star-bullet-white.jpg) mah
+![star bullet](http://www.cambridge.org/other_files/images/CL/elt/minisites/other/kidsbox/star-bullet-white.jpg) 20.02.2014 - Welcome to GitHub!!
