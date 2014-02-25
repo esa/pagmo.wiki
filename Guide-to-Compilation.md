@@ -57,5 +57,6 @@ On debian based system it's possible to install blas and gsl library in this way
 Typical problems are:
 
 1. Under windows the code has been compiled several times using minGW and MSVC. Each time is a pain.
-2. In osx, the python installation is somehow different from linux machines and the correct detection of the site-packages directory can fail and may need to be manually set through ccmake.
+2. In osx, the python installation is somehow different from linux machines and the correct detection of the site-packages directory can fail and may need to be manually set.
 3. In osx, the use of homebrew is suggested. Be careful to link to the correct python binaries/headers in case you are using the homebrew python (CMake does not detect them)
+4. Libraries autodected are messed up ... check carefully your cmake output
