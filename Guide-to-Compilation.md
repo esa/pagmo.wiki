@@ -4,7 +4,7 @@ PaGMO/PyGMO 1.1.5 has been compiled and tested on
 
     Windows 7 (using MinGW32 and MSVC11)
     Linux (Gentoo, Ubuntu 12.04 and Fedora 20).
-    OSx (Mountain Lion with MacPort boost and python or homebrew). 
+    OSx (Mountain Lion (10.8.*), Mavericks (10.9.*) with MacPort boost and python or homebrew). 
 
 At the present time PaGMO's source code can be cloned from our git-repository 
 
@@ -47,6 +47,57 @@ On debian based system it's possible to install blas and gsl library in this way
         make
 
   If you get linking errors try to run ```ldconfig```
+
+1. Install the libraries and python module by typing
+
+        make install
+
+## Compiling under OS X ##
+
+As for a unix based operating system, under Mac OS X you will need to compile PaGMO from the source code. The following is described by using Homebrew available at <http://brew.sh>. We will assume that you have downloaded the git repository and that the working directory is pagmo/
+
+We first suppose that you have a working Python installation. We recommend you to follow the tutorial <http://hackercodex.com/guide/python-development-environment-on-mac-osx/> to install Python within a virtual environment to have a full control on your Python installation. 
+
+If you are not following the next installation description with Homebrew, then note that you need to compile boost thread and boost serialization. For PyGMO you will need a working python installation and the boost python library. For the GTOP database you will need boost date time.
+
+1. Install your favorite mpi library. For the purpose of this we will use OpenMPI. If you prefer, instead, you can install mpich2. Just type:
+
+        brew install openmpi
+
+1. Install the boost libraries system wide (including boost thread and boost serialization) by typing:
+
+        brew install boost --with-mpi
+
+1. Install the gsl libraries (optional):
+
+        brew install gsl
+
+1. Compile and install nlopt library (optional):. Download them from here <http://ab-initio.mit.edu/wiki/index.php/NLopt>
+
+1. Create a directory named build within the working directory and move there:
+ 
+        mkdir build
+        cd build
+
+1. Run ccmake to configure PaGMO. If you don't have ccmake already installed, download the binary available at <http://www.cmake.org/cmake/resources/software.html>). Assuming a system wide installation of the application we type
+
+        ccmake ../
+
+1. Select the options you want. Choose to build main.cpp and/or PyGMO (the python module). <b>Be careful to link to the correct python binaries/headers</b> in case you are using the Homebrew Python. Double check that the libraries are well linked to the installed python and not the system python (/usr/lib/libpython2.7.dylib usually point to /System/Library/Frameworks/Python.framework/Versions/2.7/Python). In example, you should have the following includes (with a modified install prefix to the install PyGMO within the selected virtualenv, and the libraries versions corresponding to your system):
+
+        CMAKE_INSTALL_PREFIX             /Users/<user name>/Virtualenvs/default
+        Boost_INCLUDE_DIR                /usr/local/Cellar/boost/1.55.0/include
+        GSL_INCLUDE_DIR                  /usr/local/Cellar/gsl/1.16/include
+        MPI_CXX_INCLUDE_PATH             /usr/local/Cellar/open-mpi/1.7.3/include
+        PYTHON_INCLUDE_DIR               /Users/<user name>/Virtualenvs/default/include/python2.7
+        PYTHON_LIBRARY                   /Users/<user name>/Virtualenvs/default/lib/python2.7/config/libpython2.7.dylib
+        NLOPT_INCLUDE_DIR                /Users/<user name>/Development/common/nlopt-2.4.1/install/include
+
+ Configure two times and generate. Then quit.
+
+1. Now build the code
+
+        make
 
 1. Install the libraries and python module by typing
 
