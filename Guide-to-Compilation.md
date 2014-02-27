@@ -72,7 +72,9 @@ If you are not following the next installation description with Homebrew, then n
 
         brew install gsl
 
-1. Compile and install nlopt library (optional):. Download them from here <http://ab-initio.mit.edu/wiki/index.php/NLopt>
+1. Compile and install nlopt library (optional):
+
+        brew install nlopt
 
 1. Create a directory named build within the working directory and move there:
  
@@ -91,7 +93,7 @@ If you are not following the next installation description with Homebrew, then n
         MPI_CXX_INCLUDE_PATH             /usr/local/Cellar/open-mpi/1.7.3/include
         PYTHON_INCLUDE_DIR               /Users/<user name>/Virtualenvs/default/include/python2.7
         PYTHON_LIBRARY                   /Users/<user name>/Virtualenvs/default/lib/python2.7/config/libpython2.7.dylib
-        NLOPT_INCLUDE_DIR                /Users/<user name>/Development/common/nlopt-2.4.1/install/include
+        NLOPT_INCLUDE_DIR                /usr/local/Cellar/nlopt/2.4.1/include
 
  Configure two times and generate. Then quit.
 
