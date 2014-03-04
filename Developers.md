@@ -1,24 +1,22 @@
 PaGMO/PyGMO project founders: 
 
-* [Francesco Biscani](http://www.bluescarni.info)
+* [Francesco Biscani](https://github.com/bluescarni)
+* [Dario Izzo](https://github.com/darioizzo)
 
-* [Dario Izzo](http://scholar.google.com/citations?user=V4jpBB4AAAAJ&hl=en)
+
 The principal active developers of PaGMO/PyGMO are:
 
-* [Dario Izzo](http://scholar.google.com/citations?user=V4jpBB4AAAAJ&hl=en)
+* [Dario Izzo](https://github.com/darioizzo)
+* [Marcus Märtens](https://github.com/CoolRunning)
+* [Annalisa Riccardi](http://it.linkedin.com/in/annalisariccardi)
 
-* [Marcus Martens](http://my.opera.com/CoolRunning/about/)
-
-* Annalisa Riccardi
 
 Past Main Contributors:
 
-* [Francesco Biscani](http://www.bluescarni.info)
+* [Francesco Biscani](https://github.com/bluescarni)
+* [Luís F. Simões](https://github.com/lfsimoes)
+* [Marek Ruciński](http://scholar.google.com/citations?user=nsZ0rHYAAAAJ)
+* [Nicolas Weiss](http://scholar.google.com/citations?user=VxwePFoAAAAJ)
 
-* [Luís F. Simões](http://www.mendeley.com/profiles/luis-f-simoes/)
-
-* [Marek Rucinski](http://www.tech.plym.ac.uk/SoCCE/robotdoc/fellows.html)
-
-* [Nicolas Weiss](http://www.dcsc.tudelft.nl/~nweiss/)
 
 A complete list of current developers can be found in the [PaGMO contributors page](https://github.com/esa/pagmo/graphs/contributors).
