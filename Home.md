@@ -29,7 +29,7 @@
         <li>[[Installing & Upgrading]]</li>
         <li>[[Guide to Compilation]]</li></ul></td>
       <td align="left" valign="top"><ul>
-        <li>[[Source Code | http://esa.github.com/pagmo)]]</li>
+        <li>[[Source Code | http://esa.github.com/pagmo]]</li>
         <li>[[Development roadmap]]</li>
         <li>[[Developing guide]]</li>
         <li>[[Coding Style]]</li>
