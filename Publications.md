@@ -1,3 +1,12 @@
+
+##### Table of Contents  
+* [On PaGMO](#On PaGMO)
+ * [Generalized Island Model](#Generalized Island Model)
+* [Using PaGMO](#Using PaGMO)
+
+
+<br>
+<a name="On PaGMO"/>
 ## On PaGMO ##
 
 <br>
@@ -17,6 +26,7 @@ Izzo., D. '<u>PyGMO and PyKEP: Open Source Tools for Massively Parallel Optimiza
 
 
 <br>
+<a name="Generalized Island Model"/>
 ### Generalized Island Model ###
 
 <br>
@@ -55,6 +65,7 @@ Izzo, D., Ruciński, M., & Ampatzis, C. (2009). <u>Parallel global optimisation 
 
 
 <br>
+<a name="Using PaGMO"/>
 ## Using PaGMO ##
 
 <br>
