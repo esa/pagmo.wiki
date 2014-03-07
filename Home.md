@@ -32,6 +32,7 @@
         <li>[[Source Code | http://esa.github.com/pagmo]]</li>
         <li>[[Development roadmap]]</li>
         <li>[[Developing guide]]</li>
+        <li>[[Contribute]]</li>
         <li>[[Coding Style]]</li>
         <li>[[Test Data]]</li></ul></td>
     </tr>
