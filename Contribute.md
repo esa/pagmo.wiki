@@ -22,20 +22,20 @@ To keep your fork of PaGMO up-to-date with the latest PaGMO version (without re-
 
 To list the current remotes execute:
 
-   git remote -v
+    git remote -v
 
 To add the original PaGMO repo call:
 
-   git remote add upstream https://github.com/esa/pagmo.git
+    git remote add upstream https://github.com/esa/pagmo.git
 
 Now fetch the upstream (note this command should be executed every time you sync the repos):
 
-   git fetch upstream
+    git fetch upstream
 
 To merge changes is a single branch do:
 
-   git checkout development
-   git merge upstream/development
+    git checkout development
+    git merge upstream/development
 
 In case you have no unique local commits the git will simply *fast-forward*.
 
