@@ -1,1 +1,0 @@
-Do you want to join PaGMO development? We welcome new contributors to work on different aspects of the project. to get in touch with the developers, join the [PaGMO](https://lists.sourceforge.net/lists/listinfo/pagmo-devel) development mailing list and pop in!!
