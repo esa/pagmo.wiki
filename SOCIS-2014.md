@@ -1,0 +1,88 @@
+Here we are again, ready to start a new coding adventure!!! 
+
+## Submission
+
+These are some projects we propose for the 2014 application of PaGMO/PyGMO to the ESA
+Summer of Code in Space. In case PaGMO/[PyGMO](http://pagmo.sourceforge.net/pygmo/index.html) will be selected as a mentoring organization
+we will pick the projects to actually carry out according to the best applications received.
+You can also submit your own idea on what part of PaGMO you would like
+to develop, in which case provide as many details as possible in your application so that we can look for the best possible mentorship.
+
+Start to get familiar with the code by:
+
+1. In Python: install the [PyGMO](http://pagmo.sourceforge.net/pygmo/index.html) module for your python2.7 (the port to python 3 is under review). Follow the online PyGMO tutorials
+1. In C++: get familiar with the classes problem.base, algorithm.base and topology.base
+1. Instantiate some archipelagos with homogeneous and heterogeneous algorithms 
+1. Analyze results from some optimization
+1. Contact us via the IRC channel, mail or mailing-list as to ask for more details on what is in our mind for the particular project you are interested in.
+
+**Interaction with the PaGMO/[PyGMO](http://pagmo.sourceforge.net/pygmo/index.html) community before, during and after the actual project duration is one of the key element of success for all projects.**
+
+Check the [PyGMO](http://pagmo.sourceforge.net/pygmo/index.html) dedicated web site !!
+
+Check also some more information on the [mentors](mentors)!!
+
+**IMPORTANT:** we want to make science while having fun! No background is required for the development of the projects below, but programming. The mentors are all qualified scientific programmers/researchers competent on the scientific part of the project. They are willing to bring people into the science of optimization/evolutionary computation, doing their best to make PaGMO/PyGMO programming a rewarding experience also from the scientific point of view.
+
+
+### Optimization++ 
+
+
+#### **Combinatorial Optimization - difficulty 4/5** 
+
+<img align="right" src="images/Ants.png">An optimization problem where the optimization variables are restricted to assume integer values belongs to the family of discrete or combinatorial optimization problems. Shortest path problem, Knapsack problem and scheduling problem are an example of typical combinatorial optimization problems.
+The optimization techniques used for solving real variable optimization problems are not suitable for solving this class of problems. Currently in PyGMO few heuristic techniques are able to tackle integer optimization variables (namely Improved Harmony Search, Monte Carlo Search and Genetic Algorithm). The project aim to extend the class of heuristic algorithms able to tackle discrete optimization problems and including well established deterministic techniques.  
+
+In particular the following algorithms have been selected for the different way of tackling the integer nature of the problem: 
+
+1. Ant Colony Optimization (ACO) [1]: it is a probabilistic optimization technique inspired by the behavior of ants in searching good path to food. The algorithm has a lot of variants (Simple Ant System, Elitist Ant System, Rank-Based Ant System, Max-Min Ant System, Ant Colony System). There exists already open source implementation of these algorithms, see [this](http://code.google.com/p/libaco/). The wrapping of the existing code into the PaGMO algorithms structure is aimed as one of the scope of this project
+1. Branch and Bound (BB) [2]: deterministic technique. The solution space is partitioned and the problem resolve on each of the substes. Large subsets of candidate solutions are discarded, by using upper and lower estimated bounds of the quantity being optimized and the partition is repeated recursively. As for the heuristic technique ACO different variants of the branch and bound algorithm exists depending on the nature of the problem (branch and cut, branch and prune). 
+
+The task of the student is:
+
+* Implement as priority the Ant Colony Optimization framework. If possible (time constraint) also the implementation of the Branch and Bound framework is forseen as a task for this project.
+* Test the implemented algorithms on the set of discrete benchmark problems already available in the PaGMO/PyGMO framework. The PaGMO/PyGMO framework already include an implementation of the Traveling Salesman Problem (TPS). The expansion of this class of problems, including all the variations retrieved from benchmarking test suites such as [this](http://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/) is task of the student for this project, together with the implementation of a simple graphical visualization of the TSP problem. 
+[1] M. Dorigo, Optimization, Learning and Natural Algorithms, PhD thesis, Politecnico di Milano, Italy, 1992.
+[2] A. H. Land and A. G. Doig (1960). "An automatic method of solving discrete programming problems". Econometrica 28 (3). pp. 497–520. 
+
+**Implementation Details**: For each family of algorithms (ACO and BB) create a class that inherits from the base class pagmo::algorithm::base (algorithm/base.h algorithm/base.cpp). The method evolve of the class, that takes as argument an instance of the population, contains most of the juice of specific algorithms. The implementation of a new class of problem, derived from the problem base class pagmo::problem::base (problem/base.h problem/base.cpp) is also necessary due to the problem-dependent nature of the algorithms.
+
+The student is asked to write clean and well documented code.
+
+**Skills Required**: Programming skills (C++, Python) 
+
+**Skills that help**: Previous experience in optimization... being able to count till 100
+
+**Mentors**: [Mentors#Lisa](/Mentors#Lisa), [Mentors#Daniel](/Mentors#Daniel), [Mentors#Dario](/Mentors#Dario)
+
+### Parallel Computing 
+
+
+#### Asynchronous communication layer for the asynchronous island model - difficulty 4/5 
+
+<img align="right" src="images/asynchronous.jpeg">PyGMO provides powerful parallelization built around the generalized island-model paradigm ("optimization in an archipelago of islands"). The optimization algorithms are automatically parallelized (asynchronously, coarse-grained approach) thus making efficient use of todays multi/many-core architectures. Islands may run in complete isolation in parallel but once candidate solutions start to migrate between islands the optimization process is speed up.
+The current implementation of the PyGMO archipelago is thread-based for single computer use or supporting MPI for clusters. The MPI based archipelago requires substantial network setup and does not include straightforward out-of-the-box fault tolerance in terms of communication drop-outs, node failures etc. This project will use a modern approach, namely ØMQ, an asynchronous communication layer that it very "light-weight" and does not suffer from the above drawbacks.
+
+**Implementation Details**: 
+
+We target a completely broker-less, peer-to-peer, asynchronous message passing solution for migration of solutions between islands. Topology descriptions (connections between islands) will either be served from one node or alternatively read from a data structure server, e.g.: [Redis](http://redis.org/).
+
+The student is asked to write clean and well documented code.
+
+**Skills Required**: Programming Skills (C++, Python)
+
+**Skills that help**: Knowledge of ØMQ ([zeromq](http://zeromq.org/)) and [Redis](http://redis.org/),  experience with parallel computing
+
+**Mentors**: [Mentors#Daniel](/Mentors#Daniel), [Mentors#Dario](/Mentors#Dario)
+
+### Language Interface 
+
+
+#### From AMPL to PyGMO, one-way - difficulty 5/5 
+<img align="right" src="images/oneway.jpeg">
+
+**Skills Required**: Programming Skills (C++, Python), AMPL
+
+**Skills that help**: 
+
+**Mentors**: [Mentors#Lisa](/Mentors#Lisa), [Mentors#Daniel](/Mentors#Daniel), [Mentors#Dario](/Mentors#Dario)
