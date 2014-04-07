@@ -79,7 +79,7 @@ The student is asked to write clean and well documented code.
 
 
 #### From AMPL to PyGMO, one-way - difficulty 5/5 
-<img align="right" src="images/oneway.jpeg">
+<img align="right" src="images/oneway.jpg">
 
 **Skills Required**: Programming Skills (C++, Python), AMPL
 
