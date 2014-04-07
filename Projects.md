@@ -13,3 +13,5 @@ Ideas on how to contribute to PaGMO as a student or as a developer are often put
 [[GSoC 2010]] idea page (accepted)
 
 ### ESA Summer of Code
+
+[[SOCIS 2014]] idea page 
