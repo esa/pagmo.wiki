@@ -1,4 +1,4 @@
-Here we are again, ready to start a new coding adventure!!! 
+Here we are to start a new coding adventure!!! 
 
 ## Submission
 
