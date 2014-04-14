@@ -42,8 +42,11 @@ The task of the student is:
 * Test the implemented algorithms on the set of discrete benchmark problems already available in the PaGMO/PyGMO framework. The PaGMO/PyGMO framework already include an implementation of the Traveling Salesman Problem (TPS). The expansion and overhaul of this class of problems, including all the variations retrieved from benchmarking test suites such as [this](http://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/) is task of the student for this project, together with the implementation of a simple graphical visualization of the TSP problem. 
 
 [1] M. Dorigo, Optimization, Learning and Natural Algorithms, PhD thesis, Politecnico di Milano, Italy, 1992.
+
 [2] A. H. Land and A. G. Doig (1960). "An automatic method of solving discrete programming problems". Econometrica 28 (3). pp. 497–520. 
+
 [3] Radice, Gianmarco, and German Olmo. "Ant Colony Algorithms for Two Impluse Interplanetary Trajectory Optimization." Journal of guidance, control, and dynamics 29.6 (2006): 1440-1444.
+
 [4] Claudio Iacopino et al. "How ants can manage your satellites" - to appear in Acta Futura - [http://congrexprojects.com/docs/default-source/13m13_docs/1140_donati.pdf?sfvrsn=2]
 
 **Implementation Details**: For each family of algorithms (ACO and BB) create a class that inherits from the base class pagmo::algorithm::base (algorithm/base.h algorithm/base.cpp). The method evolve of the class, that takes as argument an instance of the population, contains most of the juice of specific algorithms. The implementation of a new class of problem, derived from the problem base class pagmo::problem::base (problem/base.h problem/base.cpp) is also necessary due to the problem-dependent nature of the algorithms.
