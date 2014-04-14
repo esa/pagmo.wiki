@@ -23,7 +23,6 @@ Check also some more information on the [mentors](mentors)!!
 ---
 
 ### Optimization++
-
 #### **Ants and Spacecraft - difficulty 4/5** 
 
 <img align="right" src="images/Ants.png">An optimization problem where the optimization variables are restricted to assume integer values belongs to the family of discrete or combinatorial optimization problems. Shortest path problem, Knapsack problem and scheduling problem are an example of typical combinatorial optimization problems. In Aerospace engineering, some complex interplanetary optimization problems, planning and scheduling of robotic exploration or Earth observation are common examples.
@@ -59,9 +58,9 @@ The student is asked to write clean and well documented code.
 
 **Mentors**: [Mentors#Lisa](/Mentors#Lisa), [Mentors#Daniel](/Mentors#Daniel), [Mentors#Dario](/Mentors#Dario)
 
+---
+
 ### Parallel Computing 
-
-
 #### Asynchronous communication layer for the asynchronous island model - difficulty 4/5 
 
 <img align="right" src="images/asynchronous.jpeg">PyGMO provides powerful parallelization built around the generalized island-model paradigm ("optimization in an archipelago of islands"). The optimization algorithms are automatically parallelized (asynchronously, coarse-grained approach) thus making efficient use of todays multi/many-core architectures. Islands may run in complete isolation in parallel but once candidate solutions start to migrate between islands the optimization process is speed up.
