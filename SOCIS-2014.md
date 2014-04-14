@@ -20,8 +20,6 @@ Check also some more information on the [mentors](mentors)!!
 
 **IMPORTANT:** we want to make science while having fun! No background is required for the development of the projects below, but programming. The mentors are all qualified scientific programmers/researchers competent on the scientific part of the project. They are willing to bring people into the science of optimization/evolutionary computation, doing their best to make PaGMO/PyGMO programming a rewarding experience also from the scientific point of view.
 
----
-
 ## Optimization++
 #### **Ants and Spacecraft - difficulty 4/5** 
 
@@ -58,9 +56,7 @@ The student is asked to write clean and well documented code.
 
 **Mentors**: [Mentors#Lisa](/Mentors#Lisa), [Mentors#Daniel](/Mentors#Daniel), [Mentors#Dario](/Mentors#Dario)
 
----
-
-### Parallel Computing 
+## Parallel Computing 
 #### Asynchronous communication layer for the asynchronous island model - difficulty 4/5 
 
 <img align="right" src="images/asynchronous.jpeg">PyGMO provides powerful parallelization built around the generalized island-model paradigm ("optimization in an archipelago of islands"). The optimization algorithms are automatically parallelized (asynchronously, coarse-grained approach) thus making efficient use of todays multi/many-core architectures. Islands may run in complete isolation in parallel but once candidate solutions start to migrate between islands the optimization process is speed up.
@@ -78,9 +74,7 @@ The student is asked to write clean and well documented code.
 
 **Mentors**: [Mentors#Daniel](/Mentors#Daniel), [Mentors#Dario](/Mentors#Dario)
 
----
-
-### Language Interface 
+## Language Interface 
 #### From AMPL to PyGMO, one-way - difficulty 5/5 
 <img align="right" src="images/oneway.jpg">
 
