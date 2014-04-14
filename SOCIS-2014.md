@@ -22,7 +22,7 @@ Check also some more information on the [mentors](mentors)!!
 
 ---
 
-### Optimization++
+## Optimization++
 #### **Ants and Spacecraft - difficulty 4/5** 
 
 <img align="right" src="images/Ants.png">An optimization problem where the optimization variables are restricted to assume integer values belongs to the family of discrete or combinatorial optimization problems. Shortest path problem, Knapsack problem and scheduling problem are an example of typical combinatorial optimization problems. In Aerospace engineering, some complex interplanetary optimization problems, planning and scheduling of robotic exploration or Earth observation are common examples.
