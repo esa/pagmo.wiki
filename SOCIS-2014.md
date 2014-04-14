@@ -78,9 +78,9 @@ The student is asked to write clean and well documented code.
 
 **Mentors**: [Mentors#Daniel](/Mentors#Daniel), [Mentors#Dario](/Mentors#Dario)
 
+---
+
 ### Language Interface 
-
-
 #### From AMPL to PyGMO, one-way - difficulty 5/5 
 <img align="right" src="images/oneway.jpg">
 
