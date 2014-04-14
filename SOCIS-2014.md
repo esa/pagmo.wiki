@@ -1,5 +1,3 @@
-Here we are to start a new coding adventure!!! 
-
 ## Submission
 
 These are some projects we propose for the 2014 application of PaGMO/PyGMO to the ESA
