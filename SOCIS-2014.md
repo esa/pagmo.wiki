@@ -4,9 +4,7 @@ Here we are to start a new coding adventure!!!
 
 These are some projects we propose for the 2014 application of PaGMO/PyGMO to the ESA
 Summer of Code in Space. In case PaGMO/[PyGMO](http://pagmo.sourceforge.net/pygmo/index.html) will be selected as a mentoring organization
-we will pick the projects to actually carry out according to the best applications received.
-You can also submit your own idea on what part of PaGMO you would like
-to develop, in which case provide as many details as possible in your application so that we can look for the best possible mentorship.
+we will pick the projects to actually carry out according to the quality of the received student applications
 
 Start to get familiar with the code by:
 
