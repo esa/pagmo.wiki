@@ -23,13 +23,13 @@ Check also some more information on the [mentors](mentors)!!
 **IMPORTANT:** we want to make science while having fun! No background is required for the development of the projects below, but programming. The mentors are all qualified scientific programmers/researchers competent on the scientific part of the project. They are willing to bring people into the science of optimization/evolutionary computation, doing their best to make PaGMO/PyGMO programming a rewarding experience also from the scientific point of view.
 
 
-### Optimization++ 
+### Optimization in Aerospace Engineering
 
 
-#### **Combinatorial Optimization - difficulty 4/5** 
+#### **Ants and Spacecraft - difficulty 4/5** 
 
-<img align="right" src="images/Ants.png">An optimization problem where the optimization variables are restricted to assume integer values belongs to the family of discrete or combinatorial optimization problems. Shortest path problem, Knapsack problem and scheduling problem are an example of typical combinatorial optimization problems.
-The optimization techniques used for solving real variable optimization problems are not suitable for solving this class of problems. Currently in PyGMO few heuristic techniques are able to tackle integer optimization variables (namely Improved Harmony Search, Monte Carlo Search and Genetic Algorithm). The project aim to extend the class of heuristic algorithms able to tackle discrete optimization problems and including well established deterministic techniques.  
+<img align="right" src="images/Ants.png">An optimization problem where the optimization variables are restricted to assume integer values belongs to the family of discrete or combinatorial optimization problems. Shortest path problem, Knapsack problem and scheduling problem are an example of typical combinatorial optimization problems. In Aerospace engineering, some complex interplanetary optimization problems, planning and scheduling of robotic exploration or Earth observation are common examples.
+The optimization techniques used for solving real variable optimization problems are not suitable for solving this class of problems. Currently in PyGMO few heuristic techniques are able to tackle integer optimization variables (namely Improved Harmony Search, Monte Carlo Search and a Simple Genetic Algorithm). The project aim to extend the class of heuristic algorithms able to tackle discrete optimization problems and including Ant based techniques.  
 
 In particular the following algorithms have been selected for the different way of tackling the integer nature of the problem: 
 
@@ -38,10 +38,13 @@ In particular the following algorithms have been selected for the different way 
 
 The task of the student is:
 
-* Implement as priority the Ant Colony Optimization framework. If possible (time constraint) also the implementation of the Branch and Bound framework is forseen as a task for this project.
-* Test the implemented algorithms on the set of discrete benchmark problems already available in the PaGMO/PyGMO framework. The PaGMO/PyGMO framework already include an implementation of the Traveling Salesman Problem (TPS). The expansion of this class of problems, including all the variations retrieved from benchmarking test suites such as [this](http://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/) is task of the student for this project, together with the implementation of a simple graphical visualization of the TSP problem. 
+* Implement as priority the Ant Colony Optimization framework. If possible (time constraint) also the implementation of the Branch and Bound framework is foreseen as a task for this project.
+* Test the implemented algorithms on the set of discrete benchmark problems already available in the PaGMO/PyGMO framework. The PaGMO/PyGMO framework already include an implementation of the Traveling Salesman Problem (TPS). The expansion and overhaul of this class of problems, including all the variations retrieved from benchmarking test suites such as [this](http://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/) is task of the student for this project, together with the implementation of a simple graphical visualization of the TSP problem. 
+
 [1] M. Dorigo, Optimization, Learning and Natural Algorithms, PhD thesis, Politecnico di Milano, Italy, 1992.
 [2] A. H. Land and A. G. Doig (1960). "An automatic method of solving discrete programming problems". Econometrica 28 (3). pp. 497–520. 
+[3] Radice, Gianmarco, and German Olmo. "Ant Colony Algorithms for Two Impluse Interplanetary Trajectory Optimization." Journal of guidance, control, and dynamics 29.6 (2006): 1440-1444.
+[4] Claudio Iacopino et al. "How ants can manage your satellites" - to appear in Acta Futura - [http://congrexprojects.com/docs/default-source/13m13_docs/1140_donati.pdf?sfvrsn=2]
 
 **Implementation Details**: For each family of algorithms (ACO and BB) create a class that inherits from the base class pagmo::algorithm::base (algorithm/base.h algorithm/base.cpp). The method evolve of the class, that takes as argument an instance of the population, contains most of the juice of specific algorithms. The implementation of a new class of problem, derived from the problem base class pagmo::problem::base (problem/base.h problem/base.cpp) is also necessary due to the problem-dependent nature of the algorithms.
 
