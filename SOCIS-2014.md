@@ -46,7 +46,7 @@ The task of the student is:
 
 [5] Izzo et al. "Search for a grand tour of the Jupiter Galilean moons" - Gold Humies Award Winner 2013 - [http://www.genetic-programming.org/hc2013/Izzo-Presentation-v2.pdf]
 
-**Implementation Details**: For each family of algorithms (ACO and BB) create a class that inherits from the base class pagmo::algorithm::base (algorithm/base.h algorithm/base.cpp). The method evolve of the class, that takes as argument an instance of the population, contains most of the juice of specific algorithms. The implementation of a new class of problem, derived from the problem base class pagmo::problem::base (problem/base.h problem/base.cpp) is also necessary due to the problem-dependent nature of the algorithms.
+**Implementation Details**: For each family of algorithms (ACO and BB) create a class that inherits from the base class pagmo::algorithm::base. For ACO a first attempt can be seen at https://github.com/esa/pagmo/blob/master/src/problem/base_aco.h. Each algorithm would then inherit from this new base class and its evolve method, that takes as argument an instance of the population, would contain most of the juice of specific algorithms. 
 
 The student is asked to write clean and well documented code.
 
