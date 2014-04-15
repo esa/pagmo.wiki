@@ -44,7 +44,7 @@ The task of the student is:
 
 [4] Claudio Iacopino et al. "How ants can manage your satellites" - to appear in Acta Futura - [http://congrexprojects.com/docs/default-source/13m13_docs/1140_donati.pdf?sfvrsn=2]
 
-[5] Izzo et al. "SEARCH FOR A GRAND TOUR OF THE JUPITER GALILEAN MOONS" - Gold Humies Award Winner 2013 - [http://www.genetic-programming.org/hc2013/Izzo-Presentation-v2.pdf]
+[5] Izzo et al. "Search for a grand tour of the Jupiter Galilean moons" - Gold Humies Award Winner 2013 - [http://www.genetic-programming.org/hc2013/Izzo-Presentation-v2.pdf]
 
 **Implementation Details**: For each family of algorithms (ACO and BB) create a class that inherits from the base class pagmo::algorithm::base (algorithm/base.h algorithm/base.cpp). The method evolve of the class, that takes as argument an instance of the population, contains most of the juice of specific algorithms. The implementation of a new class of problem, derived from the problem base class pagmo::problem::base (problem/base.h problem/base.cpp) is also necessary due to the problem-dependent nature of the algorithms.
 
@@ -52,7 +52,7 @@ The student is asked to write clean and well documented code.
 
 **Skills Required**: Programming skills (C++, Python) 
 
-**Skills that help**: Previous experience in optimization... being able to count till 100
+**Skills that help**: Previous experience in optimization.
 
 **Mentors**: [Mentors#Lisa](/Mentors#Lisa), [Mentors#Daniel](/Mentors#Daniel), [Mentors#Dario](/Mentors#Dario)
 
@@ -75,11 +75,19 @@ The student is asked to write clean and well documented code.
 **Mentors**: [Mentors#Daniel](/Mentors#Daniel), [Mentors#Dario](/Mentors#Dario)
 
 ## Language Interface 
-#### From AMPL to PyGMO, one-way - difficulty 5/5 
+#### From AMPL to PaGMO/PyGMO, one-way - difficulty 5/5 
 <img align="right" src="images/oneway.jpg">
+
+[AMPL](http://www.ampl.com/) is a widely used modeling language for mathematical programming.
+The aim of the project is to interface AMPL models with PaGMO/PyGMO algorithms. The actual architecture of PaGMO/PyGMO allows the user to define the optimization problem as an instance of a user defined C++ or Python class. The new module need to be able to parse AMPL code, translate it into Python code (making use of already existing attempts to create such interface [Amply](http://pythonhosted.org/PuLP/main/amply.html), [IAmpl] (https://github.com/vitaut/iampl)) or directly creating PyGMO objects. 
+The new interface will improve the PaGMO/PyGMO community outreach.
+
+**Implementation Details**: 
+We target a first exhaustive translation between AMPL models and PyGMO problems. The student should investigate the already existing open source tentative to interface the two programming languages. The module need to be able to parse the AMPL model file, do a semantic validation of the extracted text and generate the corresponding Python code.
+Available AMPL trajectory models will be used as test bench for the effectiveness of the translator.
 
 **Skills Required**: Programming Skills (C++, Python), AMPL
 
-**Skills that help**: 
+**Skills that help**: Speak more than one language :)
 
 **Mentors**: [Mentors#Lisa](/Mentors#Lisa), [Mentors#Daniel](/Mentors#Daniel), [Mentors#Dario](/Mentors#Dario)
