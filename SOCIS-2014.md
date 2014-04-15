@@ -38,6 +38,7 @@ The task of the student is:
 * Implement as priority the Ant Colony Optimization framework. Code for the different variants should be taken online and wrapped into pagmo
 * Time permitting, BB techniques should then be implemented and deployed
 
+The student is asked to write clean and well documented code.
 
 [1] M. Dorigo, Optimization, Learning and Natural Algorithms, PhD thesis, Politecnico di Milano, Italy, 1992.
 
@@ -49,14 +50,6 @@ The task of the student is:
 
 [5] Izzo et al. "Search for a grand tour of the Jupiter Galilean moons" - Gold Humies Award Winner 2013 - [http://www.genetic-programming.org/hc2013/Izzo-Presentation-v2.pdf]
 
-**Implementation Details**: 
-1) A framework to represent (and inspect) TSP problems should be programmed. A first attempt was already made and can be found at https://github.com/esa/pagmo/blob/master/src/problem/base_aco.h and https://github.com/esa/pagmo/blob/master/src/problem/tsp.h. We must check if this is rich enough to represent all TSP problem variants and what data structure would be best. Currently the use of std::vector, does not seem to be the best choice (boost graph? Eigen Matrix?).
-2) Then some TSP problem databases should be included in PyGMO. A visualization tool should be programmed in python to visualize the instantiated problem (using networkx?)
-3) The ACO algorithms should now be wrapped in PaGMO as algorithm::base and tested on the TSP and on the results claimed in literature
-4) BB techniques should then be implemented and deployed
-
-
-The student is asked to write clean and well documented code.
 
 **Skills Required**: Programming skills (C++, Python) 
 
