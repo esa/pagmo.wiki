@@ -46,7 +46,12 @@ The task of the student is:
 
 [5] Izzo et al. "Search for a grand tour of the Jupiter Galilean moons" - Gold Humies Award Winner 2013 - [http://www.genetic-programming.org/hc2013/Izzo-Presentation-v2.pdf]
 
-**Implementation Details**: As far as ACO algorithms are concerned we already made a first attempt to formalize them in our PaGMO framework. The class https://github.com/esa/pagmo/blob/master/src/problem/base_aco.h inheriting from pagmo::algorithm::base shows the result of such an attempt. In essence, the heuristic_information_matrix is added (with some helper methods) to the base class. An ACO algorithm make use of such a matrix and thus must derive from base_aco. As we are looking to wrap the code available on-line, one must assess if this base class provides enough richness for the purpose and modify it accordingly. Also, EIGEN should be used to represent matrices, not std::vectors as done currently. For the BB techniques, the exact class structure will be discussed with the mentors, but a first guess can be contained in the student proposal.
+**Implementation Details**: 
+1) A framework to represent (and inspect) TSP problems should be programmed. A first attempt was already made and can be found at https://github.com/esa/pagmo/blob/master/src/problem/base_aco.h and https://github.com/esa/pagmo/blob/master/src/problem/tsp.h. We must check if this is rich enough to represent all TSP problem variants and what data structure would be best. Currently the use of std::vector, does not seem to be the best choice (boost graph? Eigen Matrix?).
+2) Then some TSP problem databases should be included in PyGMO. A visualization tool should be programmed in python to visualize the instantiated problem (using networkx?)
+3) The ACO algorithms should now be wrapped in PaGMO as algorithm::base and tested on the TSP and on the results claimed in literature
+4) BB techniques should then be implemented and deployed
+
 
 The student is asked to write clean and well documented code.
 
