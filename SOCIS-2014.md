@@ -76,7 +76,7 @@ The student is asked to write clean and well documented code.
 
 ## Language Interface 
 #### From AMPL to PyGMO, one-way - difficulty 5/5 
-<img align="right" src="images/translate-button.jpg">
+<img align="right" src="images/translate-button.jpg" width="300">
 
 [AMPL](http://www.ampl.com/) is a widely used modeling language for mathematical programming.
 The aim of the project is to interface AMPL models with PaGMO/PyGMO algorithms. The actual architecture of PaGMO/PyGMO allows the user to define the optimization problem as an instance of a user defined C++ or Python class. The new module need to be able to parse AMPL code, translate it into Python code (making use of already existing attempts to create such interface [Amply](http://pythonhosted.org/PuLP/main/amply.html), [IAmpl] (https://github.com/vitaut/iampl)) or directly creating PyGMO objects. 
