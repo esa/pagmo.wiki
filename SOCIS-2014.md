@@ -1,12 +1,8 @@
-Here we are to start a new coding adventure!!! 
-
 ## Submission
 
 These are some projects we propose for the 2014 application of PaGMO/PyGMO to the ESA
 Summer of Code in Space. In case PaGMO/[PyGMO](http://pagmo.sourceforge.net/pygmo/index.html) will be selected as a mentoring organization
-we will pick the projects to actually carry out according to the best applications received.
-You can also submit your own idea on what part of PaGMO you would like
-to develop, in which case provide as many details as possible in your application so that we can look for the best possible mentorship.
+we will pick the projects to actually carry out according to the quality of the received student applications
 
 Start to get familiar with the code by:
 
@@ -24,14 +20,11 @@ Check also some more information on the [mentors](mentors)!!
 
 **IMPORTANT:** we want to make science while having fun! No background is required for the development of the projects below, but programming. The mentors are all qualified scientific programmers/researchers competent on the scientific part of the project. They are willing to bring people into the science of optimization/evolutionary computation, doing their best to make PaGMO/PyGMO programming a rewarding experience also from the scientific point of view.
 
+## Optimization++
+#### **Ants and Spacecraft - difficulty 4/5** 
 
-### Optimization++ 
-
-
-#### **Combinatorial Optimization - difficulty 4/5** 
-
-<img align="right" src="images/Ants.png">An optimization problem where the optimization variables are restricted to assume integer values belongs to the family of discrete or combinatorial optimization problems. Shortest path problem, Knapsack problem and scheduling problem are an example of typical combinatorial optimization problems.
-The optimization techniques used for solving real variable optimization problems are not suitable for solving this class of problems. Currently in PyGMO few heuristic techniques are able to tackle integer optimization variables (namely Improved Harmony Search, Monte Carlo Search and Genetic Algorithm). The project aim to extend the class of heuristic algorithms able to tackle discrete optimization problems and including well established deterministic techniques.  
+<img align="right" src="images/Ants.png">An optimization problem where the optimization variables are restricted to assume integer values belongs to the family of discrete or combinatorial optimization problems. Shortest path problem, Knapsack problem and scheduling problem are an example of typical combinatorial optimization problems. In Aerospace engineering, some complex interplanetary optimization problems, planning and scheduling of robotic exploration or Earth observation are common examples.
+The optimization techniques used for solving real variable optimization problems are not suitable for solving this class of problems. Currently in PyGMO few heuristic techniques are able to tackle integer optimization variables (namely Improved Harmony Search, Monte Carlo Search and a Simple Genetic Algorithm). The project aim to extend the class of heuristic algorithms able to tackle discrete optimization problems and including Ant based techniques.  
 
 In particular the following algorithms have been selected for the different way of tackling the integer nature of the problem: 
 
@@ -40,10 +33,18 @@ In particular the following algorithms have been selected for the different way 
 
 The task of the student is:
 
-* Implement as priority the Ant Colony Optimization framework. If possible (time constraint) also the implementation of the Branch and Bound framework is forseen as a task for this project.
-* Test the implemented algorithms on the set of discrete benchmark problems already available in the PaGMO/PyGMO framework. The PaGMO/PyGMO framework already include an implementation of the Traveling Salesman Problem (TPS). The expansion of this class of problems, including all the variations retrieved from benchmarking test suites such as [this](http://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/) is task of the student for this project, together with the implementation of a simple graphical visualization of the TSP problem. 
+* Implement as priority the Ant Colony Optimization framework. If possible (time constraint) also the implementation of the Branch and Bound framework is foreseen as a task for this project.
+* Test the implemented algorithms on the set of discrete benchmark problems already available in the PaGMO/PyGMO framework. The PaGMO/PyGMO framework already include an implementation of the Traveling Salesman Problem (TPS). The expansion and overhaul of this class of problems, including all the variations retrieved from benchmarking test suites such as [this](http://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/) is task of the student for this project, together with the implementation of a simple graphical visualization of the TSP problem. 
+
 [1] M. Dorigo, Optimization, Learning and Natural Algorithms, PhD thesis, Politecnico di Milano, Italy, 1992.
+
 [2] A. H. Land and A. G. Doig (1960). "An automatic method of solving discrete programming problems". Econometrica 28 (3). pp. 497–520. 
+
+[3] Radice, Gianmarco, and German Olmo. "Ant Colony Algorithms for Two Impluse Interplanetary Trajectory Optimization." Journal of guidance, control, and dynamics 29.6 (2006): 1440-1444.
+
+[4] Claudio Iacopino et al. "How ants can manage your satellites" - to appear in Acta Futura - [http://congrexprojects.com/docs/default-source/13m13_docs/1140_donati.pdf?sfvrsn=2]
+
+[5] Izzo et al. "Search for a grand tour of the Jupiter Galilean moons" - Gold Humies Award Winner 2013 - [http://www.genetic-programming.org/hc2013/Izzo-Presentation-v2.pdf]
 
 **Implementation Details**: For each family of algorithms (ACO and BB) create a class that inherits from the base class pagmo::algorithm::base (algorithm/base.h algorithm/base.cpp). The method evolve of the class, that takes as argument an instance of the population, contains most of the juice of specific algorithms. The implementation of a new class of problem, derived from the problem base class pagmo::problem::base (problem/base.h problem/base.cpp) is also necessary due to the problem-dependent nature of the algorithms.
 
@@ -51,13 +52,11 @@ The student is asked to write clean and well documented code.
 
 **Skills Required**: Programming skills (C++, Python) 
 
-**Skills that help**: Previous experience in optimization... being able to count till 100
+**Skills that help**: Previous experience in optimization.
 
 **Mentors**: [Mentors#Lisa](/Mentors#Lisa), [Mentors#Daniel](/Mentors#Daniel), [Mentors#Dario](/Mentors#Dario)
 
-### Parallel Computing 
-
-
+## Parallel Computing 
 #### Asynchronous communication layer for the asynchronous island model - difficulty 4/5 
 
 <img align="right" src="images/asynchronous.jpeg">PyGMO provides powerful parallelization built around the generalized island-model paradigm ("optimization in an archipelago of islands"). The optimization algorithms are automatically parallelized (asynchronously, coarse-grained approach) thus making efficient use of todays multi/many-core architectures. Islands may run in complete isolation in parallel but once candidate solutions start to migrate between islands the optimization process is speed up.
@@ -75,14 +74,20 @@ The student is asked to write clean and well documented code.
 
 **Mentors**: [Mentors#Daniel](/Mentors#Daniel), [Mentors#Dario](/Mentors#Dario)
 
-### Language Interface 
-
-
-#### From AMPL to PyGMO, one-way - difficulty 5/5 
+## Language Interface 
+#### From AMPL to PaGMO/PyGMO, one-way - difficulty 5/5 
 <img align="right" src="images/oneway.jpg">
+
+[AMPL](http://www.ampl.com/) is a widely used modeling language for mathematical programming.
+The aim of the project is to interface AMPL models with PaGMO/PyGMO algorithms. The actual architecture of PaGMO/PyGMO allows the user to define the optimization problem as an instance of a user defined C++ or Python class. The new module need to be able to parse AMPL code, translate it into Python code (making use of already existing attempts to create such interface [Amply](http://pythonhosted.org/PuLP/main/amply.html), [IAmpl] (https://github.com/vitaut/iampl)) or directly creating PyGMO objects. 
+The new interface will improve the PaGMO/PyGMO community outreach.
+
+**Implementation Details**: 
+We target a first exhaustive translation between AMPL models and PyGMO problems. The student should investigate the already existing open source tentative to interface the two programming languages. The module need to be able to parse the AMPL model file, do a semantic validation of the extracted text and generate the corresponding Python code.
+Available AMPL trajectory models will be used as test bench for the effectiveness of the translator.
 
 **Skills Required**: Programming Skills (C++, Python), AMPL
 
-**Skills that help**: 
+**Skills that help**: Speak more than one language :)
 
 **Mentors**: [Mentors#Lisa](/Mentors#Lisa), [Mentors#Daniel](/Mentors#Daniel), [Mentors#Dario](/Mentors#Dario)
