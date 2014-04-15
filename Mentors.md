@@ -3,7 +3,7 @@
   <tbody>
     <tr>
       <th align="center">
-      	  [[Image:MadSax.jpg|thumb|none|100px|]]
+          <img align="right" src="images/MadSax.jpg" width="100">
       </th>
       <th align="left" valign="top">
 **Contact me:**
@@ -29,7 +29,7 @@
   <tbody>
     <tr>
       <th align="center">
-[[Image:Marcusm.jpg|thumb|none|100px|]]
+          <img align="right" src="images/Marcusm.jpg" width="100">
 </th>
       <th align="left" valign="top">
 **Contact me:**
@@ -55,7 +55,7 @@
   <tbody>
     <tr>
       <th align="center">
-[[File:lisa.jpg|thumb|none|100px|]]
+          <img align="right" src="images/lisa.jpg" width="100">
 </th>
       <th align="left" valign="top">
 **Contact me:**
@@ -81,7 +81,7 @@
   <tbody>
     <tr>
       <th align="center">
-[[File:daniel.jpg|thumb|none|100px|]]
+          <img align="right" src="images/daniel.jpg" width="100">
 </th>
       <th align="left" valign="top">
 **Contact me:**
@@ -107,7 +107,7 @@
   <tbody>
     <tr>
       <th align="center">
-[[File:jacco.jpg|thumb|none|100px|]]
+          <img align="right" src="images/jacco.jpg" width="100">
 </th>
       <th align="left" valign="top">
 **Contact me:**
@@ -130,7 +130,7 @@
   <tbody>
     <tr>
       <th align="center">
-[[File:paul.jpg|thumb|none|100px|]]
+          <img align="right" src="images/paul.jpg" width="100">
 </th>
       <th align="left" valign="top">
 **Contact me:**
