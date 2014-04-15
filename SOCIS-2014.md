@@ -33,13 +33,10 @@ In particular the following algorithms have been selected for the different way 
 
 The task of the student is:
 
-* Implement as priority the Ant Colony Optimization framework. If possible (time constraint) also the implementation of the Branch and Bound framework is foreseen as a task for this project.
-* Test the implemented algorithms on the set of discrete benchmark problems already available in the PaGMO/PyGMO framework. The PaGMO/PyGMO framework already include an implementation of the Traveling Salesman Problem (TPS). The expansion and overhaul of this class of problems, including all the variations retrieved from benchmarking test suites such as [this](http://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/) is task of the student for this project, together with the implementation of a simple graphical visualization of the TSP problem. 
-
 * Program a framework to represent TSP problems in PaGMO. A first attempt was already made and can be found at https://github.com/esa/pagmo/blob/master/src/problem/base_aco.h and https://github.com/esa/pagmo/blob/master/src/problem/tsp.h. Is this rich enough to represent all TSP problem variants? What data structure would be best?. Currently the use of std::vector, does not seem to be the best choice (boost graph? Eigen Matrix?).
-2) Port benchmarking test suites such as [this](http://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/) into pagmo as pagmo::problem::base inheriting objects. Implementation of a simple graphical visualization of the TSP problem. 
-3) Implement as priority the Ant Colony Optimization framework. Code for the different variants should be taken online and wrapped into pagmo
-4) Time permitting, BB techniques should then be implemented and deployed
+* Port benchmarking test suites such as [this](http://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/) into pagmo as pagmo::problem::base inheriting objects. Implementation of a simple graphical visualization of the TSP problem. 
+* Implement as priority the Ant Colony Optimization framework. Code for the different variants should be taken online and wrapped into pagmo
+* Time permitting, BB techniques should then be implemented and deployed
 
 
 [1] M. Dorigo, Optimization, Learning and Natural Algorithms, PhD thesis, Politecnico di Milano, Italy, 1992.
