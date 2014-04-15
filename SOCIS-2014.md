@@ -46,7 +46,7 @@ The task of the student is:
 
 [5] Izzo et al. "Search for a grand tour of the Jupiter Galilean moons" - Gold Humies Award Winner 2013 - [http://www.genetic-programming.org/hc2013/Izzo-Presentation-v2.pdf]
 
-**Implementation Details**: For each family of algorithms (ACO and BB) create a class that inherits from the base class pagmo::algorithm::base. For ACO a first attempt can be seen at https://github.com/esa/pagmo/blob/master/src/problem/base_aco.h. Each algorithm would then inherit from this new base class and its evolve method, that takes as argument an instance of the population, would contain most of the juice of specific algorithms. 
+**Implementation Details**: As far as ACO algorithms are concerned we already made a first attempt to formalize them in our PaGMO framework. The class https://github.com/esa/pagmo/blob/master/src/problem/base_aco.h inheriting from pagmo::algorithm::base shows the result of such an attempt. In essence, the heuristic_information_matrix is added (with some helper methods) to the base class. An ACO algorithm make use of such a matrix and thus must derive from base_aco. As we are looking to wrap the code available on-line, one must assess if this base class provides enough richness for the purpose and modify it accordingly. Also, EIGEN should be used to represent matrices, not std::vectors as done currently. For the BB techniques, the exact class structure will be discussed with the mentors, but a first guess can be contained in the student proposal.
 
 The student is asked to write clean and well documented code.
 
