@@ -41,7 +41,8 @@ On debian based system it's possible to install blas and gsl library in this way
 
         ccmake ../
 
-1. Select the options you want. Choose to build main.cpp and/or PyGMO (the python module). Configure two times and generate. Then quit. To build the python module on debian bases system you need to install  ```python-dev``` and ```python-networkx``` packages
+1. Select the options you want. Choose to build main.cpp and/or PyGMO (the python module). Configure two times and generate. Then quit. To build the python module on debian based system you need to install  ```python-dev``` and ```python-networkx``` packages
+
 1. Now build the code
 
         make
@@ -51,6 +52,10 @@ On debian based system it's possible to install blas and gsl library in this way
 1. Install the libraries and python module by typing
 
         make install
+
+1. Update the libraries database
+        
+        sudo ldconfig
 
 ## Compiling under OS X ##
 
