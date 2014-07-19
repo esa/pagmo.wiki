@@ -25,7 +25,8 @@ See the following guides for compilation under Windows:
 If you have a unix based operating system (also mac osx), you will need to compile PaGMO from the source code. This is straight forward as far as everything works :). We will assume that you have downloaded the git repository and that the working directory is pagmo/
 
 
-1. Install the boost libraries system wide. You will need to compile boost thread and boost serialization. For PyGMO you will need a working python installation and the boost python library. For the GTOP database you will need boost date time
+1. Install the boost libraries system wide. You will need boost thread and boost serialization. For PyGMO you will need boost python. For the GTOP database you will need boost date-time.
+
 1. Install blas and gsl libraries (optional):
 On debian based system it's possible to install blas and gsl library in this way
 
@@ -47,13 +48,11 @@ On debian based system it's possible to install blas and gsl library in this way
 
         make
 
-  If you get linking errors try to run ```ldconfig```
-
 1. Install the libraries and python module by typing
 
         make install
 
-1. Update the libraries database
+1. Update the libraries database so that the newly installed pagmo libraries (static and dynamic) are found
         
         sudo ldconfig
 
@@ -118,3 +117,4 @@ Typical problems are:
 2. In osx, the python installation is somehow different from linux machines and the correct detection of the site-packages directory can fail and may need to be manually set.
 3. In osx, the use of homebrew is suggested. Be careful to link to the correct python binaries/headers in case you are using the homebrew python (CMake does not detect them)
 4. Libraries autodected are messed up ... check carefully your cmake output
+5. On Ubuntu you may need to swap the linking order of the pagmo static and all the other libraries. This is done by changing it in CMakeList. For example if you are building main, from TARGET_LINK_LIBRARIES(main ${MANDATORY_LIBRARIES} pagmo_static) needs to be TARGET_LINK_LIBRARIES(main pagmo_static ${MANDATORY_LIBRARIES})
