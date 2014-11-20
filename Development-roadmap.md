@@ -1,4 +1,4 @@
-[v1.2.0](v1.2.0)
+[v1.2.0](v1.2.0) [Major code overhaul]
 
 [v1.1.5](v1.1.5) [current release]
 
