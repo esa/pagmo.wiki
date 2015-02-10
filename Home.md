@@ -41,6 +41,8 @@
 
 ### News
 
+![star bullet](http://images1.wikia.nocookie.net/isleoftune/images/1/1b/Bullet_Point.png) 01.02.2015 - Travelling Salesman Problems are finally solvable in PaGMO!! 
+
 ![star bullet](http://images1.wikia.nocookie.net/isleoftune/images/1/1b/Bullet_Point.png) 25.02.2014 - Welcome to GitHub!! PaGMO wiki has also moved out sourceforge
 
 ![star bullet](http://images1.wikia.nocookie.net/isleoftune/images/1/1b/Bullet_Point.png) 24.02.2014 - Oops ... we were not selected for GSoC. We will try harder next time.
