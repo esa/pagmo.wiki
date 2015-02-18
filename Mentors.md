@@ -82,6 +82,56 @@ If you have any questions regarding any of the projects from the [ideas list](ht
   </tr>
 </table>
 
+## Marcus Märtens
+<table border=0px>
+  <tr border=0px>
+    <td rowspan="2" width=200px><img src="http://i.imgur.com/AeDnGqT.gif" title="Marcus Maertens" width=180px  /></td>
+    <td width=250px> Contact me:</td>
+    <td width=250px> Ask me about:</td>
+  </tr>
+  <tr border=0px>
+    <td>
+      <ul>
+        <li> IRC: CoolRunning </li>
+        <li> Email: mmarcusx@gmail.com </li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+        <li> Multi-objective optimization </li>
+        <li> Island model </li>
+        <li> Computation complexity theory </li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+## Luis F. Simoes
+<table border=0px>
+  <tr border=0px>
+    <td rowspan="2" width=200px><img src="http://i.imgur.com/E3wZOwM.gif" title="Luis F. Simoes" width=180px  /></td>
+    <td width=250px> Contact me:</td>
+    <td width=250px> Ask me about:</td>
+  </tr>
+  <tr border=0px>
+    <td>
+      <ul>
+        <li> IRC: Daniel </li>
+        <li> Email: daniel.hennes@esa.int </li>
+        <li> Skype: daniel.hennes </li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+        <li> Parallel computing </li>
+        <li> Message passing </li>
+        <li> Python and Web stuff </li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+
 <!-- COMPACT TABLE WITH DETAILS -->
 <!--
 <table>
