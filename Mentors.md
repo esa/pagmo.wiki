@@ -23,7 +23,7 @@ If you have any questions regarding any of the projects or PaGMO/PyKEP in genera
       <ul>
         <li> Newtonian mechanics </li>
         <li> Optimization metaheuristics </li>
-        <li> The code base in general </li>
+        <li> PaGMO codebase in general </li>
       </ul>
     </td>
 
@@ -48,9 +48,9 @@ If you have any questions regarding any of the projects or PaGMO/PyKEP in genera
     </td>
     <td>
       <ul>
-        <li> Algorithm performance evaluation </li>
-        <li> PaGMO codebase </li>
+        <li> Performance evaluation metrics </li>
         <li> Evolutionary algorithms </li>
+        <li> PaGMO codebase in general</li>
       </ul>
     </td>
   </tr>
