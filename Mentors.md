@@ -24,8 +24,6 @@ If you have any questions regarding any of the projects or PaGMO/PyKEP in genera
         <li> Newtonian mechanics </li>
         <li> Optimization metaheuristics </li>
         <li> The code base in general </li>
-        <li> Where are we going </li>
-        <li> Where do we come from </li>
       </ul>
     </td>
 
@@ -78,8 +76,7 @@ If you have any questions regarding any of the projects or PaGMO/PyKEP in genera
       <ul>
         <li> Parallel computing </li>
         <li> Message passing </li>
-        <li> Python </li>
-        <li> Web stuff </li>
+        <li> Python and Web stuff </li>
       </ul>
     </td>
   </tr>
