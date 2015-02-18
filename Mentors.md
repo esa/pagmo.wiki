@@ -1,4 +1,161 @@
-### **Dario Izzo (MadSax)**
+# Google Summer of Code 2015 Mentors
+
+We are the mentors for the Google Summer of Code 2015.
+If you have any questions regarding any of the projects or PaGMO/PyKEP in general, feel free to drop us an email or talk to us directly on IRC (``#pagmo`` on ``irc.freenode.net`` [Webchat link](http://webchat.freenode.net/?channels=%23pagmo&uio=d4)):
+
+
+## Dario Izzo
+<table border=0px>
+  <tr border=0px>
+    <td rowspan="2"><img src="http://i.imgur.com/DRSdiJK.gif" title="Dario Izzo" width=180px  /></td>
+    <td> Contact me:</td>
+    <td> Ask me about:</td>
+  </tr>
+  <tr>
+    <td>
+      <ul>
+        <li> IRC: MadSax </li>
+        <li> Email: dario.izzo@esa.int </li>
+        <li> Skype: dario.izzo </li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+        <li> Newtonian mechanics </li>
+        <li> Optimization metaheuristics </li>
+        <li> The code base in general </li>
+        <li> Where are we going </li>
+        <li> Where do we come from </li>
+      </ul>
+    </td>
+
+  </tr>
+</table>
+
+## Krzysztof Nowak
+
+<table border=0px>
+  <tr border=0px>
+    <td rowspan="2"><img src="http://i.imgur.com/iHXNHzb.jpg" title="Dario Izzo" width=180px /></td>
+    <td> Contact me:</td>
+    <td> Ask me about:</td>
+  </tr>
+  <tr border=0px>
+    <td>
+      <ul>
+        <li> IRC: Kiryx </li>
+        <li> Email: krzysztof.nowak@esa.int </li>
+        <li> Skype: nowa.k.rzysiek </li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+        <li> Algorithm performance evaluation </li>
+        <li> PaGMO codebase </li>
+        <li> Evolutionary algorithms </li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+
+## Daniel Hennes
+<table border=0px>
+  <tr border=0px>
+    <td rowspan="2"><img src="http://i.imgur.com/2ZgtdIX.jpg" title="Daniel Hennes" width=180px  /></td>
+    <td> Contact me:</td>
+    <td> Ask me about:</td>
+  </tr>
+  <tr border=0px>
+    <td>
+      <ul>
+        <li> IRC: Daniel </li>
+        <li> Email: daniel.hennes@esa.int </li>
+        <li> Skype: daniel.hennes </li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+        <li> Parallel computing </li>
+        <li> Message passing </li>
+        <li> Python </li>
+        <li> Web stuff </li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<!-- COMPACT TABLE WITH DETAILS -->
+<!--
+<table>
+  <tr>
+    <td colspan="2" rowspan="2"> Mentor </td>
+    <td colspan="3">Contact Me</td>
+    <td rowspan="2">Ask me about</td>
+  </tr>
+  <tr>
+    <td>EMail</td>
+    <td>Skype</td>
+    <td>Phone</td>
+  </tr>
+
+  <tr>
+    <td><img src="http://i.imgur.com/iHXNHzb.jpg" title="Krzysztof Nowak" width=100px /></td>
+    <td>Dario Izzo</td>
+    <td>dario.izzo@esa.int</td>
+    <td>dario.skype</td>
+    <td>+31 555 55 555 </td>
+    <td>
+      <ul>
+        <li> Newtonian mechanics </li>
+        <li> Optimization metaheuristics </li>
+        <li> The code base in general </li>
+        <li> Where are we going </li>
+        <li> Where do we come from </li>
+      </ul>
+    </td>
+  </tr>
+
+  <tr>
+    <td><img src="http://i.imgur.com/iHXNHzb.jpg" title="Krzysztof Nowak" width=100px /></td>
+    <td>Daniel Hennes</td>
+    <td>daniel.hennes@esa.int</td>
+    <td>danielhennes</td>
+    <td>+31 555 55 555 </td>
+    <td>
+      <ul>
+        <li> Parallel computing </li>
+        <li> Message passing </li>
+        <li> Python </li>
+        <li> Web stuff </li>
+      </ul>
+    </td>
+  </tr>
+
+  <tr>
+    <td><img src="http://i.imgur.com/iHXNHzb.jpg" title="Krzysztof Nowak" width=100px /></td>
+    <td>Krzysztof Nowak</td>
+    <td>krzysztof.nowak@esa.int</td>
+    <td>nowa.k.rzysiek</td>
+    <td>+31 555 55 555 </td>
+    <td>
+      <ul>
+        <li>Parallel computing</li>
+* Message passing</li>
+<li>Python</li>
+<li>Data visualization<li>
+<li>Web stuff</li>
+      </ul>
+    </td>
+  </tr>
+
+</table>
+
+-->
+
+<!-- OLD MENTOR PROFILES -->
+<!-- 
+
 <table>
   <tbody>
     <tr>
@@ -7,10 +164,10 @@
       </th>
       <th align="left" valign="top">
 **Contact me:**
-* **Mobile Number:** I have no mobile :)
-* **Office Number:** +31 71-565 3511	
-* **email:** [mailto:dario.izzo@esa.int dario.izzo@gmail.com]
-* **Skype Name:** darioizzo
+- **Mobile Number:** I have no mobile :)
+- **Office Number:** +31 71-565 3511	
+- **email:** [mailto:dario.izzo@esa.int dario.izzo@gmail.com]
+- **Skype Name:** darioizzo
       </th>
       <th align="left" valign="top">
 **Ask me about:** 
@@ -24,7 +181,6 @@
   </tbody>
 </table>
 
-<!--
 ### **Marcus Märtens (MMs)**
 <table>
   <tbody>
@@ -51,32 +207,6 @@
   </tbody>
 </table>
 
-### **Annalisa Riccardi (Lisa)**
-<table>
-  <tbody>
-    <tr>
-      <th align="center">
-          <img align="right" src="images/lisa.jpg" width="100">
-</th>
-      <th align="left" valign="top">
-**Contact me:**
-* **Mobile Number:** +31 633249493
-* **Office Number:** +31 71-565 3605	
-* **email:** [mailto:nina1983@gmail.com nina1983@gmail.com]
-* **Skype Name:** annalisa.riccardi
-      </th>
-      <th align="left" valign="top">
-**Ask me about:** 
-* Multi-objective Optimization
-* Constrained Optimization
-* Non linear Programming
-* Integer Programming
-      </th>
-    </tr>
-  </tbody>
-</table>
--->
-
 ### **Daniel Hennes (didi)**
 <table>
   <tbody>
@@ -102,7 +232,32 @@
   </tbody>
 </table>
 
-<!--
+
+### **Annalisa Riccardi (Lisa)**
+<table>
+  <tbody>
+    <tr>
+      <th align="center">
+          <img align="right" src="images/lisa.jpg" width="100">
+</th>
+      <th align="left" valign="top">
+**Contact me:**
+* **Mobile Number:** +31 633249493
+* **Office Number:** +31 71-565 3605	
+* **email:** [mailto:nina1983@gmail.com nina1983@gmail.com]
+* **Skype Name:** annalisa.riccardi
+      </th>
+      <th align="left" valign="top">
+**Ask me about:** 
+* Multi-objective Optimization
+* Constrained Optimization
+* Non linear Programming
+* Integer Programming
+      </th>
+    </tr>
+  </tbody>
+</table>
+
 ### **Jacco Geul (Karellen)**
 <table>
   <tbody>
@@ -150,10 +305,6 @@
     </tr>
   </tbody>
 </table>
--->
-
-<!-- OLD MENTORS -->
-<!-- 
 ### **Wiktor Piotrowski (WMP)**
 <table>
   <tbody>
@@ -202,30 +353,7 @@
     </tr>
   </tbody>
 </table>
--->
-### **Krzysztof Nowak (KN)**
-<table>
-  <tbody>
-    <tr>
-      <th align="center">
-[[Image:Wiktor_heat.jpg|thumb|none|100px|]]
-</th>
-      <th align="left" valign="top">
-**Contact me:**
-* **Mobile Number:** N/A
-* **Office Number:** +31 71-565 8200	
-* **email:** [mailto:krzysztof.nowak@esa.int krzysztof.nowak@esa.int]
-* **Skype Name:** nowa.k.rzysiek
-      </th>
-      <th align="left" valign="top">
-**Ask me about:** 
-* Evolutionary algorithms and performance evaluation
-* PaGMO code structure and software engineering
-      </th>
-    </tr>
-  </tbody>
-</table>
-<!--
+
 ### **Francisco Fernandez-Navarro (FFN)**
 <table>
   <tbody>
