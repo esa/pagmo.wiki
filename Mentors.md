@@ -34,9 +34,9 @@ If you have any questions regarding any of the projects from the [ideas list](ht
 
 <table border=0px>
   <tr border=0px>
-    <td rowspan="2"><img src="http://i.imgur.com/iHXNHzb.jpg" title="Dario Izzo" width=180px /></td>
-    <td> Contact me:</td>
-    <td> Ask me about:</td>
+    <td rowspan="2" width=200px><img src="http://i.imgur.com/iHXNHzb.jpg" title="Dario Izzo" width=180px /></td>
+    <td width=250px> Contact me:</td>
+    <td width=250px> Ask me about:</td>
   </tr>
   <tr border=0px>
     <td>
@@ -60,9 +60,9 @@ If you have any questions regarding any of the projects from the [ideas list](ht
 ## Daniel Hennes
 <table border=0px>
   <tr border=0px>
-    <td rowspan="2"><img src="http://i.imgur.com/2ZgtdIX.jpg" title="Daniel Hennes" width=180px  /></td>
-    <td> Contact me:</td>
-    <td> Ask me about:</td>
+    <td rowspan="2" width=200px><img src="http://i.imgur.com/2ZgtdIX.jpg" title="Daniel Hennes" width=180px  /></td>
+    <td width=250px> Contact me:</td>
+    <td width=250px> Ask me about:</td>
   </tr>
   <tr border=0px>
     <td>
