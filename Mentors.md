@@ -94,19 +94,21 @@ If you have any questions regarding any of the projects from the [ideas list](ht
       <ul>
         <li> IRC: CoolRunning </li>
         <li> Email: mmarcusx@gmail.com </li>
+        <li> Skype: marcus.maertens </li>
       </ul>
     </td>
     <td>
       <ul>
+        <li> Hypervolumes and why they are awesome </li>
         <li> Multi-objective optimization </li>
-        <li> Island model </li>
-        <li> Computation complexity theory </li>
+        <li> Where to find XYZ in the source code </li>
+        <li>How to brew a perfect green tea</li>
       </ul>
     </td>
   </tr>
 </table>
 
-## Luis F. Simoes
+## Luís F. Simões
 <table border=0px>
   <tr border=0px>
     <td rowspan="2" width=200px><img src="http://i.imgur.com/E3wZOwM.gif" title="Luis F. Simoes" width=180px  /></td>
@@ -116,21 +118,19 @@ If you have any questions regarding any of the projects from the [ideas list](ht
   <tr border=0px>
     <td>
       <ul>
-        <li> IRC: Daniel </li>
-        <li> Email: daniel.hennes@esa.int </li>
-        <li> Skype: daniel.hennes </li>
+        <li> gmail: luis.f.m.simoes </li>
       </ul>
     </td>
     <td>
       <ul>
-        <li> Parallel computing </li>
-        <li> Message passing </li>
-        <li> Python and Web stuff </li>
+        <li> Evolutionary Computation </li>
+        <li> Swarm Intelligence </li>
+        <li> Neuroevolution </li>
+        <li> Python </li>
       </ul>
     </td>
   </tr>
 </table>
-
 
 <!-- COMPACT TABLE WITH DETAILS -->
 <!--
