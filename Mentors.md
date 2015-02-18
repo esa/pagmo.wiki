@@ -24,6 +24,7 @@
   </tbody>
 </table>
 
+<!--
 ### **Marcus Märtens (MMs)**
 <table>
   <tbody>
@@ -74,7 +75,7 @@
     </tr>
   </tbody>
 </table>
-
+-->
 
 ### **Daniel Hennes (didi)**
 <table>
@@ -101,7 +102,7 @@
   </tbody>
 </table>
 
-
+<!--
 ### **Jacco Geul (Karellen)**
 <table>
   <tbody>
@@ -149,7 +150,7 @@
     </tr>
   </tbody>
 </table>
-
+-->
 
 <!-- OLD MENTORS -->
 <!-- 
@@ -202,7 +203,28 @@
   </tbody>
 </table>
 -->
-
+### **Krzysztof Nowak (KN)**
+<table>
+  <tbody>
+    <tr>
+      <th align="center">
+[[Image:Wiktor_heat.jpg|thumb|none|100px|]]
+</th>
+      <th align="left" valign="top">
+**Contact me:**
+* **Mobile Number:** N/A
+* **Office Number:** +31 71-565 8200	
+* **email:** [mailto:krzysztof.nowak@esa.int krzysztof.nowak@esa.int]
+* **Skype Name:** nowa.k.rzysiek
+      </th>
+      <th align="left" valign="top">
+**Ask me about:** 
+* Evolutionary algorithms and performance evaluation
+* PaGMO code structure and software engineering
+      </th>
+    </tr>
+  </tbody>
+</table>
 <!--
 ### **Francisco Fernandez-Navarro (FFN)**
 <table>
