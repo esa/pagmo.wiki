@@ -1,7 +1,7 @@
 # Google Summer of Code 2015 Mentors
 
-We are the mentors for the Google Summer of Code 2015.
-If you have any questions regarding any of the projects or PaGMO/PyKEP in general, feel free to drop us an email or talk to us directly on IRC (``#pagmo`` on ``irc.freenode.net`` [Webchat link](http://webchat.freenode.net/?channels=%23pagmo&uio=d4)):
+We are the mentors of the PaGMO/PyKEP organization for the Google Summer of Code 2015 program.
+If you have any questions regarding any of the projects from the [ideas list](https://github.com/esa/pagmo/wiki/GSoC-2015) or PaGMO/PyKEP in general, feel free to drop us an email or talk to us directly on IRC (``#pagmo`` on ``irc.freenode.net`` [Webchat link](http://webchat.freenode.net/?channels=%23pagmo&uio=d4)):
 
 
 ## Dario Izzo
