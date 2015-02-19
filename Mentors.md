@@ -124,8 +124,7 @@ If you have any questions regarding any of the projects from the [ideas list](ht
     <td>
       <ul>
         <li> Evolutionary Computation </li>
-        <li> Swarm Intelligence </li>
-        <li> Neuroevolution </li>
+        <li> Neural Networks </li>
         <li> Python </li>
       </ul>
     </td>
