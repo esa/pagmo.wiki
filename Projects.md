@@ -4,7 +4,7 @@ Ideas on how to contribute to PaGMO as a student or as a developer are often put
 
 ### Google Summer of Code
 
-[[GSoC 2015]] idea page (we see a pattern here!!!)
+[[GSoC 2015]] idea page (accepted - we see a pattern here!!!)
 
 [[GSoC 2014]] idea page (rejected)
 
