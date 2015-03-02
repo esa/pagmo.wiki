@@ -11,7 +11,7 @@
 
 # Introduction
 
-This the Google Summer of Code 2015 ideas page for the PaGMO & PyKEP mentoring organization. In the following chapters we will provide you with all the necessary information to get familiar with PaGMO and PyKEP and get started on your project.
+This the Summer of Code in Space (SOCIS) 2015 ideas page for the PaGMO & PyKEP mentoring organization. In the following chapters we will provide you with all the necessary information to get familiar with PaGMO and PyKEP and get started on your project.
 
 # First steps and guidelines:
 
@@ -30,10 +30,6 @@ If you find any problems with running PaGMO/PyKEP on your local machine or if yo
 
 # Project ideas
 In this section we propose several project ideas, which we think would benefit PaGMO/PyKEP the most. When defining the project we made sure that no additional background is required for carrying out the project, but software engineering and C++/Python programming skills. The mentors are all qualified scientific programmers/researchers competent on the scientific part of the project. They are willing to bring people into the science of optimization, evolutionary computation and celestial mechanics, doing their best to make PaGMO/PyKEP programming a rewarding experience also from the scientific point of view.
-
-<!-- 
-We evaluated all of the projects in terms of difficulty. We are confident that "easier" projects (Project 2 and 3) can be approached by an applicant with good C++/Python programming skills, while the more difficult ones might either require the student to get familiar with the basic concepts of physics (Project 1), or make use of advanced programming paradigms (Project 4).
--->
 
 ## 1. PyKEP: Precise solar system ephemerides and Solar Electric Propulsion - difficulty 3/5
 ![](http://www.esa.int/gsp/ACT/images/core/mad_banner.jpg)
@@ -66,83 +62,6 @@ For the second part of the project we will need to rethink the spacecraft class,
 **Skills that help**: Knowledge of Newtonian and space flight mechanics.
 
 **Mentors**: [Mentors#Dario](https://github.com/esa/pagmo/wiki/Mentors#dario-izzo), [Mentors#Luís](https://github.com/esa/pagmo/wiki/Mentors#lu%C3%ADs-f-sim%C3%B5es)
-
-## 2. PaGMO code reusability improvement - difficulty 4/5
-[[images/turing.jpg]]
-
-The codebase of PaGMO grew bigger over the recent years, often in ways which were not expected at the beginning of the project, e.g. increasing modularity or the recently added utility module ``pagmo::util`` during Google Summer of Code 2013.
-Although we slowly change the code structure towards a more flexible and object-oriented design, some  "questionable" design choices we made in the past are still a limit factor.
-Although most PaGMO/PyKEP have a background in computer science and software engineering, as it is often the case with the scientific software, the legacy code maintenance and performance-driven development often won over the good design practices. Being computing enthusiasts at heart, we have as much of an appreciation to a beautiful design pattern, as we do for an elegant scientific theory.
-
-The aim of this project is redesigning some of the core modules of the projects in order to improve core re-usability, simplify the unit-testing as well as decompose some of the legacy methods of core classes, such as ``pagmo::population`` into other modules.
-Project does not require any knowledge of scientific programming or evolutionary computation. Majority of the project will be enhancing current codebase with good software engineering practices, redesigning some of the code structure, writing unit-tests and documenting the interface changes.
-
-**Implementation Details**:
-
-This section provides some details on the project implementation and time-schedule.
-
-The student will work mostly with the PaGMO code (C++), and to a lesser degree also with Python interface.
-An example of software engineering , and decompose some of the "rigid" data-structures and methods of core classes such as [``pagmo::population``](https://github.com/esa/pagmo/blob/master/src/population.h) into separate [``pagmo::util``](https://github.com/esa/pagmo/tree/master/src/util) module, as well as move some of the reusable portions of the [``pagmo::algorithm``](https://github.com/esa/pagmo/blob/master/src/algorithm/base.h) and [``pagmo::problem``](https://github.com/esa/pagmo/blob/master/src/problem/base.h) into base classes. A second part of the project would be supplementing the code with unit-tests coverage.
-
-For example, the ``pagmo::population`` class contains several evaluation metrics (e.g., ``pagmo::population::compute_pareto_fronts``) which are specific to multi-objective optimization problems - this is confusing and not consistent with other sections of the codebase which are already separated (e.g., ``pagmo::util::hypervolume``). A typical use-case of classical pareto-dominance metric is as follows:
-
-```Python
-from PyGMO import *
-p = population(...)
-par_fronts = p.compute_pareto_fronts()  # This is current way of computing the pareto fronts
-par_rank = p.get_crowding_d(0)          # and the crowding distance for given individual
-```
-
-This is not an elegant design, as population object is not inherently connected to the concept of pareto-dominance. Below we propose a desired way of achieving the same:
-
-```Python
-from PyGMO.util import pareto  # import the pareto-related metrics
-par = pareto(p)  # Instantiate the pareto metric
-par_fronts = par.compute_fronts()  # Compute the pareto fronts
-par_rank = par.get_crowding_d(0)  # Compute the crowding distance
-```
-Other examples of improvements include:
-
-1. Re-usability of the validation sections of the code in each of the algorithms and problems (i.e. checking the type of the problem, single/multi objective etc.) into base classes.
-1. Unit test coverage (both C++ and Python interface) for core PaGMO classes (population, problem, algorithm, island, archipelago).
-1. Supplementing the problems with the implementations of ``pagmo::problem::get_best_x``, ``pagmo::problem::get_best_f`` and ``pagmo::problem::get_best_c`` methods.
-1. (If time permits) More efficient implementation and performance evaluation of the pareto metrics.
-
-**Required programming skills**: C++, Python
-
-**Skills that help**: Good knowledge of object-oriented programming.
-
-**Mentors**: [Mentors#Krzysztof](https://github.com/esa/pagmo/wiki/Mentors#krzysztof-nowak), [Mentors#Marcus](https://github.com/esa/pagmo/wiki/Mentors#marcus-m%C3%A4rtens)
-
-
-## 3. BBOB testbed implementation - difficulty 3/5
-![](http://i.imgur.com/s0IspFO.jpg)
-
-Performance evaluation metrics for evolutionary algorithms are crucial component for parameter tuning, testing new algorithm and problems, as well as characterizing and explaining the properties and behavior of algorithms by statistical runtime comparisons. One such performance evaluation testbed is the Real-Parameter Black-Box Optimization Benchmark (BBOB). The aim of this project is adding a new module to ``pagmo::util`` containing several performance evaluation methods from BBOB 2015 experimental setup (see [1] and [2]). The completed module will allow the users to run vast benchmarking campaigns, and analyze the performance of algorithms and initial parameters over a large sets of problems.
-Student is expected to get familiar with the performance evaluation methods of evolutionary algorithms (with the help of the mentor)
-
-[1] Real-Parameter Black-Box Optimization Benchmarking: Experimental Setup. [PDF](http://coco.lri.fr/downloads/download15.02/bbobdocexperiment.pdf) with explanation and [source code](http://coco.gforge.inria.fr/doku.php?id=bbob-2015-downloads)
-
-[2] Nikolaus Hansen and Anne Auger. "Performance evaluation of an advanced local search evolutionary algorithm". In In Proceedings of the IEEE Congress on Evolutionary Computation. IEEE Press, 2005 [ONLINE](https://www.lri.fr/~auger/cec_localcmaes.pdf)
-
-**Implementation Details**: 
-
-The student will extend the ``pagmo::util`` module with the ``pagmo::util::bbob`` module (as well as interface it to PyGMO's ``PyGMO.util.bbob``). Where possible, the existing reference code should be reused and wrapped as C++ classes. Second part of the project will be dedicated to enriching PyGMO with results visualization (using matplotlib) and writing interface for a more extensive experimental setups (e.g. large benchmarking campaigns over many problems and algorithms).
-
-An example for individual algorithm comparison:
-```Python
-from PyGMO import *
-from PyGMO.util import bbob
-
-ert = bbob.compute_ert(algorithm.jde(variant=2, gen=20), problem.rosenbrock(10), n_runs=1000)  # Compute the expected running time data
-bbob.plot_cumulative_distribution(ert)  # Presents the results on a cumulative distribution plot
-```
-
-**Required programming skills**: Python , C++
-
-**Skills that help**: Knowledge of statistical testing, matplotlib and data presentation
-
-**Mentors**: [Mentors#Krzysztof](https://github.com/esa/pagmo/wiki/Mentors#krzysztof-nowak), [Mentors#Dario](https://github.com/esa/pagmo/wiki/Mentors#dario-izzo)
 
 ##4. Asynchronous communication layer (ØMQ) for the asynchronous island model - difficulty 4/5 
 
