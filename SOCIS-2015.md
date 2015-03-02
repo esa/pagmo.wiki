@@ -23,7 +23,7 @@ In order to get started, we suggest first installing PyKEP, using this tutorial:
 
 In order to get familiar with the general features of the software, we suggest following this quick-start guide, which covers the main features of both packages: [https://esa.github.io/pygmo/quickstart.html](https://esa.github.io/pygmo/quickstart.html).
 
-If you find any problems with running PaGMO/PyKEP on your local machine or if you think you're ready and would like to get started on a project contact of our [mentors](mentors) directly or chat to us at our [gitter](https://gitter.im/esa/pagmo/gsoc2015) channel.
+If you find any problems with running PaGMO/PyKEP on your local machine or if you think you're ready and would like to get started on a project contact of our [mentors](mentors) directly or chat to us at our [gitter](https://gitter.im/esa/pagmo/socis2015) channel.
 **We find from experience that the interaction with the PaGMO/PyKEP community before, during and after the actual project duration is one of the key element of success for all projects!**
 
 # Project ideas
