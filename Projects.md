@@ -18,4 +18,4 @@ Ideas on how to contribute to PaGMO as a student or as a developer are often put
 
 [[SOCIS 2014]] idea page (accepted)
 
-[[SOCIS 2015 | www.esa.int]] idea page (accepted)
+[[SOCIS 2015 | SOCIS-2015]] idea page (accepted)
