@@ -4,10 +4,8 @@
 1. [First steps and guidelines](#first-steps-and-guidelines)
 1. [Project ideas](#project-ideas)
  1. [PyKEP: Precise solar system ephemerides and Solar Electric Propulsion - difficulty 3/5](#1-pykep-precise-solar-system-ephemerides-and-solar-electric-propulsion---difficulty-35)
- 1. [PaGMO code reusability improvement](#2-pagmo-code-reusability-improvement---difficulty-45)
- 1. [BBOB testbed implementation](#3-bbob-testbed-implementation---difficulty-35)
  1. [Asynchronous communication layer (ØMQ) for the asynchronous island model](#4-asynchronous-communication-layer-%C3%98mq-for-the-asynchronous-island-model---difficulty-45)
- 1. [Propose your own project](#5-propose-your-own-project---difficulty-5)
+
 
 # Introduction
 
@@ -101,8 +99,3 @@ In this setup the two islands would be exchanging individuals as they are subscr
 **Skills that help**: Knowledge of ØMQ ([zeromq](http://zeromq.org/)) and [Redis](http://redis.org/),  experience with parallel computing
 
 **Mentors**: [Mentors#Daniel](https://github.com/esa/pagmo/wiki/Mentors#daniel-hennes), [Mentors#Dario](https://github.com/esa/pagmo/wiki/Mentors#dario-izzo)
-
-##5. Propose your own project! - difficulty ?/5
-<img align="left" src="http://i.imgur.com/7nGomsZ.jpg"> Do you have an idea on how to improve PaGMO/PyKEP ? - Share it with us!
-
-Since PaGMO/PyKEP packages were of scientific and exploratory nature from the very beginning, we are always looking forward to enhancing it with new optimization algorithms, data visualization techniques or a new paradigm for more efficient computation and parallelism. We find that students are often the most motivated when they can pursue their own idea. Even if you don't have any concrete ideas but an expertise in some branch of computer science or software development, feel free to contact us and we might forge an idea for a possible project together. In that case, the sooner you contact us the better, as we need to make sure we will be able to find the mentor for the project.
