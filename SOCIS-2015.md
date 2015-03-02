@@ -2,7 +2,7 @@
 
 1. [Introduction](https://github.com/esa/pagmo/wiki/SOCIS-2015#introduction)
 1. [First steps and guidelines](https://github.com/esa/pagmo/wiki/SOCIS-2015#first-steps-and-guidelines)
-1. [Project ideas](https://github.com/esa/pagmo/wiki/GSoC-2015#project-ideas)
+1. [Project ideas](#project-ideas)
  1. [PyKEP: Precise solar system ephemerides and Solar Electric Propulsion - difficulty 3/5](https://github.com/esa/pagmo/wiki/GSoC-2015#1-pykep-precise-solar-system-ephemerides-and-solar-electric-propulsion---difficulty-35)
  1. [PaGMO code reusability improvement](https://github.com/esa/pagmo/wiki/GSoC-2015#2-pagmo-code-reusability-improvement---difficulty-45)
  1. [BBOB testbed implementation](https://github.com/esa/pagmo/wiki/GSoC-2015#3-bbob-testbed-implementation---difficulty-35)
