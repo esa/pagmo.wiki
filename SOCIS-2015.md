@@ -61,7 +61,7 @@ For the second part of the project we will need to rethink the spacecraft class,
 
 **Mentors**: [Mentors#Dario](https://github.com/esa/pagmo/wiki/Mentors#dario-izzo), [Mentors#Luís](https://github.com/esa/pagmo/wiki/Mentors#lu%C3%ADs-f-sim%C3%B5es)
 
-##4. Asynchronous communication layer (ØMQ) for the asynchronous island model - difficulty 4/5 
+##2. Asynchronous communication layer (ØMQ) for the asynchronous island model - difficulty 4/5 
 
 <!-- LINK WITH THE SOURCE OF THE IMAGE BELOW: https://www.overleaf.com/2278833khqbmt -->
 <img src="http://i.imgur.com/ne9bo9K.jpg" width=400px />
