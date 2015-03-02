@@ -98,4 +98,4 @@ In this setup the two islands would be exchanging individuals as they are subscr
 
 **Skills that help**: Knowledge of ØMQ ([zeromq](http://zeromq.org/)) and [Redis](http://redis.org/),  experience with parallel computing
 
-**Mentors**: [Mentors#Daniel](https://github.com/esa/pagmo/wiki/Mentors#daniel-hennes), [Mentors#Dario](https://github.com/esa/pagmo/wiki/Mentors#dario-izzo)
+**Mentors**: [Mentors#Daniel](https://github.com/esa/pagmo/wiki/Mentors#daniel-hennes), [Mentors#Dario](https://github.com/esa/pagmo/wiki/Mentors#dario-izzo), [Mentors#Krzysztof](https://github.com/esa/pagmo/wiki/Mentors#krzysztof-nowak)
