@@ -41,6 +41,8 @@
 
 ### News
 
+![star bullet](http://images1.wikia.nocookie.net/isleoftune/images/1/1b/Bullet_Point.png) 02.03.2015 - PyGMO and PyKEP have been accepted for the Google Summer of Code 2015 and for the European Space Agency's Summer Of Code In Space programmes!! Thanks Google, thanks ESA!!!
+
 ![star bullet](http://images1.wikia.nocookie.net/isleoftune/images/1/1b/Bullet_Point.png) 01.10.2015 - New projects ideas have spawned ... check the project page (GSoC 2015)
 
 ![star bullet](http://images1.wikia.nocookie.net/isleoftune/images/1/1b/Bullet_Point.png) 01.02.2015 - Travelling Salesman Problems are finally solvable in PaGMO. The dynamic versions are used for Active Debris Removal mission planning.
