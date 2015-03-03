@@ -42,7 +42,7 @@ If you have any questions regarding any of the projects from the [ideas list](ht
     <td>
       <ul>
         <li> IRC: Kiryx </li>
-        <li> Email: krzysztof.nowak@esa.int </li>
+        <li> Email: kiryx7@gmail.com </li>
         <li> Skype: nowa.k.rzysiek </li>
       </ul>
     </td>
