@@ -14,7 +14,7 @@ If you have any questions regarding any of the projects from the [ideas list](ht
   <tr>
     <td>
       <ul>
-        <li> gitter.im: darioizzo </li>
+        <li> gitter: darioizzo </li>
         <li> Email: dario.izzo@esa.int </li>
         <li> Skype: dario.izzo </li>
       </ul>
@@ -41,7 +41,7 @@ If you have any questions regarding any of the projects from the [ideas list](ht
   <tr border=0px>
     <td>
       <ul>
-        <li> gitter.im: kiryx </li>
+        <li> gitter: kiryx </li>
         <li> Email: kiryx7@gmail.com </li>
         <li> Skype: nowa.k.rzysiek </li>
       </ul>
@@ -67,7 +67,7 @@ If you have any questions regarding any of the projects from the [ideas list](ht
   <tr border=0px>
     <td>
       <ul>
-        <li> gitter.im: dhennes </li>
+        <li> gitter: dhennes </li>
         <li> Email: daniel.hennes@esa.int </li>
         <li> Skype: daniel.hennes </li>
       </ul>
