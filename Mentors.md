@@ -1,8 +1,10 @@
-# Google Summer of Code 2015 Mentors
+# PaGMO and PyKEP Mentors
 
-We are the mentors of the PaGMO/PyKEP organization for the Google Summer of Code 2015 program.
-If you have any questions regarding any of the projects from the [ideas list](https://github.com/esa/pagmo/wiki/GSoC-2015) or PaGMO/PyKEP in general, feel free to drop us an email or talk to us directly on our [gitter](https://gitter.im/esa/pagmo/gsoc2015) channel.
+We are the mentors of the PaGMO and PyKEP organization.
+If you have any questions regarding any of the proposed projects or PaGMO/PyKEP in general, feel free to talk to us on our gitter channels: 
 
+* [PyKEP gitter](https://gitter.im/esa/pykep)
+* [PaGMO/PyGMO gitter](https://gitter.im/esa/pagmo)
 
 ## Dario Izzo
 <table border=0px>
