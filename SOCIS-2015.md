@@ -13,6 +13,7 @@ This the Summer of Code in Space (SOCIS) 2015 ideas page for the PaGMO & PyKEP m
 
 # First steps and guidelines:
 
+## Installation
 In the remainder of this document you will see three names occurring quite often:
 
 * [PaGMO](http://esa.github.io/pagmo/) - The core C++ codebase providing all the optimization features
@@ -23,7 +24,12 @@ In order to get started, we suggest first installing PyKEP, using this tutorial:
 
 In order to get familiar with the general features of the software, we suggest following this quick-start guide, which covers the main features of both packages: [https://esa.github.io/pygmo/quickstart.html](https://esa.github.io/pygmo/quickstart.html).
 
-If you find any problems with running PaGMO/PyKEP on your local machine or if you think you're ready and would like to get started on a project contact of our [mentors](mentors) directly or chat to us at our [gitter](https://gitter.im/esa/pagmo/socis2015) channel.
+## Contact us
+If you find any problems with running PaGMO/PyKEP on your local machine please contact us on our corresponding gitter channels:
+* [PyKEP gitter channel](https://gitter.im/esa/pykep)
+* [PaGMO/PyGMO gitter channel](https://gitter.im/esa/pagmo)
+
+if you think you're ready and would like to get started on a project contact us on our dedicated [SOCIS gitter channel](https://gitter.im/esa/pagmo/socis2015), or contact one of our [mentors](mentors).
 **We find from experience that the interaction with the PaGMO/PyKEP community before, during and after the actual project duration is one of the key element of success for all projects!**
 
 # Project ideas
