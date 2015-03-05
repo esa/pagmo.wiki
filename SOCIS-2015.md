@@ -29,6 +29,10 @@ If you find any problems with running PaGMO/PyKEP on your local machine please c
 * [PyKEP gitter channel](https://gitter.im/esa/pykep)
 * [PaGMO/PyGMO gitter channel](https://gitter.im/esa/pagmo)
 
+## Contribution before students application period
+
+If you feel comfortable with the codebase, and feel like providing small contribution to PaGMO (+ convince us about your coding skills :wink: ) we suggest investigating and closing some of the small PaGMO issues tagged [beginner](https://github.com/esa/pagmo/labels/beginner)
+
 if you think you're ready and would like to get started on a project contact us on our dedicated [SOCIS gitter channel](https://gitter.im/esa/pagmo/socis2015), or contact one of our [mentors](mentors).
 **We find from experience that the interaction with the PaGMO/PyKEP community before, during and after the actual project duration is one of the key element of success for all projects!**
 
