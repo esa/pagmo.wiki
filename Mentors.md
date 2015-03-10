@@ -135,7 +135,7 @@ If you have any questions regarding any of the proposed projects or PaGMO/PyKEP 
 ## Chit Hong Yam
 <table border=0px>
   <tr border=0px>
-    <td rowspan="2" width=200px><img src="http://i.imgur.com/E3wZOwM.gif" title="Chit Hong Yam" width=180px  /></td>
+    <td rowspan="2" width=200px><img src="http://i.imgur.com/FxhNzVe.gif" title="Chit Hong Yam" width=180px  /></td>
     <td width=250px> Contact me:</td>
     <td width=250px> Ask me about:</td>
   </tr>
