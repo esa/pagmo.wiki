@@ -46,11 +46,10 @@ In this section we propose several project ideas, which we think would benefit P
 PaGMO and PyKEP, although maintained as separate packages, are developed concurrently by the same team of developers with the shared goal in mind: pushing the frontier of the evolutionary approaches in the aerospace engineering and spacecraft mission planning. Although PaGMO is the main *tool* in this composition, PyKEP plays an important role in problems definition and celestial mechanics computations.
 The goal of this project is enriching PyKEP with the possibility to:
 
-* Use JPL DE405 ephemerides for solar system planets
-* Use some other type of ephemerides for Jupiter and Saturn moons
-* Introduce the possibility to have the spacecraft low-thrust as a function of solar distance and time as to be able to model Solar Electric Propulsion (at the moment only Nuclear Electric Propulsion is allowed)
+* Use JPL DE ephemerides (e.g. DE430) for solar system planets and moons. This should be using some wrapper around the SPICE toolkit (http://naif.jpl.nasa.gov/naif/toolkit.html)
+* Introduce the possibility to have the spacecraft low-thrust as a function of solar distance and time as to be able to model Solar Electric Propulsion (at the moment only Nuclear Electric Propulsion is allowed) in the Sims-Flanagan model (both impulsive and continuous thrust)
 
-Although the knowledge of celestial mechanics would be a valuable asset, it is not necessary as long as the student is willing to get familiar with the basic concepts through the help of the mentor. 
+Although the knowledge of celestial mechanics is a valuable asset, it is not necessary as long as the student is willing to get familiar with the basic concepts through the help of the mentor. 
 
 **Implementation Details**: 
 
@@ -58,13 +57,13 @@ For the first part of the project we would like to have  a simple interface such
 
 ```Python
 from PyKEP import *
-pl = planet_de405(name = "jupiter", ...) # here planet_de405 object derives from  planet and re-implements the eph method
+pl = planet_spice(name = "jupiter", observer = 'ssb', eph_file='./eph/de430.bin', ref ='J2000') # here planet_spice object derives from  planet and re-implements the eph method
 r,v = pl.eph(epoch(5700,"mjd2000")) # here the actual computations are made
 ```
 
-And similar for the Jupiter/Saturn moons. All needed external files (to contain the binary ephemerides) will have to be downloaded by the user prior to the use of these calls and check for integrity at run-time.
+All needed external files (to contain the binary ephemerides) will have to be downloaded by the user prior to the use of these calls and check for integrity at run-time. PyKEP could also offer as an utility to convert ASCII ephemerdies to binaries (optional)
 
-For the second part of the project we will need to rethink the spacecraft class, adding an engine class that describes the propulsion characteristics (i.e. the time and distance dependence of the thrust). This would, in turn, have to feedback into the leg class without impacting the efficiency in case the thrust law is simple (as in the current case).
+For the second part of the project we will need to re-think the spacecraft class, adding an engine class that describes the propulsion characteristics (i.e. the time and distance dependence of the thrust). This would, in turn, have to feedback into the leg class without impacting its current efficiency. Essentially this paper would be a good starting point for the student to look into the issue from a physics point of view. (https://engineering.purdue.edu/people/james.m.longuski.1/JournalArticles/2003/DesignandOptimizationofLow-ThrustTrajectorieswithGravityAssists.pdf)
 
 **Required programming skills**: C++, Python, boost-python
 
