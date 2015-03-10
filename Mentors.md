@@ -132,6 +132,28 @@ If you have any questions regarding any of the proposed projects or PaGMO/PyKEP 
   </tr>
 </table>
 
+## Chit Hong Yam
+<table border=0px>
+  <tr border=0px>
+    <td rowspan="2" width=200px><img src="http://i.imgur.com/E3wZOwM.gif" title="Chit Hong Yam" width=180px  /></td>
+    <td width=250px> Contact me:</td>
+    <td width=250px> Ask me about:</td>
+  </tr>
+  <tr border=0px>
+    <td>
+      <ul>
+        <li> chithongyam@gmail.com </li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+        <li> Keplerian Mechanics </li>
+        <li> Trajectory Optimization </li>
+        <li> Low thrust trajectories </li>
+      </ul>
+    </td>
+  </tr>
+</table>
 <!-- COMPACT TABLE WITH DETAILS -->
 <!--
 <table>
@@ -223,6 +245,32 @@ If you have any questions regarding any of the proposed projects or PaGMO/PyKEP 
 * The code base in general
 * Where are we going
 * Where do we come from
+      </th>
+    </tr>
+  </tbody>
+</table>
+
+### **Marcus Märtens (MMs)**
+<table>
+  <tbody>
+    <tr>
+      <th align="center">
+          <img align="right" src="images/Marcusm.jpg" width="100">
+</th>
+      <th align="left" valign="top">
+**Contact me:**
+* **Mobile Number:** N/A
+* **Office Number:** N/A 	
+* **email:** [mailto:mmarcusx@gmail.com mmarcusx@gmail.com]
+* **Skype Name:** marcus.maertens
+      </th>
+      <th align="left" valign="top">
+**Ask me about:** 
+* Hypervolumes and why they are awesome
+* Anything you want to know about multi-objective optimization with PyGMO
+* How to expose functionality to Python
+* Where to find XYZ in the source code
+* How to brew a perfect green tea
       </th>
     </tr>
   </tbody>
