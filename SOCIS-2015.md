@@ -69,7 +69,7 @@ For the second part of the project we will need to re-think the spacecraft class
 
 **Skills that help**: Knowledge of Newtonian and space flight mechanics.
 
-**Mentors**: [Mentors#Dario](https://github.com/esa/pagmo/wiki/Mentors#dario-izzo), [Mentors#Luís](https://github.com/esa/pagmo/wiki/Mentors#lu%C3%ADs-f-sim%C3%B5es)
+**Mentors**: [Mentors#Dario](https://github.com/esa/pagmo/wiki/Mentors#dario-izzo), [Mentors#ChitHongYam](https://github.com/esa/pagmo/wiki/Mentors#chit-hong-yam)
 
 ##2. Asynchronous communication layer (ØMQ) for the asynchronous island model - difficulty 4/5 
 
