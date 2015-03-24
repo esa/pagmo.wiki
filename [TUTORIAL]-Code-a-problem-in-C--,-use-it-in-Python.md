@@ -13,8 +13,8 @@ In this tutorial we will start presenting how to define new problems using the C
 
 Furthermore, this tutorial assumes you are already familiar with defining new PyGMO problems in Python.
 
-# Part 1 - Creating new PaGMO Problems
-## First step: subclass `pagmo::problem::base`
+## Part 1 - Creating new PaGMO Problems
+### First step: subclass `pagmo::problem::base`
 
 Create a new header file called "prob_A.h" and add
 
@@ -69,7 +69,7 @@ The header file is useful as it defines an interface to our problem (`prob_A`). 
 
 **Please Note:** it is very important to have the `serialize` method. See https://github.com/esa/pagmo/wiki/Developing-guide#howto-program-new-problems-into-pagmo-c the section about serialization.
 
-## Second step: define the actual methods
+### Second step: define the actual methods
 Create a new source file called `prob_A.cpp`:
 
     #include <string>
@@ -153,7 +153,7 @@ Create a new source file called `prob_A.cpp`:
 
     BOOST_CLASS_EXPORT_IMPLEMENT(pagmo::problem::prob_A)
 
-## Third step: create main function
+### Third step: create main function
 We will instantiate the newly created problem and solve it using jDE:
 
     #include<pagmo/src/population.h>
@@ -184,13 +184,13 @@ Hurrah! Now you can simply type `./main` to run the program.
 
 _Side note:_ if `g++` complains about not being able to find `pagmo/src/population.h` then make sure you have installed PaGMO correctly. You can try adding the `-I` and `-L` flags to `g++` to manually specify header and library search paths. Furthermore, you might then have to use `LD_LIBRARY_PATH` when running `./main` to help it find `libpagmo.so`.
 
-# Part 2 - Creating Python wrappers
+## Part 2 - Creating Python wrappers
 Sometimes you might want to interface with your problems from Python. To do that, we need to recompile `prob_A.cpp` to obtain Position Independent Code (https://en.wikipedia.org/wiki/Position-independent_code). We will then need to create a C++ Python wrapper for it. Finally we will link the two forming a shared library. This will behave as an ordinary Python module which we can then `import`.
 
-## First step: Create PIC object from prob_A.cpp
+### First step: Create PIC object from prob_A.cpp
     g++ -c -fPIC prob_A.cpp  -std=c++11 -pthread -DNDEBUG
 
-## Second step: Create Boost Python module
+### Second step: Create Boost Python module
 Create a new file called "my_pygmo_probs.cpp". This will contain a description on how to execute our `prob_A` from Python. The preferred way of doing this is using the Boost library (http://www.boost.org/doc/libs/1_57_0/libs/python/doc/tutorial/doc/html/python/exposing.html), this is not very different though from using CPython.
 
     #include <Python.h>
