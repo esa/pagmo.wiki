@@ -15,21 +15,16 @@
     <tr>
       <td align="left" valign="top"><ul>
         <li>[[Projects]]</li>
-        <li>[[Mailing list]]</li>
-        <li>[[IRC channel]]</li>
         <li>[[Publications]]</li>
         <li>[[Credits]]</li></ul></td>
       <td align="left" valign="top"><ul>
         <li>[[docs (python)| http://esa.github.io/pygmo]]</li>
         <li>[[docs (C++)| http://esa.github.io/pagmo]]</li>
         <li>[[Tutorials (only Python) | http://esa.github.io/pygmo/tutorials/index.html]]</li>
-        <li>[[Issues | https://github.com/esa/pagmo/issues]]</li>
-        <li>[[Release History]]</li></ul></td>
       <td align="left" valign="top"><ul>
         <li>[[Installing & Upgrading]]</li>
         <li>[[Guide to Compilation]]</li></ul></td>
       <td align="left" valign="top"><ul>
-        <li>[[Source Code | http://esa.github.com/pagmo]]</li>
         <li>[[Development roadmap]]</li>
         <li>[[Developing guide]]</li>
         <li>[[Contribute]]</li>
