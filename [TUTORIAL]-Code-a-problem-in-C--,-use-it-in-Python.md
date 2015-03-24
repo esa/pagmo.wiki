@@ -225,9 +225,11 @@ Compile it with:
     g++ -c -fPIC my_pygmo_probs.cpp -I/usr/include/python2.7  -std=c++11 -pthread -DNDEBUG
 
 ## Third step: create the shared library
+
     g++ -shared -o my_pygmo_probs.so my_pygmo_probs.o prob_A.o  -std=c++11 -pthread -DNDEBUG -lboost_python-mt -lpython2.7 -lboost_serialization-mt -lpagmo
 
 _Side note:_ if `ld` complains that it cannot find `-lboost_python-mt`, then try using `-lboost_python-2.7-mt` instead:
+
     g++ -shared -o my_pygmo_probs.so my_pygmo_probs.o prob_A.o  -std=c++11 -pthread -DNDEBUG -lboost_python-2.7-mt -lpython2.7 -lboost_serialization-mt -lpagmo
 
 ## Fourth step: Importing it in Python
