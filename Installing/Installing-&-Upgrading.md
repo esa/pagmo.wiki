@@ -1,4 +1,4 @@
-The latest release of PaGMO can always be downloaded from the [SourceForge release page](https://sourceforge.net/project/showfiles.php?group_id=238743). Platform-specific instructions follow. PaGMO is Free-Software, released under the GPL License.
+The latest release of PaGMO can be downloaded from the [Github release page](https://github.com/esa/pagmo/releases). Platform-specific instructions follow. PaGMO is Free-Software, released under the GPL License.
 
 # Windows #
 
