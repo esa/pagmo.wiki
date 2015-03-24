@@ -9,7 +9,7 @@ Using the C++ API (PaGMO) to code and optimisation problem is recommended for sp
     pop = population(prob,20)
     pop = algo.evolve(pop)
 
-In this tutorial we will start presenting how to define new problems using the C++ API. This is done by deriving from the `problem::base` class. The procedure is similar to how new problems are defined in Python (PyGMO) except that now we will have to manually compile the source files. Once they have been compiled, they can either be used in other C++ code or they can be exposed in Python (as wrappers). Familiarity with Python extensions is not required. This tutorial will provide all the necessary steps. If however the reader is interested in learning more about exposing C/C++ functions in Python, documentation can be found here https://docs.python.org/2.7/extending/extending.html#extending-python-with-c-or-c
+We will start showing how to define new problems using the C++ API. This is done by deriving from the `problem::base` class. The procedure is similar to how new problems are defined in Python (PyGMO) except that now we will have to manually compile the source files. Once they have been compiled, they can either be used in other C++ code or they can be exposed in Python (as wrappers). Familiarity with Python extensions is not required. This tutorial will provide all the necessary steps. If however the reader is interested in learning more about exposing C/C++ functions in Python, documentation can be found here https://docs.python.org/2.7/extending/extending.html#extending-python-with-c-or-c
 
 Furthermore, this tutorial assumes you are already familiar with defining new PyGMO problems in Python.
 
