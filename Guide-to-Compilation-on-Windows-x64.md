@@ -10,26 +10,11 @@ compile and install PyKEP module using minGW 64 bits.
 * Download boost source (we used [this link](http://sourceforge.net/projects/boost/files/boost/1.58.0/boost_1_58_0.tar.bz2/download))
 
 * Install cmake (we accessed it from http://www.cmake.org/download/)
-15:12
-Dario Izzo
-Francesco Biscani
-si'
-magari prendi nota di tutti gli steps... tanto sono logati in chat anyway
-Francesco • 15:12
-python finito
-si infatti
-15:13
-Dario Izzo
-Francesco Biscani
-ok ora bisogna patchare un include in Python
-Francesco • 15:13
-(sei una merda pur di non scrivere il tutorial ti smazzi una installazione in remoto)
-15:13
-Dario Izzo
-Francesco Biscani
-scrivere il tutorial e' come scrivere un paper, una rogna 😛
-per patchare Python la reference e' questa:
-http://ascend4.org/Setting_up_a_MinGW-w64_build_environment
+
+## Patch Python ##
+
+An include file from Python must be patched [original reference](http://ascend4.org/Setting_up_a_MinGW-w64_build_environment)
+
 vai su "Setup Python for compilation of extensions "
 fai quello che dicono qui:
 Next, patch the c:\Python27\include\pyconfig.h file:
