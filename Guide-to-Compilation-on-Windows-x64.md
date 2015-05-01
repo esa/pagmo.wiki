@@ -201,85 +201,18 @@ print pop.champion.f
 print 'noba'
 ```
 
-hai una tabula rasa di tutto o hai gia' roba installata?
-Python boost mingw etc.
-Francesco • 15:03
-aspetta sto su linux .. mo switcho
-ok dimmi
-non ho nul;la 
-no python, no minGW, no MSVC
-15:05
-Dario Izzo
-Francesco Biscani
-perfetto
-http://sourceforge.net/projects/mingwbuilds/postdownload?source=dlp
-wait
-http://sourceforge.net/projects/mingwbuilds/files/latest/download
-installmingw
-dovrebbe essere la version 4.9.2
-la ultima
-Francesco • 15:07
-4.8.1
-15:07
-Dario Izzo
-Francesco Biscani
-hai fatto partire l'installer?
-Francesco • 15:07
-va bene uguale?
-si
-Version 4.1.8
-15:07
-Dario Izzo
-Francesco Biscani
-non ti lascia 4.9.2?
-Francesco • 15:07
-4.8.1 scusa
-no
-15:07
-Dario Izzo
-Francesco Biscani
-prova questo allora
-http://sourceforge.net/projects/mingw-w64/
-clicca sul bottone verde
-Francesco • 15:08
-4.9.2
-which arc?
-15:08
-Dario Izzo
-Francesco Biscani
-ok, poi scegli
-64 bit
-posix threads
-seh exceptions
-Francesco • 15:09
-x86_64
-15:09
-Dario Izzo
-Francesco Biscani
-si'
-Francesco • 15:09
-ok fatto
-15:09
-Dario Izzo
-Francesco Biscani
-ok ora installa
-ci mette un po'
-intanto installa python 64 bit
-dal sito ufficiale
-all this works with this setup
-dunno if it still works with conda python, other mingw distros, etc.
-it's a mess
-Francesco • 15:10
-   Windows x86-64 MSI installer   
-15:11
-Dario Izzo
-Francesco Biscani
-io ho provato con python 2
-si'
-scarica anche il sorgente di boost
-http://sourceforge.net/projects/boost/files/boost/1.58.0/boost_1_58_0.tar.bz2/download
-Francesco • 15:12
-e cmake
+## Preliminaries ##
+
+We assume your system has a freshly installed Windows 7. This guide will walk you through the necessary steps to
+compile and install PyKEP module using minGW 64 bits.
+
+* Install Python from https://www.python.org/. This tutorial was tested on versions 3.4.3 and 2.7.9. We assume you will install it for all users on your machine so that the python27.dll and python34.dll will be placed in the system directories. Place python directory on your root directory so that C:\Python27 or C:\Python34 exist.
+ 
+* Install mingw. We used version 4.9.2. If necessary, select (from the installer at http://sourceforge.net/projects/mingw-w64/) the following options: x86_64, posix threads, seh exceptions.
+ 
+* Download boost source (we used http://sourceforge.net/projects/boost/files/boost/1.58.0/boost_1_58_0.tar.bz2/download)
+
+* Install cmake (we accessed it from http://www.cmake.org/download/)
 15:12
 Dario Izzo
 Francesco Biscani
