@@ -11,6 +11,9 @@ compile and install PyKEP module using minGW 64 bits.
  
 * Download boost source (we used [this link](http://sourceforge.net/projects/boost/files/boost/1.58.0/boost_1_58_0.tar.bz2/download)). Unzip it and rename the folder into boost, so that C:\boost\INSTALL is a correct path.
 
+    bootstrap.bat mingw
+    b2 toolset=gcc link=shared,static -j 8
+
 * Install cmake (we accessed it from http://www.cmake.org/download/)
 
 ## Patch Python pyconfig.h ##
@@ -27,114 +30,16 @@ Now, search for the text
 
 ## Patch Python.dll ##
 
-We must generate a mingw-64 compatible version on the python library (only for compilation, not to use or distribute afterwards). Take the installed python library c:\windows\system32\python27.dll or c:\windows\SysWOW64\python34.dll and copy it into the folder c:\Python27\libs (c:\Python34\libs). From a command line (and in the folder pythonXX\libs, now type:
+We must generate a mingw-64 compatible version on the python library (only for compilation, not to use or distribute afterwards). Take the installed python library c:\windows\system32\python27.dll or c:\windows\SysWOW64\python34.dll and copy it into the folder c:\Python27\libs (c:\Python34\libs). From a command line (and in the folder pythonXX\libs), now type:
 
-    gendef python27.dll
+    gendef pythonXX.dll
 
 you should see a message
 
     [pythonXX.dll] Found PE image
 
-Francesco Biscani
-no il dll c'e'
-Francesco • 15:29
-dovevo duplicarlo?
-15:29
-Dario Izzo
-Francesco Biscani
-hai rinominato il lib
-il dll lo hai copiato da system32
-prima
-Francesco • 15:30
-il dll lo ho messo in Lib no libs
-cosi avevi scritto (guarda il log)
-15:30
-Dario Izzo
-Francesco Biscani
-scusa
-mettilo in libs
-Francesco • 15:30
-fatoo
-15:30
-Dario Izzo
-Francesco Biscani
-spostalo
-Francesco • 15:30
-gendef fatto
-15:30
-Dario Izzo
-Francesco Biscani
-niente messaggi di errore?
-controlla che e' stato creato un file
-c:\Python27\Libs\python27.def
-Francesco • 15:31
-No dice Found PE+ image
-15:31
-Dario Izzo
-Francesco Biscani
-di size non zero
-Francesco • 15:31
-si fatto
-15:31
-Dario Izzo
-Francesco Biscani
-ok adesso facciamo le boost allora
-Francesco • 15:31
-e facciamole!!!
-15:31
-Dario Izzo
-Francesco Biscani
-☺ scompatta da qualche parte
-Francesco • 15:31
-fatoo
-15:31
-Dario Izzo
-Francesco Biscani
-ora muovi dentro c:\boost per semplicita', cosicche' hai:
-c:\boost\doc
-c:\boost\tools
-etc.
-non ricordo esattamente la struttura del tar bz2
-Francesco • 15:32
-che intendi?
-sono in boost
-cd boost
-15:33
-Dario Izzo
-Francesco Biscani
-intendo che la struttura finale dovrebbe essere
-Francesco • 15:33
-quella che ho dowlodato
-15:33
-Dario Izzo
-Francesco Biscani
-c:\boost\b2
-c:\boost\bjam
-senza numeri di versione
-Francesco • 15:34
-b2 no
-15:34
-Dario Izzo
-Francesco Biscani
-ah gia'
-viene creato dopo
-Francesco • 15:34
-bjam manco non dobbiamo ancora farle?
-15:34
-Dario Izzo
-Francesco Biscani
-c:\boost\doc
-Francesco • 15:34
-cut the crap
-sto in boost ppi?
-poi?
-15:34
-Dario Izzo
-Francesco Biscani
-cmd.exe
-cd dentro boost
-Francesco • 15:34
-CI STOOOOO
+You should now have a non empty file named C:\PythonXX\Libs\pythonXX.def
+
 15:35
 Dario Izzo
 Francesco Biscani
