@@ -12,9 +12,15 @@ compile and install PyKEP module using minGW 64 bits.
 * Download boost source (we used [this link](http://sourceforge.net/projects/boost/files/boost/1.58.0/boost_1_58_0.tar.bz2/download)). Unzip it and rename the folder into boost, so that C:\boost\INSTALL is a correct path.
 
           bootstrap.bat mingw
+          b2 toolset=gcc link=shared,static python=2.7 --with-python
+          b2 toolset=gcc link=shared,static --with-system
+          b2 toolset=gcc link=shared,static --with-thread
+          b2 toolset=gcc link=shared,static --with-serialization
+          b2 toolset=gcc link=shared,static --with-date_time
 
-          b2 toolset=gcc link=shared,static -j 8
 
+at the end of this process, you should have all the requested libraries built in stage/lib. You might also have to specify the exact location of the python version in case you have a strange setup. Do this in the user-config.jam
+file.
 * Install cmake (we accessed it from http://www.cmake.org/download/)
 
 ## Patch Python pyconfig.h ##
@@ -41,138 +47,9 @@ you should see a message
 
 You should now have a non empty file named C:\PythonXX\Libs\pythonXX.def
 
-15:35
-Dario Izzo
-Francesco Biscani
-bootstrap.bat mingw
-Francesco • 15:35
-done
-15:36
-Dario Izzo
-Francesco Biscani
-b2 toolset=gcc link=shared,static -j 8
-aspeta
-quando parte ti dice all'inizio quali librerie ha trovato
-controlla che effettivamentre compila boost python
-come check
-Francesco • 15:37
-python checked
-building
-this will take a while
-15:37
-Dario Izzo
-Francesco Biscani
-ok
-no non molto
-con 8 processori...
-Francesco • 15:37
-ma che e sta puttanata del gendef?
-io ne ho 4
-15:38
-Dario Izzo
-Francesco Biscani
-praticamente il Python che scarichi da python.org
-non puo' funzionare con mingw64
-perche' usa un formato delle librerie diverso
-e' stato compilato con MSVC 64 bit
-il gendef ti genera un qualche tipo di file che fa da ponte fra i due formati
-Francesco • 15:39
-ma patcheranno sta roba o sara per sempre cosi?
-15:39
-Dario Izzo
-Francesco Biscani
-boh.. c'e' un bug aperto su Python.org
-ma e' esilerante e derpimente
-Francesco • 59 minuti
-non vedo la prima parte .. ☺
-59 minuti
-Dario Izzo
-Francesco Biscani
-basically
-il problema stated nel bugreport e' A
-Francesco • 59 minuti
-che git scarico per windows ?
-59 minuti
-Dario Izzo
-Francesco Biscani
-il tizio assegnato al bug si ostina  cercare di risolvere un problema B
-nonostante 10 persione gli dicano che il problema non e' quello
-un dialogo fra sordi
-https://msysgit.github.io/
-Francesco • 58 minuti
-j8 e stato ottimistico ..
-53 minuti
-Dario Izzo
-Francesco Biscani
-lol
-pensavo avessi una bestia di macchina
-Francesco • 53 minuti
-non e male .... ma e un laptop da passeggio
-non da guerra
-53 minuti
-Dario Izzo
-Francesco Biscani
-ma non sei al lavoro?
-Francesco • 52 minuti
-si
-ho un laptop con dual boot archlinux windows
-52 minuti
-Dario Izzo
-Francesco Biscani
-da quello che ho capito, tutto sto patching di Python non dovrebbe avere conseguenze sui binari finali
-Francesco • 47 minuti
-e allora a che serve?
-46 minuti
-Dario Izzo
-Francesco Biscani
-dovresti essere in grado di farli funzionare su normali installazioni
-per la compilazione
-ma dovresti verificare questa cosa
-probabilmente con una virtual machine o qualcosa del genere
-su una installazione da zero
-Francesco • 45 minuti
-quale cosa?
-che devo verificare?
-45 minuti
-Dario Izzo
-Francesco Biscani
-che i binari che produci vanno su una installazione vanilla di Python
-e quali librerie devi includere esattamente
-Francesco • 44 minuti
-ah si ... ho vari ragazzi qui con python
-usero loro
-44 minuti
-Dario Izzo
-Francesco Biscani
-daje
-Francesco • 44 minuti
-o luis
-per py3 sara lo stesso?
-43 minuti
-Dario Izzo
-Francesco Biscani
-immagino di si'
-non so se il patching dell'header non e' piu' necessario
-disgustorama
-Francesco • 43 minuti
-finito!!!
-43 minuti
-Dario Izzo
-Francesco Biscani
-ok cosa cruciale ora
-dovresiavere una directory "stage" in boost
-con tutte le librerie compilate
-Francesco • 42 minuti
-si infatti
-42 minuti
-Dario Izzo
-Francesco Biscani
-controlla se hai boost python
-Francesco • 42 minuti
-si
-42 minuti
-Dario Izzo
-Francesco Biscani
+## Build PyKEP ##
+
+Activate the GUI of CMake and, after having selected the build directory, hit configure. Select the option spice
 libboost_python-mgw49-mt-1_58.dll
 ?
 Francesco • 42 minuti
