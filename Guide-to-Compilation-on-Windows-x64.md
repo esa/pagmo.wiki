@@ -11,9 +11,9 @@ compile and install PyKEP module using minGW 64 bits.
  
 * Download boost source (we used [this link](http://sourceforge.net/projects/boost/files/boost/1.58.0/boost_1_58_0.tar.bz2/download)). Unzip it and rename the folder into boost, so that C:\boost\INSTALL is a correct path.
 
-     bootstrap.bat mingw
+          bootstrap.bat mingw
 
-     b2 toolset=gcc link=shared,static -j 8
+          b2 toolset=gcc link=shared,static -j 8
 
 * Install cmake (we accessed it from http://www.cmake.org/download/)
 
