@@ -25,67 +25,16 @@ Now, search for the text
     #ifdef _MSC_VER
 , which in our copy of this file was at line 107. Paste in the cut-out lines, ABOVE the #ifdef _MSC_VER.
 
+## Patch Python.dll ##
 
-ok controola anche che hai gendef
-prova a chiamarlo
-Francesco • 15:23
-ok fatto
-15:23
-Dario Izzo
-Francesco Biscani
-ok allora adesso
-copy the file c:\windows\system32\python27.dll into the folder c:\Python27\Libs
-(quotando dal link precedente)
-Francesco • 15:23
-wait
-perche?
-15:24
-Dario Izzo
-Francesco Biscani
-dobbiamo generare una nuova versione di quella libreria
-compatibile con mingw64
-solo per la compilazione
-non occorre distribuirla
-Francesco • 15:25
-cmake va bene il 32 bit?
-15:25
-Dario Izzo
-Francesco Biscani
-si'
-Francesco • 15:25
-fatto
-cmake a posto e nel path
-15:27
-Dario Izzo
-Francesco Biscani
-ok
-Francesco • 15:27
-py27.dll in Lib
-15:27
-Dario Izzo
-Francesco Biscani
-ok ora apri cmd.exe
-Francesco • 15:27
-ok
-15:27
-Dario Izzo
-Francesco Biscani
-cd c:\Python27\libs
-apri gestione risorse e rinomina
-python27.lib -> old-python27.lib
-sempre dentro quella directory
-Francesco • 15:28
-ok
-15:28
-Dario Izzo
-Francesco Biscani
-ok da cmd ora dai:
-gendef python27.dll
-Francesco • 15:29
-ma non cé'piu il file
-e rinominato
-15:29
-Dario Izzo
+We must generate a mingw-64 compatible version on the python library (only for compilation, not to use or distribute afterwards). Take the installed python library c:\windows\system32\python27.dll or c:\windows\SysWOW64\python34.dll and copy it into the folder c:\Python27\libs (c:\Python34\libs). From a command line (and in the folder pythonXX\libs, now type:
+
+    gendef python27.dll
+
+you should see a message
+
+    [pythonXX.dll] Found PE image
+
 Francesco Biscani
 no il dll c'e'
 Francesco • 15:29
