@@ -7,13 +7,13 @@ compile and install PyKEP module using minGW 64 bits.
  
 * Install mingw. We used version 4.9.2. If necessary, select ([Installer we used](http://sourceforge.net/projects/mingw-w64/)) the following options: x86_64, posix threads, seh exceptions.
 
-* Append C:\Program Files\mingw-w64\x86_64-4.9.2-posix-seh-rt_v4-rev2\mingw64\bin to the PATH environment variable and check that from a cmd window you can type gcc and get gcc: fatal error: no input file.
+* Append C:\Program Files\mingw-w64\x86_64-4.9.2-posix-seh-rt_v4-rev2\mingw64\bin to the PATH environment variable and check that from a cmd window you can type gcc and get gcc: fatal error: no input file. Check also you can type gendef and it is found. 
  
 * Download boost source (we used [this link](http://sourceforge.net/projects/boost/files/boost/1.58.0/boost_1_58_0.tar.bz2/download)). Unzip it and rename the folder into boost, so that C:\boost\INSTALL is a correct path.
 
 * Install cmake (we accessed it from http://www.cmake.org/download/)
 
-## Patch Python ##
+## Patch Python pyconfig.h ##
 
 An include file from Python must be patched [original reference](http://ascend4.org/Setting_up_a_MinGW-w64_build_environment). Open the file c:\Python27\include\pyconfig.h (or c:\Python34\include\pyconfig.h), search for the text #ifdef _WIN64, which in our copy of this file was at line 141, and cut out the following three lines:
 
@@ -25,88 +25,7 @@ Now, search for the text
     #ifdef _MSC_VER
 , which in our copy of this file was at line 107. Paste in the cut-out lines, ABOVE the #ifdef _MSC_VER.
 
-vai su "Setup Python for compilation of extensions "
-fai quello che dicono qui:
-Next, patch the  file:
-Francesco • 15:14
-che mmmmerda
-15:15
-Dario Izzo
-Francesco Biscani
-salva il file prima di ediare
-editare
-almeno se rifacciamo tutto verifichiamo che non mi sono dimenticato cose...
-Francesco • 15:16
-fatto
-15:17
-Dario Izzo
-Francesco Biscani
-ok... come e' l'installazione di mingw?
-puoi anche scompattare boost e installare cmake intanto
-Francesco • 15:18
-minGW finito
-boost -> finito
-cmake ... devo ancora downloadare
-15:19
-Dario Izzo
-Francesco Biscani
-ok allora facciamo il setup di mingw
-in teoria non e' ancora aggiunto al path giusto?
-fai andare cmd.exe
-Francesco • 15:19
-fatto
-15:19
-Dario Izzo
-Francesco Biscani
-e prova a fare andare il comando "gcc"
-fa qualcosa?
-Francesco • 15:19
-no
-15:19
-Dario Izzo
-Francesco Biscani
-dice comando non trovato?
-o "no input files"?
-Francesco • 15:20
-la prima
-15:20
-Dario Izzo
-Francesco Biscani
-ok allora vai su pannello di contorllo -> system
-Francesco • 15:20
-wait .. dove e minGW?
-15:20
-Dario Izzo
-Francesco Biscani
-program files/mingw/...
-Francesco • 15:20
-ok si
-15:20
-Dario Izzo
-Francesco Biscani
-system variables
-Francesco • 15:21
-dai
-daje
-15:21
-Dario Izzo
-Francesco Biscani
-edita la vriable "PATH"
-e aggiungi il percorso:
-C:\Program Files\mingw-w64\x86_64-4.9.2-posix-seh-rt_v4-rev2\mingw64\bin
-dovrebbe essere queso
-ma controlla
-Francesco • 15:22
-ok fatto checked funge
-15:22
-Dario Izzo
-Francesco Biscani
-adesso puoi invocare gcc giusto?
-Francesco • 15:23
-si
-15:23
-Dario Izzo
-Francesco Biscani
+
 ok controola anche che hai gendef
 prova a chiamarlo
 Francesco • 15:23
