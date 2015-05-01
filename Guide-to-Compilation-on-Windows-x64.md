@@ -17,9 +17,9 @@ compile and install PyKEP module using minGW 64 bits.
 
 An include file from Python must be patched [original reference](http://ascend4.org/Setting_up_a_MinGW-w64_build_environment). Open the file c:\Python27\include\pyconfig.h (or c:\Python34\include\pyconfig.h), search for the text #ifdef _WIN64, which in our copy of this file was at line 141, and cut out the following three lines:
 
-#ifdef _WIN64
-#define MS_WIN64
-#endif
+    #ifdef _WIN64
+    #define MS_WIN64
+    #endif
 
 Search for the text #ifdef _MSC_VER, which in our copy of this file was at line 107. Paste in the cut-out lines, ABOVE the #ifdef _MSC_VER.
 
