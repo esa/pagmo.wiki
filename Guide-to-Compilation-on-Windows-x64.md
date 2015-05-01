@@ -21,7 +21,9 @@ An include file from Python must be patched [original reference](http://ascend4.
     #define MS_WIN64
     #endif
 
-Search for the text #ifdef _MSC_VER, which in our copy of this file was at line 107. Paste in the cut-out lines, ABOVE the #ifdef _MSC_VER.
+Now, search for the text 
+    #ifdef _MSC_VER
+, which in our copy of this file was at line 107. Paste in the cut-out lines, ABOVE the #ifdef _MSC_VER.
 
 vai su "Setup Python for compilation of extensions "
 fai quello che dicono qui:
