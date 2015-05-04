@@ -9,17 +9,6 @@ compile and install PyKEP module using minGW 64 bits.
 
 * Append C:\Program Files\mingw-w64\x86_64-4.9.2-posix-seh-rt_v4-rev2\mingw64\bin to the PATH environment variable and check that from a cmd window you can type gcc and get gcc: fatal error: no input file. Check also you can type gendef and it is found. 
  
-* Download boost source (we used [this link](http://sourceforge.net/projects/boost/files/boost/1.58.0/boost_1_58_0.tar.bz2/download)). Unzip it and rename the folder into boost, so that C:\boost\INSTALL is a correct path.
-
-          bootstrap.bat mingw
-          b2 toolset=gcc link=shared --with-python
-          b2 toolset=gcc link=shared --with-system
-          b2 toolset=gcc link=shared --with-thread
-          b2 toolset=gcc link=shared --with-serialization
-          b2 toolset=gcc link=shared --with-date_time
-
-at the end of this process, you should have all the requested libraries built in stage/lib. You might also have to specify the exact location of the python version in case you have a strange setup. Do this in the user-config.jam
-file.
 * Install cmake (we accessed it from http://www.cmake.org/download/)
 
 ## Patch Python pyconfig.h ##
@@ -47,6 +36,20 @@ you should see a message
     dlltool: Path components stripped from dllname ....
 
 You should now have a non empty file named C:\PythonXX\Libs\pythonXX.def
+
+## Build Boost ##
+
+* Download boost source (we used [this link](http://sourceforge.net/projects/boost/files/boost/1.58.0/boost_1_58_0.tar.bz2/download)). Unzip it and rename the folder into boost, so that C:\boost\INSTALL is a correct path.
+
+          bootstrap.bat mingw
+          b2 toolset=gcc link=shared --with-python
+          b2 toolset=gcc link=shared --with-system
+          b2 toolset=gcc link=shared --with-thread
+          b2 toolset=gcc link=shared --with-serialization
+          b2 toolset=gcc link=shared --with-date_time
+
+at the end of this process, you should have all the requested libraries built in stage/lib. You might also have to specify the exact location of the python version in case you have a strange setup. Do this in the user-config.jam
+file.
 
 ## Build PyKEP ##
 
