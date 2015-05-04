@@ -48,8 +48,7 @@ You should now have a non empty file named C:\PythonXX\Libs\pythonXX.def
           b2 toolset=gcc link=shared --with-serialization
           b2 toolset=gcc link=shared --with-date_time
 
-at the end of this process, you should have all the requested libraries built in stage/lib. You might also have to specify the exact location of the python version in case you have a strange setup. Do this in the user-config.jam
-file.
+at the end of this process, you should have all the requested libraries built in stage/lib. Check that the correct version of boost-python has been built. (i.e. libboost_python3-mgw49-mt-1_58.dll or/and libboost_python-mgw49-mt-1_58.dll)
 
 ## Build PyKEP ##
 
