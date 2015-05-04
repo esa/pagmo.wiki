@@ -12,12 +12,11 @@ compile and install PyKEP module using minGW 64 bits.
 * Download boost source (we used [this link](http://sourceforge.net/projects/boost/files/boost/1.58.0/boost_1_58_0.tar.bz2/download)). Unzip it and rename the folder into boost, so that C:\boost\INSTALL is a correct path.
 
           bootstrap.bat mingw
-          b2 toolset=gcc link=shared python=2.7 --with-python
+          b2 toolset=gcc link=shared --with-python
           b2 toolset=gcc link=shared --with-system
           b2 toolset=gcc link=shared --with-thread
           b2 toolset=gcc link=shared --with-serialization
           b2 toolset=gcc link=shared --with-date_time
-
 
 at the end of this process, you should have all the requested libraries built in stage/lib. You might also have to specify the exact location of the python version in case you have a strange setup. Do this in the user-config.jam
 file.
@@ -40,10 +39,12 @@ Now, search for the text
 We must generate a mingw-64 compatible version on the python library (only for compilation, not to use or distribute afterwards). Take the installed python library c:\windows\system32\python27.dll or c:\windows\SysWOW64\python34.dll and copy it into the folder c:\Python27\libs (c:\Python34\libs). From a command line (and in the folder pythonXX\libs), now type:
 
     gendef pythonXX.dll
+    dlltool --dllname pythonXX.dll --def pythonXX.def --output-lib libpythonXX.a
 
 you should see a message
 
     [pythonXX.dll] Found PE image
+    dlltool: Path components stripped from dllname ....
 
 You should now have a non empty file named C:\PythonXX\Libs\pythonXX.def
 
