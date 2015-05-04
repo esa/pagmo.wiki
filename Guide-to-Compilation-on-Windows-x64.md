@@ -35,7 +35,7 @@ you should see a message
     [pythonXX.dll] Found PE image
     dlltool: Path components stripped from dllname ....
 
-You should now have a non empty file named C:\PythonXX\Libs\pythonXX.def
+You should now have a non empty file named C:\PythonXX\Libs\pythonXX.def and a new pythonXX.dll and a new libpythonXX.a
 
 ## Build Boost ##
 
