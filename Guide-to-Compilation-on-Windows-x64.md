@@ -3,7 +3,7 @@
 We assume your system has a freshly installed Windows 7. This guide will walk you through the necessary steps to
 compile and install PyKEP module using minGW 64 bits.
 
-* Install Python from the [official pages](https://www.python.org/). This tutorial was tested on versions 3.4.3 and 2.7.9. We assume you will install it for all users on your machine so that the python27.dll and python34.dll will be placed in the system directories. Place python directory on your root directory so that C:\Python27 or C:\Python34 exist.
+* Install Python from the [official pages](https://www.python.org/). This tutorial was tested on versions 3.4.3 and 2.7.9. We assume you will install it for all users on your machine so that the python27.dll and python34.dll will be placed in the system directories. Place python directory on your root directory so that C:\Python27 or C:\Python34 exist. Make sure to get the 64bit version of Python. The 64bit libraries will appear in C:\Windows\System32 (how confusing!!)
  
 * Install mingw. We used version 4.9.2. If necessary, select ([Installer we used](http://sourceforge.net/projects/mingw-w64/)) the following options: x86_64, posix threads, seh exceptions.
 
