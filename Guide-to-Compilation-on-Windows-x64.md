@@ -28,14 +28,14 @@ Now, search for the text
 We must generate a mingw-64 compatible version on the python library (only for compilation, not to use or distribute afterwards). Take the installed python library c:\windows\system32\python27.dll or c:\windows\SysWOW64\python34.dll and copy it into the folder c:\Python27\libs (c:\Python34\libs). From a command line (and in the folder pythonXX\libs), now type:
 
     gendef pythonXX.dll
-    dlltool --dllname pythonXX.dll --def pythonXX.def --output-lib libpythonXX.a
 
 you should see a message
 
     [pythonXX.dll] Found PE image
-    dlltool: Path components stripped from dllname ....
 
-You should now have a non empty file named C:\PythonXX\Libs\pythonXX.def and a new pythonXX.dll and a new libpythonXX.a
+You should now have a non empty file named C:\PythonXX\Libs\pythonXX.def 
+
+Rename the file pythonXX.lib to old-pythonXX.lib to make sure it will not be linked in during the process.
 
 ## Build Boost ##
 
