@@ -35,7 +35,7 @@ you should see a message
 
 You should now have a non empty file named C:\PythonXX\Libs\pythonXX.def 
 
-Rename the file pythonXX.lib to old-pythonXX.lib to make sure it will not be linked in during the process.
+Rename the file pythonXX.lib to old-pythonXX.lib to make sure it will not be linked in during the process. (there maybe also pythonX.lib in which case rename that too)
 
 ## Build Boost ##
 
