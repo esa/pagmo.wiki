@@ -10,8 +10,6 @@ For Windows systems binaries are available for download (64 bits and Python 3.4)
 
 ## Compilation guides ##
 
-See the following guides for compilation under Windows:
-
 [[Guide to Compilation on Windows x86]] 
 
 [[Guide to Compilation on Windows x64]] 
