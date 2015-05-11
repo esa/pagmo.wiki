@@ -23,7 +23,6 @@
         <li>[[Tutorials (Python) | http://esa.github.io/pygmo/tutorials/index.html]]</li>
         <li>[[Tutorials (C++) | https://github.com/esa/pagmo/wiki/%5BTUTORIAL%5D-Code-a-problem-in-Cpp,-use-it-in-Python]]</li>
       <td align="left" valign="top"><ul>
-        <li>[[Installing & Upgrading]]</li>
         <li>[[Guide to Compilation]]</li></ul></td>
       <td align="left" valign="top"><ul>
         <li>[[Development roadmap]]</li>
