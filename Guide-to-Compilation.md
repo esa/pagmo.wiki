@@ -10,7 +10,7 @@ At the present time PaGMO's source code can be cloned from our git-repository
 
     git clone https://github.com/esa/pagmo.git
 
-For Windows systems there are also binaries available for download: [autoinstaller](https://github.com/esa/pagmo/tree/binaries)
+For Windows systems there are also binaries available for download: [autoinstaller](https://github.com/esa/pagmo/releases)
 
 ## Compiling under Windows ##
 
