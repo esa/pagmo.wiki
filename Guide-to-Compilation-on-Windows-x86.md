@@ -1,6 +1,6 @@
 ## Introduction  ##
 
-The page reproduce step by step the successful compilation of PaGMO and PyGMO on Win32 with Intel compiler. The set up used is:
+The page reproduce step by step the successful compilation of PaGMO and PyGMO (1.1.5) on Win32 with Intel compiler. The set up used is:
 
 * MSVC 11
 * Boost library 1.53
