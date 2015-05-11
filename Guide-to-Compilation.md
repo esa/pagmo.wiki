@@ -8,7 +8,7 @@ PaGMO/PyGMO 1.1.7 has been compiled and tested on
 
 For Windows systems binaries are available for download (64 bits and Python 3.4): [autoinstaller](https://github.com/esa/pagmo/releases)
 
-## Compilation guides ##
+## OS specific guides ##
 
 [[Guide to Compilation on Windows x86]] 
 
