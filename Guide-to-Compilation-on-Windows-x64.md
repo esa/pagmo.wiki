@@ -53,7 +53,7 @@ at the end of this process, you should have all the requested libraries built in
 
 Activate the GUI of CMake and, after having selected the build directory, hit configure. Select the options you want to activate (GSL and NLOPT libraries can be downloaded from the web. We used the static GSL library and the dynamic NLOPT library). Make sure that the python library linked in is the one you patched (you will have to manually type C:/PythonXX/libs/PythonXX.dll in the corresponding CMAKE variable). You can select the python version by changing the CMAKE variable of the python executable. Configure and Generate. Type
 
- mingw32-make
- mingw32-make install
+    mingw32-make
+    mingw32-make install
 
 Watch in which path the dynamic library, headers and python files are placed and move them accordingly (in particular the pagmo.dll and/or keplerian_toolbox.dll will have to be moved so that windows can find them.
