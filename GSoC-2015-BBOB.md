@@ -38,7 +38,7 @@ This is just a rough sketch, it will change and get more detailed over time.
 1. (10.08 - 17.08) Extra week for Examples on how to benchmark PaGMO algorithms using BBOB.
 1. (18.08 - 21.08) Final polishing and merging of codebase.
 
-## Algorithms:
+## Algorithms
 **BAT Algorithm and its Multi-objective variant** (own implementation):
 
 Matlab implementation by the author available here:
