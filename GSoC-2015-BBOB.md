@@ -1,3 +1,5 @@
+## Description (from the Project ideas)
+
 ![](http://i.imgur.com/s0IspFO.jpg)
 
 Performance evaluation metrics for evolutionary algorithms are crucial component for parameter tuning, testing new algorithm and problems, as well as characterizing and explaining the properties and behavior of algorithms by statistical runtime comparisons. One such performance evaluation testbed is the Real-Parameter Black-Box Optimization Benchmark (BBOB). The aim of this project is adding a new module to ``pagmo::util`` containing several performance evaluation methods from BBOB 2015 experimental setup (see [1] and [2]). The completed module will allow the users to run vast benchmarking campaigns, and analyze the performance of algorithms and initial parameters over a large sets of problems.
@@ -25,3 +27,13 @@ bbob.plot_cumulative_distribution(ert)  # Presents the results on a cumulative d
 **Skills that help**: Knowledge of statistical testing, matplotlib and data presentation
 
 **Mentors**: [Mentors#Krzysztof](https://github.com/esa/pagmo/wiki/Mentors#krzysztof-nowak), [Mentors#Dario](https://github.com/esa/pagmo/wiki/Mentors#dario-izzo)
+
+## Timeline
+
+This is just a rough sketch, it will change and get more detailed over time.
+
+1. ( - 25.05) Wrapping bbob benchmark problems as ``pagmo::problem``
+1. (25.05 - 30.06) BBOB package should be wrapped by this time (problems and metrics) and interfaced to Python and documented (tutorials, sphinx documentation). Probably a merge with the master.
+1. (30.06 - 10.08) Implementing genetic algorithms from the proposal: BOA, BAT, Cuckoo, Tabu search (order to be determined). All the algorithms should have been implemented and documented by this time.
+1. (10.08 - 17.08) Extra week for Examples on how to benchmark PaGMO algorithms using BBOB.
+1. (18.08 - 21.08) Final polishing and merging of codebase.
