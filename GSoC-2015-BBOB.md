@@ -37,3 +37,30 @@ This is just a rough sketch, it will change and get more detailed over time.
 1. (30.06 - 10.08) Implementing genetic algorithms from the proposal: BOA, BAT, Cuckoo, Tabu search (order to be determined). All the algorithms should have been implemented and documented by this time.
 1. (10.08 - 17.08) Extra week for Examples on how to benchmark PaGMO algorithms using BBOB.
 1. (18.08 - 21.08) Final polishing and merging of codebase.
+
+## Algorithms:
+**BAT Algorithm and its Multi-objective variant** (own implementation):
+
+Matlab implementation by the author available here:
+* http://in.mathworks.com/matlabcentral/fileexchange/45118-multi-objective-bat-algorithm--moba-
+
+Multi-objective variant would be done using decomposition.
+
+
+**Cuckoo Search and its Multi-Objective** (own implementation):
+
+Matlab implementation by the author available:
+
+* http://www.mathworks.com/matlabcentral/fileexchange/29809-cuckoo-search--cs--algorithm
+
+Multi-objective variant would be done using decomposition (TODO: paper reference ?)
+
+
+**Tabu Search** (to be wrapped):
+
+* https://projects.coin-or.org/metslib
+
+**Bayesian Optimization Algorithm** (wrapped):
+
+* https://github.com/rmcantin/bayesopt.
+* https://github.com/mwhoffman/pybo
