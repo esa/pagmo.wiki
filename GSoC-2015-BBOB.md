@@ -1,4 +1,4 @@
-## Description (from the Project ideas)
+## Project Description
 
 ![](http://i.imgur.com/s0IspFO.jpg)
 
