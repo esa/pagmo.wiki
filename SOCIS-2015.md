@@ -6,7 +6,13 @@
  1. [PyKEP: Precise solar system ephemerides and Solar Electric Propulsion - difficulty 3/5](#1-pykep-precise-solar-system-ephemerides-and-solar-electric-propulsion---difficulty-35)
  1. [Asynchronous communication layer (ØMQ) for the asynchronous island model](#4-asynchronous-communication-layer-%C3%98mq-for-the-asynchronous-island-model---difficulty-45)
 
+# Accepted Projects
+The selected project for the SOCIS 2015 is:
 
+| Project                                          | Student                                                        | Mentors                                             
+| ------------------------------------------------ | -------------------------------------------------------------- | --------------------------------------------------- 
+| Eph and SEP                    | Tuomas Turpeinen        | Dario Izzo            
+           
 # Introduction
 
 This the Summer of Code in Space (SOCIS) 2015 ideas page for the PaGMO & PyKEP mentoring organization. In the following chapters we will provide you with all the necessary information to get familiar with PaGMO and PyKEP and get started on your project.
