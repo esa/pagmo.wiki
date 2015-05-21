@@ -11,7 +11,7 @@ The selected project for the SOCIS 2015 program is:
 
 | Project                                          | Student                                                        | Mentors                                             
 | ------------------------------------------------ | -------------------------------------------------------------- | --------------------------------------------------- 
-| Eph and SEP                    | Tuomas Turpeinen        | Dario Izzo            
+| Precise ephemerides and Solar Electric Propulsion                    | Tuomas Turpeinen        | Dario Izzo            
            
 # Introduction
 
