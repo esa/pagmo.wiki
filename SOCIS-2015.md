@@ -7,7 +7,7 @@
  1. [Asynchronous communication layer (ØMQ) for the asynchronous island model](#4-asynchronous-communication-layer-%C3%98mq-for-the-asynchronous-island-model---difficulty-45)
 
 # Accepted Projects
-The selected project for the SOCIS 2015 is:
+The selected project for the SOCIS 2015 program is:
 
 | Project                                          | Student                                                        | Mentors                                             
 | ------------------------------------------------ | -------------------------------------------------------------- | --------------------------------------------------- 
