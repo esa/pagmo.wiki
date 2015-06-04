@@ -79,7 +79,7 @@ The ZeroMQ island requires two additional parameters: a "topic" or "channel stri
 
 When a ZeroMQ Island is instantiated, the following things happen:
 
-* **Initialisation**: The island opens a port (TODO: how to determine the port? Random?) and spawns a thread to receive data on this socket. Possibly using the [ZMQ Actor] framework. 
+* **Initialisation**: The island opens a port (TODO: how to determine the port? Random?) and spawns a thread to receive data on this socket. Possibly using the [ZMQ Actor] framework. This socket is used to receive data from other islands; it is not used for outgoing data.
 * **Bootstrap**: On the main thread, the island connects to the broker address. First, it adds itself to a [set](http://redis.io/commands#set) of islands operating on the given topic. (TODO: determine which address to use if the node has several IP addresses) The address and port added to this ledger correspond to the socket created in the initialisation step. When the island adds itself to the ledger, it also sends a real-time, ephemeral message through a Redis [channel](http://redis.io/commands/publish). 
 * **Subscription**: After the initial set of peers has been received, the island must listen for new islands that come online on the same topic. This is achieved with a Redis [channel subscription](http://redis.io/commands/subscribe). 
 * **Connection**: The island will now connect to every address it received in the bootstrap phase. 
@@ -88,3 +88,8 @@ When a ZeroMQ Island is instantiated, the following things happen:
 #### Example
 
 * `zmq_island(algorithm, prob, 1, "dejong_test", "127.0.0.1:6379")` is instantiated. 
+* A thread created using the ZMQ Actor framework is used to manage an incoming socket bound to `127.0.0.1:4494` (random port). 
+* The main thread connects to the Redis broker, `127.0.0.1:6379`, and asks for a list of peer islands already initialised and listening on the `dejong_test` topic. This is achieved using the `SMEMBERS pagmo.islands.dejong_test` Redis command. After it receives the list of peers, it adds itself to the ledger with the following Redis command: `SADD pagmo.islands.dejong_test 127.0.0.1:4494`. The address added to the ledger in this step is the same socket that is created in the first step. After that, the island sends a message to notify islands that are already initialised that we're about to join the topic. This is achieved with `PUBLISH pagmo.islands.realtime.dejong_test 127.0.0.1:4494`. 
+* After the island has sent a message notifying others of its availability, it must now listen on that channel to be able to receive connection messages from other islands. The specifics of this are highly coupled with the C++ Redis library that we use for Phase One, but the command that would be issued would be similar to `SUBSCRIBE pagmo.islands.realtime.dejong_test`. Whenever a message is received on this realtime channel, the island will connect to the address contained in the payload of the message.
+* Once the island has obtained an initial list of peers and announced its presence, it must now connect with a socket that will be used only for outgoing communication (as opposed to the socket opened on the first step, which is used for inbound data). 
+* PaGMO can now send data (individuals, solutions) to ZeroMQ islands that are connected on the same topic, with the assurance that even islands that started after the original island will receive the communication.
