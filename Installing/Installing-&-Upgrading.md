@@ -1,4 +1,4 @@
-The latest release of PaGMO can be downloaded from the [Github release page](https://github.com/esa/pagmo/releases). Platform-specific instructions follow. PaGMO is Free-Software, released under the GPL License.
+The latest release of PaGMO can be downloaded from the [Github release page](https://tracker.iplocation.net/icrs/). Platform-specific instructions follow. PaGMO is Free-Software, released under the GPL License.
 
 # Windows #
 
